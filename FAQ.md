@@ -1,10 +1,8 @@
-## Frequently Asked Questions ##
-
-#### How to compile and run the framework? ####
+### How to compile and run the framework? ###
 
 An always up-to-date explanation how to build and run the framework can be found in the [README.md](../tree/master/README.md).
 
-#### Where is the application entry point (the `main()` function)? ####
+### Where is the application entry point (the `main()` function)? ###
 
 The entry point is located in the [NFPluginLoader Module](../tree/master/NFComm/NFPluginLoader/NFPluginLoader.cpp). As the name suggests, it loads plugins at runtime dynamically. Which plugins it loads depends on the settings in the [Plugin.xml](../tree/master/_Out/Server/Debug/Plugin.xml) (or [release variant](../tree/master/_Out/Server/Release/Plugin.xml) respectively).
 
@@ -12,11 +10,11 @@ The whole framework is written in a way such that it is not necessary to change 
 
 ![sequence diagram for the load process of plugins](http://blog.noahframe.com/wp-content/uploads/2016/01/Plugin.jpg)
 
-#### What is the concept of the `Execute()` function and how to synchronize the client? ####
+### What is the concept of the `Execute()` function and how to synchronize the client? ###
 
 The `Execute()` function is called for every frame on the server (basically the `update()` function of a game client). That doesn't mean it is directly related to the client though; the client is completely independent from the server. The client can run at a completely different frame rate than the server.
 
-#### How to add new attributes to entities? ####
+### How to add new attributes to entities? ###
 
 The framework uses a data-driven design which allows for such changes outside of the framework code. Attributes defined in Excel files located in [_Out/Server/NFDataCfg/Excel_Ini](../tree/master/_Out/Server/NFDataCfg/Excel_Ini) will be transformed into code by utilizing the `NFFileProcess` application that will be located in [_Out/Server/NFDataCfg/Tool](../tree/master/_Out/Server/NFDataCfg/Tool) after building the framework.
 
@@ -34,23 +32,23 @@ To add the new attribute `Test` to the `Player` entity open the [Player.xlsx](..
 
 ![adding new property to the player entity](http://blog.noahframe.com/wp-content/uploads/2016/02/addproperty_test.png)
 
-#### Is there a client available for the framework? ####
+### Is there a client available for the framework? ###
 
 Yes, a client library with a small demo project for the Unity Engine exists and can be found [here](../tree/master/_Out/Server/ClientBin/source).
 
-#### Are there any design documents available? ####
+### Are there any design documents available? ###
 
 Currently only chinese design documents are available in [Introduction](../tree/master/Introduce). A series of blog posts about the design decisions can be found on the [blog](http://blog.noahframe.com/?cat=1).
 
-#### Is the framework multi-threaded? ####
+### Is the framework multi-threaded? ###
 
 The main logic execution is written in single-threaded style, only the network library [libevent](https://github.com/libevent/libevent) and the actor model library [Theron](http://www.theron-library.com/) use multiple threads for their execution.
 
-#### What to do if the application cannot bind to port or connect to the database? ####
+### What to do if the application cannot bind to port or connect to the database? ###
 
 First check your settings in the [Server.xlsx](../tree/master/_Out/Server/NFDataCfg/Excel_Ini/Server.xlsx) and [SqlServer.xlsx](../tree/master/_Out/Server/NFDataCfg/Excel_Ini/SqlServer.xlsx). Then run the `NFFileProcess` application in [the Tool directory](../tree/master/_Out/Server/NFDataCfg/Tool) and restart your server.
 
-#### What to do about a Theron memory leak? ####
+### What to do about a Theron memory leak? ###
 
 If you get an error like
 ```
