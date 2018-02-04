@@ -20,7 +20,7 @@ It's hard for scaling, and when a game crash occurs, it can kick all players off
 
 Alright, we add a new feature for this: load balancing and Database agent, it looks like below:
 
-![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/22.png)
+![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/22.jpg)
 
 The advantages:
 The multiple processes can hold more business needs and avoid the single point.
