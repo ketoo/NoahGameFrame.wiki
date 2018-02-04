@@ -1,6 +1,38 @@
 ### 1 NoahGameFrame architecture intro
 
+
 Many years ago, I working as a front-end developer, it's hard to find an architecture that with a good object/data management feature, this is the reason I want to write a frame and using it in my workplace.
+
+During my career, I learned Ogre, mygui, bigworld, and Unity3D, and I got some ideas form these frame especially BigWorld and Ogre. Now NoahGameFrame can be used as a solution in gaming field with high performance.
+
+In the bad old days, many people write a networking library as a back-end architecture, it's hard to maintain and expand new module because all codes working together and the coupling is too high. Today I’ll talk about a new architecture, which is a key factor when developing your project, I hope this architecture can open a new door for those people who now working with a bad architecture.
+
+All right, let us see the first solution in the bad old days...
+
+
+Well, the easiest solution is always best to consider first...
+
+The advantages:
+Totally speaking, it's so simple and easy to understanding, your new team member may join your job quickly.
+
+The disadvantages:
+It's hard for scaling, and when a game crash occurs, it can kick all players offline simultaneously.
+
+Alright, we add a new feature for this: load balancing and Database agent, it looks like below:
+
+
+
+The advantages:
+The multiple processes can hold more business needs and avoid the single point.
+The new network agent can protect the game server to avoid the hostile attack.
+We can do not use multiple threads to hand the database business because the new DB Server, which can make the architecture cleaner.
+
+The disadvantages:
+More complex than the first solution.
+It's also hard for scaling.
+
+Let us looks the third solution (NoahGameFrame):
+
 
 
 
