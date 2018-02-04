@@ -1,5 +1,3 @@
-### NoahGameFrame Intro
-
 ### Architecture
 
 ### Compiling & deploy
