@@ -8,7 +8,7 @@ In the bad old days, many people write a networking library as a back-end archit
 
 All right, let us see the first solution in the bad old days...
 
-![](https://github.com/ketoo/NoahGameFrame/blob/develop/Introduce/img/NF_server_arch.png)
+![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/11.png)
 
 Well, the easiest solution is always best to consider first...
 
@@ -20,7 +20,7 @@ It's hard for scaling, and when a game crash occurs, it can kick all players off
 
 Alright, we add a new feature for this: load balancing and Database agent, it looks like below:
 
-
+![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/22.png)
 
 The advantages:
 The multiple processes can hold more business needs and avoid the single point.
@@ -34,7 +34,7 @@ It's also hard for scaling.
 Let us looks the third solution (NoahGameFrame):
 
 
-
+![](https://github.com/ketoo/NoahGameFrame/blob/develop/Introduce/img/NF_server_arch.png)
 
 
 ### 2 The plugins and modules of NoahGameFrame
