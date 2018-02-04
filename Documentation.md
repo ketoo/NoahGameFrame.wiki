@@ -1,49 +1,49 @@
-# ### Architecture
+# Architecture
 
 ## Login Server
 
-# Login: Handling Client Peers
-# Login: Handling Login business
+### Login: Handling Client Peers
+### Login: Handling Login business
 
 ## Master Server
 
-# Master: Handling Login Server Peers
-# Master: Handling World Server Peers
+### Master: Handling Login Server Peers
+### Master: Handling World Server Peers
 
 ## World Server
 
-# Master: Handling Game Server Peers
-# Master: Handling Proxy Server Peers
-# Master: Reporting World states to the Master
+### Master: Handling Game Server Peers
+### Master: Handling Proxy Server Peers
+### Master: Reporting World states to the Master
 
 ## Game Server
 
-# Game Server: Handling Proxy Peers
-# Game Server: Reporting Game States to the World
+### Game Server: Handling Proxy Peers
+### Game Server: Reporting Game States to the World
 
 ## Proxy Server
 
-# Proxy Server: Handling Client Peers
-# Proxy Server: Reporting Proxy States to the Master
+### Proxy Server: Handling Client Peers
+### Proxy Server: Reporting Proxy States to the Master
 
-### Compiling & deploy
+# Compiling & deploy
 
-### Protocols
+# Protocols
 
-### Data Persistence
+# Data Persistence
 
-### Configuration for business
+# Configuration for business
 
-### Load Balancing workflow
+# Load Balancing workflow
 
-### Scaling workflow
+# Scaling workflow
 
-### Game Servers: Determine Workload
+# Game Servers: Determine Workload
 
-### Plugin & Module management
+# Plugin & Module management
 
-### Scene management
+# Scene management
 
-### Lobby room & group
+# Lobby room & group
 
-### Broadcast
+# Broadcast
