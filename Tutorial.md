@@ -99,8 +99,7 @@ When the application started, the class NFCPluginManager will be created and sta
 
 Below are the codes:
 
-`
-int main(int argc, char* argv[])
+`int main(int argc, char* argv[])
 {
     ProcessParameter(argc, argv);
 
@@ -122,8 +121,7 @@ int main(int argc, char* argv[])
     NFCPluginManager::GetSingletonPtr()->ReleaseInstance();
 
     return 0;
-}
-`
+}`
 
 ### How to add a new plugin?
 
