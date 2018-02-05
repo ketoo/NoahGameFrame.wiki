@@ -175,6 +175,7 @@ People who want to create a instance for one module, it's better to use the Macr
 By the way, if we want to use the other module inn one module, we can find a module by their interface class's name, such as:
 
 `pKernelModule = pPluginManager->FindModule<NFIKernelModule>();
+
 pHelloWorld1 = pPluginManager->FindModule<NFIHelloWorld1>();`
 
 # 3 Props management concept
