@@ -61,11 +61,27 @@ The World Server holding all Game Server peers and Proxy Server peers. Besides, 
 
 
 
-
 # 2 The plugins and modules of NoahGameFrame
 
-A plugin is a container which organises the modules, the class PluginManager manage all plugins and modules.
+When I was learning Ogre frame, the first concept I learned is the plugin, everything is plugin in Ogre's world. The author of Ogre abstract the importance interface for Ogre frame, such as file management interface, render engine interface, and scene management interface. People can just implement that interface as a new plugin the replace the original plugin. For instance, people can use OpenGL plugin to replace D3D plugin in Ogre's world but do not need to restart the application.
+
+In NoahGameFrame's world, a plugin is a container which organises the modules, the class NFPluginManager manage all plugins and modules.
+
+### How to load the plugin?
+
+In NoahGameFrame's world, all plugin's name will be saved in a file named "Plugin.xml" where the folds is _Out/NFDataCfg/Debug or _Out/NFDataCfg/Release.
+
+Let us see the file's content:
+
+
+
+### How to add a new plugin?
+
+
+### How to add a new module?
+
 People who want to add a module must use the Macro REGISTER_MODULE to create the instance for that module in Install function.
+
 
 
 # 3 Props management concept
