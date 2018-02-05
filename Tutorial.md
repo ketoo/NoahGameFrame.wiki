@@ -40,18 +40,18 @@ Let us looks the third solution (NoahGameFrame):
 ## The advantages:
 It's easy for scaling.
 Supporting load balancing
-Supproting plugin mode
-Supproting interface oriented development
-Avoid sigle point problem
+Supporting plugin mode
+Supporting interface oriented development
+Avoid single point problem
 
 ## The disadvantages:
 More complex than the other solutions.
 
 ### Some other features:
 
-It clear to know from the archihtecture graph that the architecture includes Master Aerver, World Aerver, Game Aerver, Login Aerver and Proxy Server.
+It clear to know from the architecture graph that the architecture includes Master Server, World Server, Game Server, Login Server and Proxy Server.
 
-### Regarding to Master Server:
+### Regarding Master Server:
 
 The Master server (NFMasterNet_ServerPlugin) holding all Wolrd Server peers and Login Server peers.
 
@@ -64,8 +64,8 @@ The World Server holding all Game Server peers and Proxy Server peers. Besides, 
 
 # 2 The plugins and modules of NoahGameFrame
 
-A plugin is a container which organise the modules, the class PluginManager manage all plugins and modules.
-People who wants to add a module must use the Macro REGISTER_MODULE to create the instance for that module in Install function.
+A plugin is a container which organises the modules, the class PluginManager manage all plugins and modules.
+People who want to add a module must use the Macro REGISTER_MODULE to create the instance for that module in Install function.
 
 
 # 3 Props management concept
