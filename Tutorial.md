@@ -69,11 +69,58 @@ In NoahGameFrame's world, a plugin is a container which organises the modules, t
 
 ### How to load the plugin?
 
-In NoahGameFrame's world, all plugin's name will be saved in a file named "Plugin.xml" where the folds is _Out/NFDataCfg/Debug or _Out/NFDataCfg/Release.
+In NoahGameFrame's world, all plugin's name will be saved in a file named "Plugin.xml" where locating at _Out/NFDataCfg/Debug or _Out/NFDataCfg/Release.
 
-Let us see the file's content:
+Let us see the example:
 
 
+`<XML>
+	<GameServer>
+		<Plugin Name="NFKernelPlugin" />
+		<Plugin Name="NFConfigPlugin" />
+		<Plugin Name="NFGameServerPlugin" />
+		<Plugin Name="NFGameServerNet_ServerPlugin" />
+		<Plugin Name="NFGameServerNet_ClientPlugin" />
+		<Plugin Name="NFLogPlugin" />
+    	<ConfigPath Name="../" />		
+	</GameServer>
+</XML>`
+
+When we start the application with the args "-d Server=GameServer ID=3", the application will load the plugins from the GameServer section that show above. In this example there have 6 plugins: NFKernelPlugin, NFConfigPlugin, NFGameServerPlugin, NFGameServerNet_ServerPlugin, NFGameServerNet_ClientPlugin and NFLogPlugin.
+
+The arg "-d" means the application running with daemon mode (Only supporting Linux/mac/Unix), the arg "ID=3" means the applications' ID as 3.
+
+So, who will load those plugins?
+
+Absolutely is class NFCPluginManager. The class NFCPluginManager is a single mode class in the application.
+When the application started, the class NFCPluginManager will be created and start to load the file "Plugin.xml" to load all plugins.
+
+Below are the codes:
+
+`int main(int argc, char* argv[])
+{
+ProcessParameter(argc, argv);
+
+	NFCPluginManager::GetSingletonPtr()->Awake();
+	NFCPluginManager::GetSingletonPtr()->Init();
+	NFCPluginManager::GetSingletonPtr()->AfterInit();
+	NFCPluginManager::GetSingletonPtr()->CheckConfig();
+	NFCPluginManager::GetSingletonPtr()->ReadyExecute();
+
+while (true)
+        {
+            	std::this_thread::sleep_for(std::chrono::milliseconds(1));
+
+		NFCPluginManager::GetSingletonPtr()->Execute();
+    	}
+
+	NFCPluginManager::GetSingletonPtr()->BeforeShut();
+	NFCPluginManager::GetSingletonPtr()->Shut();
+
+	NFCPluginManager::GetSingletonPtr()->ReleaseInstance();
+
+return 0;
+}`
 
 ### How to add a new plugin?
 
@@ -81,7 +128,6 @@ Let us see the file's content:
 ### How to add a new module?
 
 People who want to add a module must use the Macro REGISTER_MODULE to create the instance for that module in Install function.
-
 
 
 # 3 Props management concept
