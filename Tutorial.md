@@ -76,15 +76,15 @@ Let us see the example:
 
 `
 <XML>
-	<GameServer>
-		<Plugin Name="NFKernelPlugin" />
-		<Plugin Name="NFConfigPlugin" />
-		<Plugin Name="NFGameServerPlugin" />
-		<Plugin Name="NFGameServerNet_ServerPlugin" />
-		<Plugin Name="NFGameServerNet_ClientPlugin" />
-		<Plugin Name="NFLogPlugin" />
-    	<ConfigPath Name="../" />		
-	</GameServer>
+    <GameServer>
+        <Plugin Name="NFKernelPlugin" />
+        <Plugin Name="NFConfigPlugin" />
+        <Plugin Name="NFGameServerPlugin" />
+        <Plugin Name="NFGameServerNet_ServerPlugin" />
+        <Plugin Name="NFGameServerNet_ClientPlugin" />
+        <Plugin Name="NFLogPlugin" />
+        <ConfigPath Name="../" />		
+        </GameServer>
 </XML>
 `
 
