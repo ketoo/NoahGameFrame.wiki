@@ -74,7 +74,7 @@ In NoahGameFrame's world, all plugin's name will be saved in a file named "Plugi
 Let us see the example:
 
 
-`<XML>
+```<XML>
     <GameServer>
         <Plugin Name="NFKernelPlugin" />
         <Plugin Name="NFConfigPlugin" />
@@ -84,7 +84,7 @@ Let us see the example:
         <Plugin Name="NFLogPlugin" />
         <ConfigPath Name="../" />		
     </GameServer>
-</XML>`
+</XML>```
 
 When we start the application with the args "-d Server=GameServer ID=3", the application will load the plugins from the GameServer section that show above. In this example there have 6 plugins: NFKernelPlugin, NFConfigPlugin, NFGameServerPlugin, NFGameServerNet_ServerPlugin, NFGameServerNet_ClientPlugin and NFLogPlugin.
 
@@ -97,7 +97,7 @@ When the application started, the class NFCPluginManager will be created and sta
 
 Below are the code:
 
-`int main(int argc, char* argv[])
+```int main(int argc, char* argv[])
 {
     ProcessParameter(argc, argv);
 
@@ -119,7 +119,7 @@ Below are the code:
     NFCPluginManager::GetSingletonPtr()->ReleaseInstance();
 
     return 0;
-}`
+}```
 
 
 The function LoadPluginConfig will be called in function NFCPluginManager::Awake(), the function LoadPluginConfig response for loading and paring the XML file. After that, the class NFCPluginManager will create a plugin instance for each plugin.
@@ -133,7 +133,7 @@ We can know from the Tutorial1 that the simplest plugin includes three classes, 
 
 The code is below:
 
-`class Tutorial1 : public NFIPlugin
+```class Tutorial1 : public NFIPlugin
 {
 public:
     Tutorial1(NFIPluginManager* p);
@@ -145,15 +145,15 @@ public:
     virtual void Install();
 
     virtual void Uninstall();
-};`
+};
 
-`NFIHelloWorld1
+NFIHelloWorld1
     : public NFIModule
 {
 
-};`
+};
 
-`class NFCHelloWorld1
+class NFCHelloWorld1
     : public NFIHelloWorld1
 {
 public:
@@ -169,7 +169,7 @@ public:
 
 protected:
 
-};`
+};```
 
 People who want to create a instance for one module, it's better to use the Macro REGISTER_MODULE to do this.
 By the way, if we want to use the other module inn one module, we can find a module by their interface class's name, such as:
