@@ -74,8 +74,7 @@ In NoahGameFrame's world, all plugin's name will be saved in a file named "Plugi
 Let us see the example:
 
 
-`
-<XML>
+`<XML>
     <GameServer>
         <Plugin Name="NFKernelPlugin" />
         <Plugin Name="NFConfigPlugin" />
@@ -84,9 +83,8 @@ Let us see the example:
         <Plugin Name="NFGameServerNet_ClientPlugin" />
         <Plugin Name="NFLogPlugin" />
         <ConfigPath Name="../" />		
-        </GameServer>
-</XML>
-`
+    </GameServer>
+</XML>`
 
 When we start the application with the args "-d Server=GameServer ID=3", the application will load the plugins from the GameServer section that show above. In this example there have 6 plugins: NFKernelPlugin, NFConfigPlugin, NFGameServerPlugin, NFGameServerNet_ServerPlugin, NFGameServerNet_ClientPlugin and NFLogPlugin.
 
