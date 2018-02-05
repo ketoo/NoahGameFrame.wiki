@@ -97,30 +97,31 @@ When the application started, the class NFCPluginManager will be created and sta
 
 Below are the codes:
 
-`int main(int argc, char* argv[])
+`
+int main(int argc, char* argv[])
 {
-ProcessParameter(argc, argv);
+    ProcessParameter(argc, argv);
 
-	NFCPluginManager::GetSingletonPtr()->Awake();
-	NFCPluginManager::GetSingletonPtr()->Init();
-	NFCPluginManager::GetSingletonPtr()->AfterInit();
-	NFCPluginManager::GetSingletonPtr()->CheckConfig();
-	NFCPluginManager::GetSingletonPtr()->ReadyExecute();
+    NFCPluginManager::GetSingletonPtr()->Awake();
+    NFCPluginManager::GetSingletonPtr()->Init();
+    NFCPluginManager::GetSingletonPtr()->AfterInit();
+    NFCPluginManager::GetSingletonPtr()->CheckConfig();
+    NFCPluginManager::GetSingletonPtr()->ReadyExecute();
 
-while (true)
-        {
-            	std::this_thread::sleep_for(std::chrono::milliseconds(1));
+    while (true)
+    {
+        std::this_thread::sleep_for(std::chrono::milliseconds(1));
+        NFCPluginManager::GetSingletonPtr()->Execute();
+    }
 
-		NFCPluginManager::GetSingletonPtr()->Execute();
-    	}
+    NFCPluginManager::GetSingletonPtr()->BeforeShut();
+    NFCPluginManager::GetSingletonPtr()->Shut();
 
-	NFCPluginManager::GetSingletonPtr()->BeforeShut();
-	NFCPluginManager::GetSingletonPtr()->Shut();
+    NFCPluginManager::GetSingletonPtr()->ReleaseInstance();
 
-	NFCPluginManager::GetSingletonPtr()->ReleaseInstance();
-
-return 0;
-}`
+    return 0;
+}
+`
 
 ### How to add a new plugin?
 
