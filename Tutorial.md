@@ -51,23 +51,22 @@ More complex than the other solutions.
 
 It clear to know from the archihtecture graph that the architecture includes Master Aerver, World Aerver, Game Aerver, Login Aerver and Proxy Server.
 
-## Regarding to Master Server:
+### Regarding to Master Server:
 
 The Master server (NFMasterNet_ServerPlugin) holding all Wolrd Server peers and Login Server peers.
 
 
-## ReagrRegardingding to World Server:
+### ReagrRegardingding to World Server:
 The World Server holding all Game Server peers and Proxy Server peers. Besides, the World Server response for reporting the Proxy State and Game State to the Master Server.
 
 
 
-## Regarding to plugin management and module management:
+
+# 2 The plugins and modules of NoahGameFrame
 
 A plugin is a container which organise the modules, the class PluginManager manage all plugins and modules.
 People who wants to add a module must use the Macro REGISTER_MODULE to create the instance for that module in Install function.
 
-
-# 2 The plugins and modules of NoahGameFrame
 
 # 3 Props management concept
 
