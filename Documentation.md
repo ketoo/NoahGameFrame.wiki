@@ -1,19 +1,53 @@
 # Architecture
 
-## Login Server
-
-### Login: Handling Client Peers
-### Login: Handling Login business
 
 ## Master Server
+Regarding to Master Server, the Master server (NFMasterNet_ServerPlugin) holding all Wolrd Server peers and Login Server peers.
 
 ### Master: Handling Login Server Peers
+
+#### OnLoginRegisteredProcess
+The Master called the OnLoginRegisteredProcess function when a Login Server registered to the Master Server
+
+#### OnRefreshLoginInfoProcess
+The Master called the OnLoginRegisteredProcess function when a Login Server reported the state to the Master Server
+
 ### Master: Handling World Server Peers
 
+#### OnWorldRegisteredProcess
+The Master called the OnWorldRegisteredProcess function when a World Server registered to the Master Server
+
+#### OnRefreshWorldInfoProcess
+The Master called the OnRefreshWorldInfoProcess function when a World Server reported the state to the Master Server
+
+## Login Server
+The Login Server (NFLoginNet_ServerPlugin) holding all client peers when the front-end first time connect to the back-end, once the front-end got the proxy infomation than discconnect from the Login Server.
+
+### Login: Handling Client Peers
+#### OnClientConnected
+The Login Servers call the OnClientConnected operation once the clients are connected to the Login Server.
+
 ## World Server
+The World Server holding all Game Server peers and Proxy Server peers. Besides, the World Server response for reporting the Proxy State and Game State to the Master Server.
+### OnGameServerRegisteredProcess
+
+### OnRefreshGameServerInfoProcess
+
+### ServerReport
+The World Servers call the ServerReport operation when the Proxy Server or Game Server connected to the World Server or discconected.
+
+### SynGameToProxy
+The World Servers call the SynGameToProxy operation when the Proxy Server or Game Server connected to the World Server or discconected.
+
+### Register
+The World Servers call the Register operation once after they are connected to the Master Server.
 
 ### Master: Handling Game Server Peers
+
 ### Master: Handling Proxy Server Peers
+#### OnProxyServerRegisteredProcess
+#### OnRefreshProxyServerInfoProcess
+
 ### Master: Reporting World states to the Master
 
 ## Game Server
