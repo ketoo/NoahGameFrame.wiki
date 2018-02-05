@@ -180,9 +180,12 @@ protected:
 People who want to create an instance for one module, it's better to use the Macro REGISTER_MODULE to do this.
 By the way, if we want to use the other module inn one module, we can find a module by their interface class's name, such as:
 
-```
-pKernelModule = pPluginManager->FindModule<NFIKernelModule>();
-pHelloWorld1 = pPluginManager->FindModule<NFIHelloWorld1>();
+```C++
+NFCHelloWorld1:: AfterInit()
+{
+    m_pKernelModule = pPluginManager->FindModule<NFIKernelModule>();
+    m_pHelloWorld1 = pPluginManager->FindModule<NFIHelloWorld1>();
+}
 ```
 
 # 3 Props management concept
