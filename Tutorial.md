@@ -250,10 +250,39 @@ Today, I'd like to talk about the new concept: logic classes!
 Don't write any code for your business model like above! Don't write any code for saving them to the database! Don'2 write any code for broadcasting their props to others! It's logic classes! Following, we will have a magical journey in NoahGameFrame's world, hold onto your seats!
 
 
-General speaking, all business classes are logic classes in NoahGameFrame's world. 
+General speaking, all business classes are logic classes in NoahGameFrame's world because a class named NFIProperty/NFCProperty can support any kind of prop.
+Now I show the example below:
 
+```C++
+class Dog
+{
+    NFIProperty DogID;
+    NFIProperty MaxHP;
+    NFIProperty HP;
+    NFIProperty MaxMP;
+    NFIProperty MP;
 
+    NFIProperty DogName;
+};
+```
 
+The xml file describes below:
+
+```XML
+<?xml version='1.0' encoding='utf-8' ?>
+<XML>
+	<Propertys>
+		<Property Id="DogID" Cache="0" Desc="Dog's ID" Force="0" Private="0" Public="0" Ref="0" Save="0" Type="string" Upload="0" />
+		<Property Id="MaxHP" Cache="0" Desc="Dog's MaxHP" Force="0" Private="0" Public="0" Ref="0" Save="0" Type="string" Upload="0" />
+		<Property Id="HP" Cache="0" Desc="Dog's HP" Force="0" Private="0" Public="0" Ref="0" Save="0" Type="int" Upload="0" />
+		<Property Id="MaxMP" Cache="0" Desc="Dog's MaxMP" Force="0" Private="0" Public="0" Ref="0" Save="0" Type="int" Upload="0" />
+		<Property Id="MP" Cache="0" Desc="Dog's MP" Force="0" Private="0" Public="0" Ref="0" Save="0" Type="int" Upload="0" />
+		<Property Id="DogName" Cache="0" Desc="Dog's Name" Force="0" Private="0" Public="0" Ref="0" Save="0" Type="int" Upload="0" />
+	</Propertys>
+	<Records>
+	</Records>
+</XML>
+```
 
 # 4 The advances in data-driven design
 
