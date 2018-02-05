@@ -1,6 +1,6 @@
 # 1 NoahGameFrame architecture intro
 
-Many years ago, I working as a front-end developer, it's hard to find an architecture that with a good object/data management feature, this is the reason I want to write a frame and using it in my workplace.
+Many years ago, I worked as a front-end developer, it's hard to find an architecture that with a good object/data management feature, this is the reason I want to write a frame and using it in my workplace.
 
 During my career, I learned Ogre, Mygui, Bigworld, and Unity3D, and I got some ideas form these frame especially BigWorld and Ogre. Now NoahGameFrame can be used as a solution in gaming field with high performance.
 
@@ -176,7 +176,7 @@ protected:
 ```
 
 People who want to create an instance for one module, it's better to use the Macro REGISTER_MODULE to do this.
-By the way, if we want to use the other module inn one module, we can find a module by their interface class's name, such as:
+By the way, if we want to use the other module we can find a module by their interface class's name, such as:
 
 ```C++
 NFCHelloWorld1::AfterInit()
