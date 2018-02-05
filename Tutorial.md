@@ -122,6 +122,8 @@ Below are the code:
 }`
 
 
+The function LoadPluginConfig will be called in function NFCPluginManager::Awake(), the function LoadPluginConfig response for loading and paring the XML file. After that, the class NFCPluginManager will create a plugin instance for each plugin.
+
 ### How to add a new plugin and a new module? 
 
 In Linux(Mac), a plugin is a .so file, but in windows, it is a .dll file.
@@ -176,15 +178,11 @@ protected:
 
 From the code we can see that 
 
-We can find a module by their interface class's name, such as;
-`
-pKernelModule = pPluginManager->FindModule<NFIKernelModule>()
-`
+We can find a module by their interface class's name, such as:
 
-The function LoadPluginConfig will be called in function NFCPluginManager::Awake(), the function LoadPluginConfig response for loading and paring the XML file. After that, the class NFCPluginManager will create a plugin instance for each plugin.
+`pKernelModule = pPluginManager->FindModule<NFIKernelModule>();`
 
-
-People who want to add a module must use the Macro REGISTER_MODULE to create the instance for that module in Install function.
+People who want to add a module must use the Macro REGISTER_MODULE to create the instance for that module in the function which override the function NFIPlugin::Install.
 
 # 3 Props management concept
 
