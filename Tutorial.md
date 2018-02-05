@@ -247,7 +247,7 @@ It's a hard time for developer especially when the needs change again and again.
 
 Today, I'd like to talk about the new concept: logic classes!
 
-Don't write any code for your business model like above! Don't write any code for saving them to the database! Don'2 write any code for broadcasting their props to others! It's logic classes! Following, we will have a magical journey in NoahGameFrame's world, hold onto your seats!
+Don't write any code for your business model like above! Don't write any code for saving them to the database! Don't write any code for broadcasting their props to others! It's logic classes! Following, we will have a magical journey in NoahGameFrame's world, hold onto your seats!
 
 
 General speaking, all business classes are logic classes in NoahGameFrame's world because a class named NFIProperty/NFCProperty can support any kind of prop.
