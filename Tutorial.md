@@ -63,7 +63,7 @@ The World Server holding all Game Server peers and Proxy Server peers. Besides, 
 
 # 2 The plugins and modules of NoahGameFrame
 
-When I was learning Ogre frame, the first concept I learned is the plugin, everything is plugin in Ogre's world. The author of Ogre abstract the importance interface for Ogre frame, such as file management interface, render engine interface, and scene management interface. People can just implement that interface as a new plugin the replace the original plugin. For instance, people can use OpenGL plugin to replace D3D plugin in Ogre's world but do not need to restart the application.
+When I was learning Ogre frame, the first concept I learned is the plugin, everything is the plugin in Ogre's world. The author of Ogre abstract the importance interface for Ogre frame, such as file management interface, render engine interface, and scene management interface. People can just implement that interface as a new plugin the replace the original plugin. For instance, people can use OpenGL plugin to replace D3D plugin in Ogre's world but do not need to restart the application.
 
 In NoahGameFrame's world, a plugin is a container which organises the modules, the class NFPluginManager manage all plugins and modules.
 
@@ -126,14 +126,14 @@ int main(int argc, char* argv[])
 ```
 
 
-The function LoadPluginConfig will be called in function NFCPluginManager::Awake(), the function LoadPluginConfig response for loading and paring the XML file. After that, the class NFCPluginManager will create a plugin instance for each plugin.
+The function LoadPluginConfig will be called in function NFCPluginManager::Awake(), the function LoadPluginConfig response for loading and parsing the XML file. After that, the class NFCPluginManager will create a plugin instance for each plugin.
 
 ### How to add a new plugin and a new module? 
 
 In Linux(Mac), a plugin is a .so file, but in windows, it is a .dll file.
 If we want to create a new plugin in NoahGameFrame's world, we would copy the project from Tutorial1, it's the best easiest way to create a new plugin.
 
-We can know from the Tutorial1 that the simplest plugin includes three classes, the one is a class inheritance NFIModule and the other two are the classes that inheritance the class NFIplugin.
+We can know from the Tutorial1 that the simplest plugin includes three classes, the one is a class inheritance NFIModule and the other two are the classes that inherit the class NFIplugin.
 
 The code is below:
 
@@ -177,7 +177,7 @@ protected:
 };
 ```
 
-People who want to create a instance for one module, it's better to use the Macro REGISTER_MODULE to do this.
+People who want to create an instance for one module, it's better to use the Macro REGISTER_MODULE to do this.
 By the way, if we want to use the other module inn one module, we can find a module by their interface class's name, such as:
 
 ```
