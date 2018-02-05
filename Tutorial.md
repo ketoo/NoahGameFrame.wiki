@@ -129,17 +129,15 @@ The function LoadPluginConfig will be called in function NFCPluginManager::Awake
 In Linux(Mac), a plugin is a .so file, but in windows, it is a .dll file.
 If we want to create a new plugin in NoahGameFrame's world, we would copy the project from Tutorial1, it's the best easiest way to create a new plugin.
 
-We can know from the Tutorial1 that the simplest plugin includes two classes, the one is a class inheritance NFIModule and the other one is a class inheritance plugin.
+We can know from the Tutorial1 that the simplest plugin includes three classes, the one is a class inheritance NFIModule and the other two are the classes that inheritance the class NFIplugin.
 
 The code is below:
 
 `class Tutorial1 : public NFIPlugin
 {
 public:
-    Tutorial1(NFIPluginManager* p)
-    {
-        pPluginManager = p;
-    }
+    Tutorial1(NFIPluginManager* p);
+
     virtual const int GetPluginVersion();
 
     virtual const std::string GetPluginName();
@@ -153,16 +151,13 @@ public:
     : public NFIModule
 {
 
-}`
+};`
 
 `class NFCHelloWorld1
     : public NFIHelloWorld1
 {
 public:
-    NFCHelloWorld1(NFIPluginManager* p)
-    {
-        pPluginManager = p;
-    }
+    NFCHelloWorld1(NFIPluginManager* p);
 
     virtual bool Init();
     virtual bool AfterInit();
