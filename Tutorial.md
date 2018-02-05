@@ -99,7 +99,7 @@ When the application started, the class NFCPluginManager will be created and sta
 
 Below are the code:
 
-...
+```
 int main(int argc, char* argv[])
 {
     ProcessParameter(argc, argv);
@@ -122,7 +122,8 @@ int main(int argc, char* argv[])
     NFCPluginManager::GetSingletonPtr()->ReleaseInstance();
 
     return 0;
-}```
+}
+```
 
 
 The function LoadPluginConfig will be called in function NFCPluginManager::Awake(), the function LoadPluginConfig response for loading and paring the XML file. After that, the class NFCPluginManager will create a plugin instance for each plugin.
@@ -136,7 +137,7 @@ We can know from the Tutorial1 that the simplest plugin includes three classes, 
 
 The code is below:
 
-...
+```
 class Tutorial1 : public NFIPlugin
 {
 public:
@@ -173,14 +174,16 @@ public:
 
 protected:
 
-};```
+};
+```
 
 People who want to create a instance for one module, it's better to use the Macro REGISTER_MODULE to do this.
 By the way, if we want to use the other module inn one module, we can find a module by their interface class's name, such as:
 
-`pKernelModule = pPluginManager->FindModule<NFIKernelModule>();`
-
-`pHelloWorld1 = pPluginManager->FindModule<NFIHelloWorld1>();`
+```
+pKernelModule = pPluginManager->FindModule<NFIKernelModule>();
+pHelloWorld1 = pPluginManager->FindModule<NFIHelloWorld1>();
+```
 
 # 3 Props management concept
 
