@@ -4,7 +4,7 @@ Many years ago, I working as a front-end developer, it's hard to find an archite
 
 During my career, I learned Ogre, Mygui, Bigworld, and Unity3D, and I got some ideas form these frame especially BigWorld and Ogre. Now NoahGameFrame can be used as a solution in gaming field with high performance.
 
-In the bad old days, many people write a networking library as a back-end architecture, it's hard to maintain and expand new module because all codes working together and the coupling is too high. Today I’ll talk about a new architecture, which has a great help when developing your project, I hope this architecture can open a new door for those people who now working with a bad architecture.
+In the bad old days, many people write a networking library as a back-end architecture, it's hard to maintain and expand new module because all code working together and the coupling is too high. Today I’ll talk about a new architecture, which has a great help when developing your project, I hope this architecture can open a new door for those people who now working with a bad architecture.
 
 All right, let us see the first solution in the bad old days...
 
@@ -95,7 +95,7 @@ So, who will load those plugins?
 Absolutely is class NFCPluginManager. The class NFCPluginManager is a single mode class in the application.
 When the application started, the class NFCPluginManager will be created and start to load the file "Plugin.xml" to load all plugins.
 
-Below are the codes:
+Below are the code:
 
 `int main(int argc, char* argv[])
 {
@@ -121,13 +121,70 @@ Below are the codes:
     return 0;
 }`
 
-### How to add a new plugin?
 
+### How to add a new plugin and a new module? 
 
-### How to add a new module?
+In Linux(Mac), a plugin is a .so file, but in windows, it is a .dll file.
+If we want to create a new plugin in NoahGameFrame's world, we would copy the project from Tutorial1, it's the best easiest way to create a new plugin.
+
+We can know from the Tutorial1 that the simplest plugin includes two classes, the one is a class inheritance NFIModule and the other one is a class inheritance plugin.
+
+The code is below:
+
+`class Tutorial1 : public NFIPlugin
+{
+public:
+    Tutorial1(NFIPluginManager* p)
+    {
+        pPluginManager = p;
+    }
+    virtual const int GetPluginVersion();
+
+    virtual const std::string GetPluginName();
+
+    virtual void Install();
+
+    virtual void Uninstall();
+};`
+
+`NFIHelloWorld1
+    : public NFIModule
+{
+
+}`
+
+`class NFCHelloWorld1
+    : public NFIHelloWorld1
+{
+public:
+    NFCHelloWorld1(NFIPluginManager* p)
+    {
+        pPluginManager = p;
+    }
+
+    virtual bool Init();
+    virtual bool AfterInit();
+
+    virtual bool Execute();
+
+    virtual bool BeforeShut();
+    virtual bool Shut();
+
+protected:
+
+};`
+
+From the code we can see that 
+
+We can find a module by their interface class's name, such as;
+`
+pKernelModule = pPluginManager->FindModule<NFIKernelModule>()
+`
+
+The function LoadPluginConfig will be called in function NFCPluginManager::Awake(), the function LoadPluginConfig response for loading and paring the XML file. After that, the class NFCPluginManager will create a plugin instance for each plugin.
+
 
 People who want to add a module must use the Macro REGISTER_MODULE to create the instance for that module in Install function.
-
 
 # 3 Props management concept
 
