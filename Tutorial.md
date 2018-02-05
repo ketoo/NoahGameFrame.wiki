@@ -152,14 +152,12 @@ public:
     virtual void Uninstall();
 };
 
-NFIHelloWorld1
-    : public NFIModule
+NFIHelloWorld1 : public NFIModule
 {
 
 };
 
-class NFCHelloWorld1
-    : public NFIHelloWorld1
+class NFCHelloWorld1 : public NFIHelloWorld1
 {
 public:
     NFCHelloWorld1(NFIPluginManager* p);
