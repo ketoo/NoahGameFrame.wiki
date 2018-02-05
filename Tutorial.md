@@ -74,7 +74,8 @@ In NoahGameFrame's world, all plugin's name will be saved in a file named "Plugi
 Let us see the example:
 
 
-...<XML>
+...
+<XML>
     <GameServer>
         <Plugin Name="NFKernelPlugin" />
         <Plugin Name="NFConfigPlugin" />
@@ -97,7 +98,8 @@ When the application started, the class NFCPluginManager will be created and sta
 
 Below are the code:
 
-...int main(int argc, char* argv[])
+...
+int main(int argc, char* argv[])
 {
     ProcessParameter(argc, argv);
 
@@ -133,7 +135,8 @@ We can know from the Tutorial1 that the simplest plugin includes three classes, 
 
 The code is below:
 
-...class Tutorial1 : public NFIPlugin
+...
+class Tutorial1 : public NFIPlugin
 {
 public:
     Tutorial1(NFIPluginManager* p);
