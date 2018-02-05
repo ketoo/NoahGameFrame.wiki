@@ -186,7 +186,7 @@ NFCHelloWorld1::AfterInit()
 };
 ```
 
-# 3 Logic class and props management concept
+# 3 The concept of logic class and props management
 
 In the old dark days, the programmer must write all the business classes by hand, for example:
 
