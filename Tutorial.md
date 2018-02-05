@@ -171,13 +171,11 @@ protected:
 
 };`
 
-From the code we can see that 
-
-We can find a module by their interface class's name, such as:
+People who want to create a instance for one module, it's better to use the Macro REGISTER_MODULE to do this.
+By the way, if we want to use the other module inn one module, we can find a module by their interface class's name, such as:
 
 `pKernelModule = pPluginManager->FindModule<NFIKernelModule>();`
-
-People who want to add a module must use the Macro REGISTER_MODULE to create the instance for that module in the function which override the function NFIPlugin::Install.
+`pHelloWorld1 = pPluginManager->FindModule<NFIHelloWorld1>();`
 
 # 3 Props management concept
 
