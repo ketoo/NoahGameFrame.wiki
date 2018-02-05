@@ -183,10 +183,77 @@ NFCHelloWorld1::AfterInit()
 {
     m_pKernelModule = pPluginManager->FindModule<NFIKernelModule>();
     m_pHelloWorld1 = pPluginManager->FindModule<NFIHelloWorld1>();
-}
+};
 ```
 
-# 3 Props management concept
+# 3 Logic class and props management concept
+
+In the old dark days, the programmer must write all the business classes by hand, for example:
+
+If the business requirements need a dog, then we do these below:
+
+```C++
+class Dog
+{
+    int nDogID;
+    std::string strDogName;
+};
+```
+
+
+
+One day, the designers have a new idea, our dogs need HP and MP! Then we do these below:
+
+```C++
+class Dog
+{
+    int nDogID;
+    int nMaxHP;
+    int nHP;
+    int nMaxMP;
+    int nMP;
+
+    std::string strDogName;
+
+    std::list<DogFriend> lDogFriendList;
+};
+```
+
+Another day the designer said: our dogs need friends! Then we do these below:
+
+
+```C++
+class DogFriend
+{
+    int nDogID;
+    std::string strDogName;
+};
+
+class Dog
+{
+    int nDogID;
+    int nMaxHP;
+    int nHP;
+    int nMaxMP;
+    int nMP;
+
+    std::string strDogName;
+
+    std::list<DogFriend> lDogFriendList;
+};
+```
+
+It's a hard time for developer especially when the needs change again and again.
+
+Today, I'd like to talk about the new concept: logic classes!
+
+Don't write any code for your business model like above! Don't write any code for saving them to the database! Don'2 write any code for broadcasting their props to others! It's logic classes! Following, we will have a magical journey in NoahGameFrame's world, hold onto your seats!
+
+
+General speaking, all business classes are logic classes in NoahGameFrame's world. 
+
+
+
 
 # 4 The advances in data-driven design
 
