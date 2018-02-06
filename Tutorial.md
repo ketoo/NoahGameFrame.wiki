@@ -266,21 +266,45 @@ class Dog
 };
 ```
 
+After that, we use a PropertyManager to manage this props, below is the code:
+
+```C++
+class NFPropertyManager
+{
+    bool AddProp(const std::string& strPropName);
+
+    std::map<std::string, NFIProperty>
+};
+
+class Dog
+{
+    Dog()
+    {
+        mPropertyManager.AddProp(DogID);
+        mPropertyManager.AddProp(MaxHP);
+        mPropertyManager.AddProp(HP);
+        mPropertyManager.AddProp(MaxMP);
+        mPropertyManager.AddProp(MP);
+        mPropertyManager.AddProp(DogName);
+    }
+
+    NFPropertyManager mPropertyManager;
+};
+```
+
 The xml file describes below:
 
 ```XML
 <?xml version='1.0' encoding='utf-8' ?>
 <XML>
-	<Propertys>
-		<Property Id="DogID" Cache="0" Desc="Dog's ID" Force="0" Private="0" Public="0" Ref="0" Save="0" Type="string" Upload="0" />
-		<Property Id="MaxHP" Cache="0" Desc="Dog's MaxHP" Force="0" Private="0" Public="0" Ref="0" Save="0" Type="string" Upload="0" />
-		<Property Id="HP" Cache="0" Desc="Dog's HP" Force="0" Private="0" Public="0" Ref="0" Save="0" Type="int" Upload="0" />
-		<Property Id="MaxMP" Cache="0" Desc="Dog's MaxMP" Force="0" Private="0" Public="0" Ref="0" Save="0" Type="int" Upload="0" />
-		<Property Id="MP" Cache="0" Desc="Dog's MP" Force="0" Private="0" Public="0" Ref="0" Save="0" Type="int" Upload="0" />
-		<Property Id="DogName" Cache="0" Desc="Dog's Name" Force="0" Private="0" Public="0" Ref="0" Save="0" Type="int" Upload="0" />
-	</Propertys>
-	<Records>
-	</Records>
+    <Propertys>
+        <Property Id="DogID" Cache="0" Desc="Dog's ID" Force="0" Private="0" Public="0" Ref="0" Save="0" Type="string" Upload="0" />
+        <Property Id="MaxHP" Cache="0" Desc="Dog's MaxHP" Force="0" Private="0" Public="0" Ref="0" Save="0" Type="string" Upload="0" />
+        <Property Id="HP" Cache="0" Desc="Dog's HP" Force="0" Private="0" Public="0" Ref="0" Save="0" Type="int" Upload="0" />
+        <Property Id="MaxMP" Cache="0" Desc="Dog's MaxMP" Force="0" Private="0" Public="0" Ref="0" Save="0" Type="int" Upload="0" />
+        <Property Id="MP" Cache="0" Desc="Dog's MP" Force="0" Private="0" Public="0" Ref="0" Save="0" Type="int" Upload="0" />
+        <Property Id="DogName" Cache="0" Desc="Dog's Name" Force="0" Private="0" Public="0" Ref="0" Save="0" Type="int" Upload="0" />
+    </Propertys>
 </XML>
 ```
 
