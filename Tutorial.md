@@ -292,7 +292,11 @@ class Dog
 };
 ```
 
-The xml file describes below:
+By now we can clear to know that it's a great way to configure these props with a JSON file or XML file rather than call the function "NFPropertyManager::AddProp" in the constructor when creating an object.
+
+So, the next step is to design a module for loading that XML file and call the function "NFPropertyManager::AddProp" automatically when creating an object.
+
+First of all, the XML file describes below:
 
 ```XML
 <?xml version='1.0' encoding='utf-8' ?>
@@ -307,6 +311,23 @@ The xml file describes below:
     </Propertys>
 </XML>
 ```
+
+
+What means of the fields?
+
+Id: The prop's name, for example, DogName and HP.
+Cache: Ture: save the prop into Redis
+Desc: Just a description for this prop, let designer easy to remember what mean of this prop.
+Force:
+Private: Ture: send the data to the client when the data changed.
+Public: Ture: send the data to the clients who around the object (in the view area) when the data changed.
+Ref: Ture: ref to another data (please set it as false before you know NF deeply)
+Save: Ture: save the prop to Mysql or other databases.
+Type: The type of this prop, such as int, float, string, object, vector2, vector3, 
+Upload: Allowing the client to upload the data to back-end and override the back-end's data.
+
+
+We can know from the XML file that we can add all the props we need in the XML file and load them create different object with different props.
 
 # 4 The advances in data-driven design
 
