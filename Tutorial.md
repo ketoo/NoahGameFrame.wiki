@@ -147,7 +147,10 @@ public:
 
     virtual const std::string GetPluginName();
 
-    virtual void Install();
+    virtual void Install()
+    {
+        REGISTER_MODULE(pPluginManager, NFIHelloWorld1, NFCHelloWorld1);
+    }
 
     virtual void Uninstall();
 };
@@ -254,6 +257,19 @@ General speaking, all business classes are logic classes in NoahGameFrame's worl
 Now I show the example below:
 
 ```C++
+class NFIProperty
+{
+    int64 GetInt();
+    float GetFloat();
+    string GetString();
+    GUID GetObject();
+
+    void SetInt(Int64 value);
+    void SetFloat(float value);
+    void  SetString(string value);
+    void SetObject(GUIDvalue);
+};
+
 class Dog
 {
     NFIProperty DogID;
@@ -272,6 +288,7 @@ After that, we use a PropertyManager to manage this props, below is the code:
 class NFPropertyManager
 {
     bool AddProp(const std::string& strPropName);
+    NFIProperty GetProp(const std::string& strPropName);
 
     std::map<std::string, NFIProperty>
 };
@@ -326,10 +343,22 @@ Save: Ture: save the prop to Mysql or other databases.
 Type: The type of this prop, such as int, float, string, object, vector2, vector3, 
 Upload: Allowing the client to upload the data to back-end and override the back-end's data.
 
+We can know from the XML file that we can add all the props we need in the XML file and load them create the different object with different props.
 
-We can know from the XML file that we can add all the props we need in the XML file and load them create different object with different props.
+By now, we can add any kind of props as we need and don't write any code for these under NoahGameFrame, this mode I called virtual logic class.
+
 
 # 4 The advances in data-driven design
+
+The data-driven like the test-driven development 
+
+Test-driven development means we would design the interface for tester and design the testing case, after that the developer implement the interface.
+
+
+
+
+
+
 
 # 5 The object management of NoahGameFrame
 
