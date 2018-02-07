@@ -350,9 +350,10 @@ By now, we can add any kind of props as we need and don't write any code for the
 
 # 4 The advances in data-driven design
 
-The data-driven like the test-driven development 
+The data-driven development likes the test-driven development 
 
-Test-driven development means we would design the interface for tester and design the testing case, after that the developer implement the interface.
+Test-driven development means we would design the interface for tester and design the testing case, after that the developer implement the interface. The same is true for developing that we would design the product's data.
+
 
 
 
