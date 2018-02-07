@@ -354,8 +354,16 @@ The data-driven development likes the test-driven development
 
 Test-driven development means we would design the interface for tester and design the testing case, after that the developer implement the interface. The same is true for developing that we would design the product's data first.
 
-General speaking, data and driven mode are the two part of data-driven development, I'd like to talk about the driven mode that base on the virtual logic class.
+General speaking, data and driven mode are the two parts of data-driven development, in this section, I'd like to talk about the driven mode that base on the virtual logic class (data).
 
+
+In traditional gaming programming, the workflow is:
+
+analysis business -> design dynamic business struct -> design static configuration struct -> coding (loading configuration file and implemente the needs) -> release version
+
+In NoahGameFrame, the workflow is:
+
+analysis business -> design business interface -> coding (just implemente the needs) -> release version
 
 
 
