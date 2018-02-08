@@ -348,7 +348,7 @@ We can know from the XML file that we can add all the props we need in the XML f
 By now, we can add any kind of props as we need and don't write any code for these under NoahGameFrame, this mode I called virtual logic class.
 
 
-# 4 The advances in data-driven design
+# 4 The data-driven programming
 
 The data-driven development likes the test-driven development 
 
