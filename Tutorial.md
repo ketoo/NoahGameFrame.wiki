@@ -332,16 +332,16 @@ First of all, the XML file describes below:
 
 What means of the fields?
 
-Id: The prop's name, for example, DogName and HP.
-Cache: Ture: save the prop into Redis
-Desc: Just a description for this prop, let designer easy to remember what mean of this prop.
-Force:
-Private: Ture: send the data to the client when the data changed.
-Public: Ture: send the data to the clients who around the object (in the view area) when the data changed.
-Ref: Ture: ref to another data (please set it as false before you know NF deeply)
-Save: Ture: save the prop to Mysql or other databases.
-Type: The type of this prop, such as int, float, string, object, vector2, vector3, 
-Upload: Allowing the client to upload the data to back-end and override the back-end's data.
+* Id: The prop's name, for example, DogName and HP.
+* Cache: Ture: save the prop into Redis
+* Desc: Just a description for this prop, let designer easy to remember what mean of this prop.
+* Force:
+* Private: Ture: send the data to the client when the data changed.
+* Public: Ture: send the data to the clients who around the object (in the view area) when the data changed.
+* Ref: Ture: ref to another data (please set it as false before you know NF deeply)
+* Save: Ture: save the prop to Mysql or other databases.
+* Type: The type of this prop, such as int, float, string, object, vector2, vector3, 
+* Upload: Allowing the client to upload the data to back-end and override the back-end's data.
 
 We can know from the XML file that we can add all the props we need in the XML file and load them create the different object with different props.
 
