@@ -426,7 +426,7 @@ bool NFCProperty::SetInt(const NFINT64 value)
     mxData->SetInt(value);
 
     //trigger
-    **OnEventHandler(oldValue, value);**
+    OnEventHandler(oldValue, value);
 
     return true;
 }
@@ -450,7 +450,7 @@ int NFCProperty::OnEventHandler(const NFIDataList::TData& oldVar, const NFIDataL
         PROPERTY_EVENT_FUNCTOR_PTR& pFunPtr = *it;
         PROPERTY_EVENT_FUNCTOR* pFunc = pFunPtr.get();
 
-        **pFunc->operator()(mSelf, msPropertyName, oldVar, newVar);**
+        pFunc->operator()(mSelf, msPropertyName, oldVar, newVar);
     }
 
     return 0;
