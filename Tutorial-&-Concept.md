@@ -57,7 +57,7 @@ The Master server (NFMasterNet_ServerPlugin) holding all Wolrd Server peers and 
 
 
 ### ReagrRegardingding to World Server:
-The World Server holding all Game Server peers and Proxy Server peers. Besides, the World Server response for reporting the Proxy State and Game State to the Master Server.
+The World Server holding all Game Server peers and Proxy Server peers. Besides, the World Server response for reporting the Proxy-State and Game State to the Master Server.
 
 
 
@@ -155,7 +155,7 @@ public:
     virtual void Uninstall();
 };
 
-NFIHelloWorld1 : public NFIModule
+NFIHelloWorld1: public NFIModule
 {
 
 };
@@ -458,7 +458,7 @@ Yes, it's an observer pattern!
 
 The class NFDataList::TData it is the same mean as the object of java/c#.
 
-
+By now we can know that when we change the data then the observer will call the callback function which we register! So we can monitor the value of the props and add logic function. For example, we want to add some items for some players when the level is changed, we just need to register a function as the callback function of the property named "Level", then we can add items for that players. it's easy to divide a big function into several small functions to reduce the coupling.
 
 
 # 5 The object management of NoahGameFrame
@@ -469,4 +469,12 @@ The class NFDataList::TData it is the same mean as the object of java/c#.
 
 # 8 Parallel computing
 
-Genneral speaking, parallel computing is a type of computation in which many calculations or the execution of processes are carried out simultaneously. Large problems can often be divided into smaller ones, which can then be solved at the same time.
+General speaking, parallel computing is a type of computation in which many calculations or the execution of processes are carried out simultaneously. Large problems can often be divided into smaller ones, which can then be solved at the same time.
+
+# 9 Data tracking
+
+# 10 Networking module
+
+# 11 Saving data for players
+
+# 12 Fighting with monster
