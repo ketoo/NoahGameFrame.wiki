@@ -466,3 +466,7 @@ The class NFDataList::TData it is the same mean as the object of java/c#.
 # 6 The data mapping of NoahGameFrame
 
 # 7 Interface Oriented Design and Data Oriented Design
+
+# 8 Parallel computing
+
+Genneral speaking, parallel computing is a type of computation in which many calculations or the execution of processes are carried out simultaneously. Large problems can often be divided into smaller ones, which can then be solved at the same time.
