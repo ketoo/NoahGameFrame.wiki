@@ -46,23 +46,23 @@ The Master called the OnWorldRegisteredProcess function when a World Server regi
 The Master called the OnRefreshWorldInfoProcess function when a World Server reported the state to the Master Server
 
 ## Login Server
-The Login Server (NFLoginNet_ServerPlugin) holding all client peers when the front-end first time connect to the back-end, once the front-end got the proxy infomation than discconnect from the Login Server.
+The Login Server (NFLoginNet_ServerPlugin) holding all client peers when the front-end first time connect to the back-end, once the front-end got the proxy information than disconnect from the Login Server.
 
 ### Login: Handling Client Peers
 #### OnClientConnected
 The Login Servers call the OnClientConnected operation once the clients are connected to the Login Server.
 
 ## World Server
-The World Server holding all Game Server peers and Proxy Server peers. Besides, the World Server response for reporting the Proxy State and Game State to the Master Server.
+The World Server holding all Game Server peers and Proxy Server peers. Besides, the World Server response for reporting the Proxy-State and Game State to the Master Server.
 ### OnGameServerRegisteredProcess
 
 ### OnRefreshGameServerInfoProcess
 
 ### ServerReport
-The World Servers call the ServerReport operation when the Proxy Server or Game Server connected to the World Server or discconected.
+The World Servers call the ServerReport operation when the Proxy Server or Game Server connected to the World Server or disconnected.
 
 ### SynGameToProxy
-The World Servers call the SynGameToProxy operation when the Proxy Server or Game Server connected to the World Server or discconected.
+The World Servers call the SynGameToProxy operation when the Proxy Server or Game Server connected to the World Server or disconnected.
 
 ### Register
 The World Servers call the Register operation once after they are connected to the Master Server.
@@ -78,7 +78,7 @@ The World Servers call the Register operation once after they are connected to t
 ## Game Server
 
 ### Game Server: Handling Proxy Peers
-### Game Server: Reporting Game States to the World
+### Game Server: Reporting the Game States to the World
 
 ## Proxy Server
 
@@ -94,6 +94,14 @@ The World Servers call the Register operation once after they are connected to t
 # Configuration for business
 
 # Load Balancing workflow
+
+In the NoahGameFrame world, all proxy connect to the world sever and response for routing the net data between clients and game servers, below is the chart about this:
+
+![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/networking-balancing.png)
+
+
+We can 
+
 
 # Scaling workflow
 
