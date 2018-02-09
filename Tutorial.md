@@ -356,16 +356,62 @@ Test-driven development means we would design the interface for tester and desig
 
 General speaking, data and driven mode are the two parts of data-driven development, in this section, I'd like to talk about the driven mode that base on the virtual logic class (data).
 
-
 In traditional gaming programming, the workflow is:
 
-analysis business -> design dynamic business struct -> design static configuration struct -> coding (loading configuration file and implemente the needs) -> release version
+Analyzing the business -> designing dynamic business struct -> designing static configuration struct by developer -> coding (loading configuration file and implement the needs) -> release version
 
 In NoahGameFrame, the workflow is:
 
-analysis business -> design business interface -> coding (just implemente the needs) -> release version
+Analyzing the business (using excel generate the configuration/data struct automatically) -> designing business interface -> coding (just implement the needs) -> release version
+
+We can clear to know from the workflow that it can generate the configuration/data struct automatically when the developer analyzing the business with the designer, it's the way to design the logic class.
+
+When we have the logic class struct and create an instance, we can add an observer for these class, below are the examples:
 
 
+
+```C++
+class NFIProperty
+{
+    int64 GetInt();
+    float GetFloat();
+    string GetString();
+    GUID GetObject();
+
+    void SetInt(Int64 value);
+    void SetFloat(float value);
+    void  SetString(string value);
+    void SetObject(GUIDvalue);
+
+###    void RegisterCallback(PROPERTY_EVENT_FUNCTOR_PTR cb);
+###    int OnEventHandler(NFIDataList::TData oldVar, NFIDataList::TData newVar);
+
+###    vector<PROPERTY_EVENT_FUNCTOR_PTR> mtPropertyCallback;
+};
+
+class NFPropertyManager
+{
+    bool AddProp(const std::string& strPropName);
+    NFIProperty GetProp(const std::string& strPropName);
+
+    std::map<std::string, NFIProperty>
+};
+
+class Dog
+{
+    Dog()
+    {
+        mPropertyManager.AddProp(DogID);
+        mPropertyManager.AddProp(MaxHP);
+        mPropertyManager.AddProp(HP);
+        mPropertyManager.AddProp(MaxMP);
+        mPropertyManager.AddProp(MP);
+        mPropertyManager.AddProp(DogName);
+    }
+
+    NFPropertyManager mPropertyManager;
+};
+```
 
 
 
