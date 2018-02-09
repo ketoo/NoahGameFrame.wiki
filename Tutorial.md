@@ -366,8 +366,7 @@ Analyzing the business (using excel generate the configuration/data struct autom
 
 We can clear to know from the workflow that it can generate the configuration/data struct automatically when the developer analyzing the business with the designer, it's the way to design the logic class.
 
-When we have the logic class struct and create an instance, we can add an observer for these class, below are the examples:
-
+After we have the logic class struct, then we can add an observer for these classes, below are the examples:
 
 
 ```C++
@@ -394,8 +393,6 @@ class NFIProperty
 };
 ```
 
-Next, we using these interface and trigger the event, then we can see the process-folw.
-
 First of all, we would register a handler into the property:
 
 ```
@@ -405,7 +402,7 @@ void NFCProperty::RegisterCallback(const PROPERTY_EVENT_FUNCTOR_PTR& cb)
 }
 ```
 
-Then we change the value of this property:
+Then we change the value of this property, it will trigger the event handler automatically.
 
 ```
 bool NFCProperty::SetInt(const NFINT64 value)
@@ -432,7 +429,7 @@ bool NFCProperty::SetInt(const NFINT64 value)
 }
 ```
 
-Then the trigger working:
+Finnally the trigger working:
 
 ```
 int NFCProperty::OnEventHandler(const NFIDataList::TData& oldVar, const NFIDataList::TData& newVar)
@@ -456,6 +453,11 @@ int NFCProperty::OnEventHandler(const NFIDataList::TData& oldVar, const NFIDataL
     return 0;
 }
 ```
+
+Yes, it's an observer pattern!
+
+The class NFDataList::TData it is the same mean as the object of java/c#.
+
 
 
 
