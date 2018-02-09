@@ -463,6 +463,16 @@ By now we can know that when we change the data then the observer will call the 
 
 # 5 The object management of NoahGameFrame
 
+All we are know that everything is an object.
+
+In the NoahGameFrame world, everything is an NFCObject/NFIObject, this object can include any props and can be used as an object such as NPC, monster, item or player, therefore you don't need to design your business class/struct such as the dog, cat and so on, sometimes we can compare the NFIObject to the model of MVC.
+
+The object management of class NFIObject is class NFIKernelModule which have provide many interfaces for operating the object, such as:
+
+1. CreateObject
+2. DestroyObject
+
+
 # 6 The data mapping of NoahGameFrame
 
 # 7 Interface Oriented Design and Data Oriented Design
