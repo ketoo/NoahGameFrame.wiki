@@ -10,18 +10,17 @@
 
 ### How to debug the hello world1 with VS?
 
-1. Opening the file _Out\NFDataCfg\Debug\Plugin.xml and find the section <TutorialServer> then change the plugin "Tutorial4Plugin" as "Tutorial1"
+1. Open the file _Out\NFDataCfg\Debug\Plugin.xml and find the section <TutorialServer> then change the plugin "Tutorial4Plugin" as "Tutorial1"
 
-2. Setting the project named "NFPluginLoader" as the startup project
+2. Set the project named "NFPluginLoader" as the startup project
 
-3. Setting the debugging command arguments as "Server=TutorialServer ID=0"
+3. Set the debugging command arguments as "Server=TutorialServer ID=0"
 
-4. Setting the debugging working directory as "$(SolutionDir)\_Out\$(Configuration)\"
+4. Set the debugging working directory as "$(SolutionDir)\_Out\$(Configuration)\"
 
-5. Running the project named "NFPluginLoader" in VS
+5. Run the project named "NFPluginLoader" in VS
 
 **PS: if you want to debug other tutorial plugins please find them in the directory "_Out\Debug" and change the "Tutorial4Plugin" as its name in the file "_Out\NFDataCfg\Debug\Plugin.xml"**
-
 
 
 # Architecture
