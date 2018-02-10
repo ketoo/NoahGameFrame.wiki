@@ -85,29 +85,6 @@ The World Servers call the Register operation once after they are connected to t
 ### Proxy Server: Handling Client Peers
 ### Proxy Server: Reporting Proxy States to the Master
 
-# Compiling & deploy
-
-# Networking
-
-The networking of NoahGameFrame using TCP protocol to communicate between different server, addition, using Protocol-buf to help pack and unpack the TCP stream.
-
-About the sticking of TCP stream:
-
-![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/tcp_stream.png)
-
-### Http supportting
-
-### Sync feature
-
-Using HTTP and coroutine to support the sync feature, even though it's a sync function, it doesn't block the main thread!
-
-### Async feature
-
-Base on Libevent, you need to add a callback function when using the async HTTP feature.
-
-# Data Persistence
-
-# Configuration for business
 
 # Load Balancing workflow
 
@@ -141,3 +118,27 @@ Below the chart shows the flow about how to swap from scene 1 (group 4) to scene
 ![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/scene_group.png)
 
 # Broadcast
+
+# Compiling & deploy
+
+# Networking
+
+The networking of NoahGameFrame using TCP protocol to communicate between different server, addition, using Protocol-buf to help pack and unpack the TCP stream.
+
+About the sticking of TCP stream:
+
+![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/tcp_stream.png)
+
+### Http supportting
+
+### Sync feature
+
+Using HTTP and coroutine to support the sync feature, even though it's a sync function, it doesn't block the main thread!
+
+### Async feature
+
+Base on Libevent, you need to add a callback function when using the async HTTP feature.
+
+# Data Persistence
+
+# Configuration for business
