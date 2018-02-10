@@ -31,7 +31,7 @@ Are read the readme on the main page? https://github.com/ketoo/NoahGameFrame
 ![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/NF_server_arch.png)
 
 ## Master Server
-Regarding to Master Server, the Master server (NFMasterNet_ServerPlugin) holding all Wolrd Server peers and Login Server peers.
+Regarding to Master Server, the plugin named NFMasterNet_ServerPlugin holding all Wolrd Server peers and Login Server peers.
 
 ### Master: Handling Login Server Peers
 
