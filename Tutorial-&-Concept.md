@@ -472,10 +472,11 @@ All we are know that everything is an object.
 
 In the NoahGameFrame world, everything is an NFCObject/NFIObject, this object can include any props and can be used as an object such as NPC, monster, item or player, therefore you don't need to design your business class/struct such as the dog, cat and so on, sometimes we can compare the NFIObject to the model of MVC.
 
-By the way, all objects must exist in a group unit.
-A scene unit likes a building with many group unit, and a group unit likes a layout of this building, more remarkable, all group in one scene has the same data but the objects.
+By the way, all objects must exist in a group unit, actually, the players create a room just creating a new group.
 
-When the application starts, the scene management will create one group (group 0) for each scene as the base group, all players who want to switch to the scene must switch to the base group first, then switch to the goal group (maybe allocate a new group every time). Correspondently, when a player want to leave from one scene, the player must switch to the base group from its group, then switch the scene.
+A scene unit likes a high building with many stories, and a group unit likes one floor of this building, more remarkable, all groups in one scene have the same data but the objects (NPC, monster, player).
+
+When the application starts, the scene management will create one group (group 0, nonremovable) as the base group for each scene, all players who want to switch to the scene must switch to the base group first, then switch to the goal group (maybe allocate a new group every time). Correspondently, when a player want to leave from one scene, the player must switch to the base group from its group, then switch the scene.
 
 The graph about the relationship between the group and the scene is below:
 
