@@ -330,7 +330,7 @@ First of all, the XML file describes below:
 ```
 
 
-What means of the fields?
+What means of these fields?
 
 * Id: The prop's name, for example, DogName and HP.
 * Cache: Ture: save the prop into Redis
@@ -513,11 +513,85 @@ The object management of class NFIObject is class NFIKernelModule which have pro
     virtual const NFVector3& GetPropertyVector3(const NFGUID& self, const std::string& strPropertyName);
 ```
 
-The sequence diagram of creating the instance for logic class is below:
+The sequence diagram of creating the instance for the logic class is below:
 
 ![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/createobject.png)
 
 # 6 The data mapping of NoahGameFrame
+
+In the NoahGameFrame world, we have an advanced data mapping system which relates to the logic class. Do you remember these fields of the property system?
+
+* Id: The prop's name, for example, DogName and HP.
+* Cache: Ture: save the prop into Redis
+* Desc: Just a description for this prop, let designer easy to remember what mean of this prop.
+* Force:
+* Private: Ture: send the data to the client when the data changed.
+* Public: Ture: send the data to the clients who he can see when the data changed.
+* Ref: Ture: ref to another data (please set it as false before you know NF deeply)
+* Save: Ture: save the prop to Mysql or other databases.
+* Type: The type of this prop, such as int, float, string, object, vector2, vector3, 
+* Upload: Allowing the client to upload the data to back-end and override the back-end's data. 
+
+Yes, how we data mapping dependence these fields especial the fields **Type**, **Private** and **Public**.
+
+Normally, all complex data struct come from the base data type such as int, float(double), string, vector2, and vector3. Of course, we added a class name NFGUID in NoahGameFrame as the object's identity.
+
+So, we just support six types data
+
+```
+message Ident//The base protocol can not be transfer directly
+{ 
+    required int64		svrid = 1;
+    required int64      index = 2;
+}
+message Vector2//The base protocol can not be transfer directly
+{ 
+    required float		x = 1;
+    required float      y = 2;
+}
+message Vector3//The base protocol can not be transfer directly
+{ 
+    required float		x = 1;
+    required float      y = 2;
+    required float      z = 3;
+}
+////////////////////////BaseCommon/////////////////////////////
+message PropertyInt//The base protocol can not be transfer directly
+{ 
+    required bytes     property_name = 1;
+    required int64      data = 2;
+}
+
+message PropertyFloat//The base protocol cannot be transfer directly
+{ 
+    required bytes     property_name = 1;
+    required float      data = 2;
+}
+
+message PropertyString//The base protocol cannot be transfer directly
+{ 
+    required bytes     property_name = 1;
+    required bytes     data = 2;
+}
+
+message PropertyObject//The base protocol cannot be transfer directly
+{ 
+    required bytes     property_name = 1;
+    required Ident      data = 2;
+}
+
+message PropertyVector2//The base protocol cannot be transfer directly
+{ 
+    required bytes     property_name = 1;
+    required Vector2      data = 2;
+}
+
+message PropertyVector3//The base protocol cannot be transfer directly
+{ 
+    required bytes     property_name = 1;
+    required Vector3      data = 2;
+}
+```
 
 # 7 Interface Oriented Design and Data Oriented Design
 
