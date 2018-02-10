@@ -122,7 +122,7 @@ For the type of games like LOL and DOTA, the solution is:
 
 Swapping between two scenes:
 
-Below the chart shows the flow about how to swap from scene 1 (group 4) to scene 2 (group 6):
+Below the chart shows the flow about how to swap from the scene 1 (group 4) to the scene 2 (group 6):
 ![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/swap_scene.png)
 
 
