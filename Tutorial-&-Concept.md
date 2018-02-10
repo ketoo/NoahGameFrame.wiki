@@ -503,6 +503,9 @@ The object management of class NFIObject is class NFIKernelModule which have pro
     virtual const NFVector3& GetPropertyVector3(const NFGUID& self, const std::string& strPropertyName);
 ```
 
+The sequence diagram of creating the instance for logic class is below:
+
+![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/createobject.png)
 
 # 6 The data mapping of NoahGameFrame
 
