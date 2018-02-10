@@ -615,20 +615,20 @@ message ObjectPropertyVector3
 }
 ```
 
-Now we have the data struct designed by Protocol-buf, if we want to send some message we can send these structs to the clients. For example, we want to send the "Level" information to the client (Toturial2):
+Now we have the data struct designed by Protocol-buf, if we want to send some message we can send these structs to the clients. For example, we want to send the "Level" information to the client, below is the pseudocode:
 
 1. We would add the monitor/observer for the property named "Level"
 
-```
+```C++
 bool NFCHelloWorld2::AfterInit()
 {
      NFIObject* pObject = new NFCObject(NFGUID(0, 1), pPluginManager);
 
-    //add a property name is "World" of this object, actually, this step will be done automatically by NoahGaneFrame
-    pObject->GetPropertyManager()->AddProperty(pObject->Self(), "World", TDATA_INT);
+    //add a property for this object, actually, this step will be done automatically by NoahGaneFrame
+    pObject->GetPropertyManager()->AddProperty(pObject->Self(), "Level", TDATA_INT);
    
-    //add a callback function for "world" property
-    pObject->AddPropertyCallBack("World", this, &NFCHelloWorld2::OnPropertyCallBackEvent);
+    //add a callback function for "Level" property
+    pObject->AddPropertyCallBack("Level", this, &NFCHelloWorld2::OnPropertyCallBackEvent);
     
     //set the "world" property value as 2222[than the function "HelloWorld2::OnPropertyCallBackEvent" will be called]
     pObject->SetPropertyInt("World", 2222);
@@ -646,12 +646,42 @@ int NFCHelloWorld2::OnPropertyCallBackEvent( const NFGUID& self, const std::stri
 
 2. We pack the message body as a string stream by Protocol-buf
 
+```C++
+int NFCHelloWorld2::OnPropertyCallBackEvent( const NFGUID& self, const std::string& strProperty, const NFData& oldVar, const NFData& newVar)
+{
+    
+    std::cout << "OnPropertyCallBackEvent Property: " << strProperty << " OldValue: " << oldVar.GetInt() << " NewValue: " << newVar.GetInt() << std::endl;
 
+    NFMsg::MultiObjectPropertyList xPublicMsg;
+    NFMsg::MultiObjectPropertyList xPrivateMsg;
+
+    NFMsg::ObjectPropertyList* pPublicData = xPublicMsg.add_multi_player_property();
+    NFMsg::ObjectPropertyList* pPrivateData = xPrivateMsg.add_multi_player_property();
+
+    if (pPropertyInfo->GetPublic())
+    {
+        NFMsg::PropertyInt* pDataInt = pPublicData->add_property_int_list();
+        pDataInt->set_property_name(pPropertyInfo->GetKey());
+        pDataInt->set_data(pPropertyInfo->GetInt());
+    }
+
+    if (pPropertyInfo->GetPrivate())
+    {
+        NFMsg::PropertyInt* pDataInt = pPrivateData->add_property_int_list();
+        pDataInt->set_property_name(pPropertyInfo->GetKey());
+        pDataInt->set_data(pPropertyInfo->GetInt());
+    }
+
+    return 0;
+}
+```
 3. We send the string stream to the client by networking and the user's ID.
 
+```C++
 
+SendMsgPBToGate(NFMsg::EGMI_ACK_OBJECT_PROPERTY_ENTRY, xPrivateMsg, identOther);
 
-
+```
 # 7 The Interface Oriented Design and Data-Oriented Design
 
 # 8 Parallel computing
