@@ -89,6 +89,14 @@ The World Servers call the Register operation once after they are connected to t
 
 # Protocols
 
+The NoahGameFrame using TCP protocol to communicate between different server, addition, using protocolbuf to help pack and unpack the TCP stream.
+
+About the sticking of TCP stream:
+
+![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/tcp_stream.png)
+
+
+
 # Data Persistence
 
 # Configuration for business
