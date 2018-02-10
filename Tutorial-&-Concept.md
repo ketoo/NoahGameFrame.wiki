@@ -472,6 +472,11 @@ All we are know that everything is an object.
 
 In the NoahGameFrame world, everything is an NFCObject/NFIObject, this object can include any props and can be used as an object such as NPC, monster, item or player, therefore you don't need to design your business class/struct such as the dog, cat and so on, sometimes we can compare the NFIObject to the model of MVC.
 
+By the way, all objects must exist in a group unit.
+A scene unit likes a building with many group unit, and a group unit likes a layout of this building, more remarkable, all group in one scene has the same data but the objects.
+
+![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/scene_group.png)
+
 The object management of class NFIObject is class NFIKernelModule which have provide many interfaces for operating the object, such as:
 
 ```
