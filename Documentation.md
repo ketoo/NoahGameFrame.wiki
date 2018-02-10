@@ -95,7 +95,15 @@ About the sticking of TCP stream:
 
 ![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/tcp_stream.png)
 
+### Http supportting
 
+### Sync feature
+
+Using HTTP and coroutine to support the sync feature, even though it's a sync function, it doesn't block the main thread!
+
+### Async feature
+
+Base on Libevent, you need to add a callback function when using the async HTTP feature.
 
 # Data Persistence
 
