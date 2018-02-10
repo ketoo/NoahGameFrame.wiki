@@ -62,11 +62,17 @@ The World Server holding all Game Server peers and Proxy Server peers. Besides, 
 
 ### OnRefreshGameServerInfoProcess
 
-### ServerReport
-The World Servers call the ServerReport operation when the Proxy Server or Game Server connected to the World Server or disconnected.
+```C++
+NFCGameServerToWorldModule::ServerReport
+```
 
-### SynGameToProxy
-The World Servers call the SynGameToProxy operation when the Proxy Server or Game Server connected to the World Server or disconnected.
+The Game Servers call the ServerReport function when the Proxy Server or Game Server connected to the World Server or disconnected, this function describes how the game servers report their current workload to the World Server.
+
+```C++
+NFCWorldNet_ServerModule::SynGameToProxy
+```
+
+The World Servers call the SynGameToProxy function when the Proxy Server or Game Server connected to the World Server or disconnected, this function describes how the world servers report the game state to the Proxy Server.
 
 ### Register
 The World Servers call the Register operation once after they are connected to the Master Server.
