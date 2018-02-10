@@ -113,6 +113,11 @@ For the type of games like LOL and DOTA, the solution is:
 
 # Scene management
 
+Swapping between two scenes:
+
+Below the chart shows the flow:
+![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/swap_scene.png)
+
 # Lobby room & group
 
 # Broadcast
