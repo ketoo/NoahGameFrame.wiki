@@ -539,22 +539,6 @@ Normally, all complex data struct come from the base data type such as int, floa
 So, we just support six types data
 
 ```
-message Ident//The base protocol can not be transfer directly
-{ 
-    required int64		svrid = 1;
-    required int64      index = 2;
-}
-message Vector2//The base protocol can not be transfer directly
-{ 
-    required float		x = 1;
-    required float      y = 2;
-}
-message Vector3//The base protocol can not be transfer directly
-{ 
-    required float		x = 1;
-    required float      y = 2;
-    required float      z = 3;
-}
 ////////////////////////BaseCommon/////////////////////////////
 message PropertyInt//The base protocol can not be transfer directly
 { 
@@ -590,6 +574,44 @@ message PropertyVector3//The base protocol cannot be transfer directly
 { 
     required bytes     property_name = 1;
     required Vector3      data = 2;
+}
+
+//////////////////
+
+message ObjectPropertyInt
+{
+    required Ident  player_id = 1;
+    repeated PropertyInt	property_list = 2;
+} 
+
+message ObjectPropertyFloat
+{
+    required Ident player_id = 1;
+    repeated PropertyFloat property_list = 2;
+} 
+
+message ObjectPropertyString
+{
+    required Ident player_id = 1;
+    repeated PropertyString property_list = 2;
+} 
+
+message ObjectPropertyObject
+{
+    required Ident player_id = 1;
+    repeated PropertyObject property_list = 2;
+}
+
+message ObjectPropertyVector2
+{
+    required Ident player_id = 1;
+    repeated PropertyVector2 property_list = 2;
+}
+
+message ObjectPropertyVector3
+{
+    required Ident player_id = 1;
+    repeated PropertyVector3 property_list = 2;
 }
 ```
 
