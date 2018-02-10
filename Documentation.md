@@ -87,9 +87,9 @@ The World Servers call the Register operation once after they are connected to t
 
 # Compiling & deploy
 
-# Protocols
+# Networking
 
-The NoahGameFrame using TCP protocol to communicate between different server, addition, using protocolbuf to help pack and unpack the TCP stream.
+The networking of NoahGameFrame using TCP protocol to communicate between different server, addition, using Protocol-buf to help pack and unpack the TCP stream.
 
 About the sticking of TCP stream:
 
@@ -127,6 +127,8 @@ For the type of games like LOL and DOTA, the solution is:
 
 # Plugin & Module management
 
+![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/NF_app_arch.png)
+
 # Scene management
 
 Swapping between two scenes:
@@ -136,6 +138,6 @@ Below the chart shows the flow about how to swap from scene 1 (group 4) to scene
 
 # Lobby room & group
 
-# Broadcast
+![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/scene_group.png)
 
-# Networking
+# Broadcast
