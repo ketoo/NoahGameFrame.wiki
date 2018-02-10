@@ -118,14 +118,13 @@ For the type of games like LOL and DOTA, the solution is:
 
 # Scene management
 
+![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/scene_group.png)
+
 Swapping between two scenes:
 
 Below the chart shows the flow about how to swap from scene 1 (group 4) to scene 2 (group 6):
 ![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/swap_scene.png)
 
-# Lobby room & group
-
-![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/scene_group.png)
 
 # Broadcast
 
