@@ -682,7 +682,11 @@ int NFCHelloWorld2::OnPropertyCallBackEvent( const NFGUID& self, const std::stri
 SendMsgPBToGate(NFMsg::EGMI_ACK_OBJECT_PROPERTY_ENTRY, xPrivateMsg, identOther);
 
 ```
+
+Actually, we can add the observer for all props when a object has been created, then we just one module can help us to send the message to the clients, this data mapping.
+
 # 7 The Interface Oriented Design and Data-Oriented Design
+
 
 # 8 Parallel computing
 
