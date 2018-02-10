@@ -1,10 +1,14 @@
 # Hello world!
 
+### How to compile the frame?
+
+Are read the readme on the main page? https://github.com/ketoo/NoahGameFrame
+
 ### How to run the hello world1?
 
 1. Open the file "_Out\NFDataCfg\Debug\Plugin.xml" and find the section <TutorialServer> then change the plugin "Tutorial4Plugin" as "Tutorial1"
 
-2. Run the script _Out\runtutorial.bat or _Out\runtutorial.sh
+2. Run the script **_Out\runtutorial.bat** or **_Out\runtutorial.sh**
 
 **PS: if you want to run other tutorial plugins please find them in the directory "_Out\Debug" and change the "Tutorial4Plugin" as its name in the file "_Out\NFDataCfg\Debug\Plugin.xml"**
 
