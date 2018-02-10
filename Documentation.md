@@ -77,13 +77,15 @@ The World Servers call the SynGameToProxy function when the Proxy Server or Game
 ### Register
 The World Servers call the Register operation once after they are connected to the Master Server.
 
-### Master: Handling Game Server Peers
+World: Handling Game Server Peers
 
-### Master: Handling Proxy Server Peers
-#### OnProxyServerRegisteredProcess
-#### OnRefreshProxyServerInfoProcess
+World: Handling Proxy Server Peers
+```C++
+OnProxyServerRegisteredProcess
+OnRefreshProxyServerInfoProcess
+```
 
-### Master: Reporting World states to the Master
+World: Reporting World states to the Master
 
 ## Game Server
 
