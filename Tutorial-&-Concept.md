@@ -475,6 +475,10 @@ In the NoahGameFrame world, everything is an NFCObject/NFIObject, this object ca
 By the way, all objects must exist in a group unit.
 A scene unit likes a building with many group unit, and a group unit likes a layout of this building, more remarkable, all group in one scene has the same data but the objects.
 
+When the application starts, the scene management will create one group (group 0) for each scene as the base group, all players who want to switch to the scene must switch to the base group first, then switch to the goal group (maybe allocate a new group every time).
+
+The graph about the relationship between the group and the scene is below:
+
 ![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/scene_group.png)
 
 The object management of class NFIObject is class NFIKernelModule which have provide many interfaces for operating the object, such as:
