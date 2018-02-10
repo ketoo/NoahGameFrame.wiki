@@ -24,7 +24,7 @@
 
 
 # Architecture
-
+![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/NF_server_arch.png)
 
 ## Master Server
 Regarding to Master Server, the Master server (NFMasterNet_ServerPlugin) holding all Wolrd Server peers and Login Server peers.
