@@ -536,7 +536,7 @@ Yes, how we data mapping dependence these fields especial the fields **Type**, *
 
 Normally, all complex data struct come from the base data type such as int, float(double), string, vector2, and vector3. Of course, we added a class name NFGUID in NoahGameFrame as the object's identity.
 
-So, we just support six types data
+So, we just support six types data as below:
 
 ```
 ////////////////////////BaseCommon/////////////////////////////
@@ -615,7 +615,44 @@ message ObjectPropertyVector3
 }
 ```
 
-# 7 Interface Oriented Design and Data Oriented Design
+Now we have the data struct designed by Protocol-buf, if we want to send some message we can send these structs to the clients. For example, we want to send the "Level" information to the client (Toturial2):
+
+1. We would add the monitor/observer for the property named "Level"
+
+```
+bool NFCHelloWorld2::AfterInit()
+{
+     NFIObject* pObject = new NFCObject(NFGUID(0, 1), pPluginManager);
+
+    //add a property name is "World" of this object, actually, this step will be done automatically by NoahGaneFrame
+    pObject->GetPropertyManager()->AddProperty(pObject->Self(), "World", TDATA_INT);
+   
+    //add a callback function for "world" property
+    pObject->AddPropertyCallBack("World", this, &NFCHelloWorld2::OnPropertyCallBackEvent);
+    
+    //set the "world" property value as 2222[than the function "HelloWorld2::OnPropertyCallBackEvent" will be called]
+    pObject->SetPropertyInt("World", 2222);
+}
+
+int NFCHelloWorld2::OnPropertyCallBackEvent( const NFGUID& self, const std::string& strProperty, const NFData& oldVar, const NFData& newVar)
+{
+    
+    std::cout << "OnPropertyCallBackEvent Property: " << strProperty << " OldValue: " << oldVar.GetInt() << " NewValue: " << newVar.GetInt() << std::endl;
+
+    return 0;
+}
+
+```
+
+2. We pack the message body as a string stream by Protocol-buf
+
+
+3. We send the string stream to the client by networking and the user's ID.
+
+
+
+
+# 7 The Interface Oriented Design and Data-Oriented Design
 
 # 8 Parallel computing
 
