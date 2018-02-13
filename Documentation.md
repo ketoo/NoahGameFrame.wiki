@@ -132,7 +132,7 @@ NFObjects in the scene are divided into 3 parts: **Self Player(Self), Other Play
 * Receive NFOBject Properties
 * Receive NFOBject Records
 
-When swapping between two scenes, below steps shows the data flow swapping from the scene 1 (group 4) to the scene 2 (group 6):
+Below steps shows the data flow swapping from the scene 1 (group 4) to the scene 2 (group 6):
 1. Stage 1 - **Self** leaves group 4 to group 0 (scene 1, group 4 -> scene 1, group 0)
 
 * Tell **OP** : **Self** _id_ leaves.
