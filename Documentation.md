@@ -127,7 +127,7 @@ Swapping between two scenes:
 Below the chart shows the flow about how to swap from the scene 1 (group 4) to the scene 2 (group 6):
 ![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/swap_scene.png)
 
-NFObjects in the scene are divided into 3 parts: **Self Player(Self), Other Players(OP), Other Objects(O_O)**. Clients will receive NFObjects data in 3 steps:
+NFObjects in the scene are divided into 3 parts: **Self Player(Self), Other Players(OP), Other Objects(OO)**. Clients will receive NFObjects data in 3 steps:
 * Receive NFObject Id
 * Receive NFOBject Properties
 * Receive NFOBject Records
