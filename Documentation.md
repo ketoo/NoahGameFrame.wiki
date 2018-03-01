@@ -2,7 +2,7 @@
 
 ### How to compile the frame?
 
-Are you readed the readme on the main page? https://github.com/ketoo/NoahGameFrame
+Have you read the readme on the main page? https://github.com/ketoo/NoahGameFrame
 
 ### How to run the hello world1?
 
