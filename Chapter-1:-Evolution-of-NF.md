@@ -82,3 +82,14 @@ When started, the gameserver registers itself with the worldserver and accepts m
 ##### (5) proxyserver
 
 The proxyserver is mainly used to act as an intermediary for client data requests and to check the type of messages. Once started, it needs to connect to the worldserver and accept management, and obtain the gameserver list from worldserver, and then actively connect to all gameservers. The proxyserver reports its own status and open ports to the worldserver. Can be configured to use multiple proxyservers without additional code to avoid a single point of failure.
+
+
+### 3. Plug-in and module mechanism
+
+When any NF server is started, it loads the plug-ins specified in the `Plugin.xml` file. In each plug-in, there are a large number of modules which organize the different functions of the plug-in. The plug-in will initialize all the modules, and then start the main loop. The plug-in acts as the container/loader of modules. Modules can call each other and provide services for each other.
+
+### 4: Actor model
+
+The Actor model is used to solve the bottleneck of synchronous blocking accesses, such as database access, http requests, and other long-running operations. In NF, a large number of processes can be split up each running an Actor to increase the game server's maximum traffic load.
+
+### 5: Linear nosql database mechanism
