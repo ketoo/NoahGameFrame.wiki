@@ -1,14 +1,14 @@
-[Home](https://github.com/ketoo/NoahGameFrame/wiki)
+[**Home**](https://github.com/ketoo/NoahGameFrame/wiki)
 
-[Documentation](https://github.com/ketoo/NoahGameFrame/wiki/Documentation)
+[**Documentation**](https://github.com/ketoo/NoahGameFrame/wiki/Documentation)
 
-[FAQ](https://github.com/ketoo/NoahGameFrame/wiki/FAQ)
+[**FAQ**](https://github.com/ketoo/NoahGameFrame/wiki/FAQ)
 
-[Tutorial & Concept](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial-&-Concept)
+[**Tutorial & Concept**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial-&-Concept)
 
-Chapters:
+**Chapters**:
 
-* [Chapter 1: Evolution of NF](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-1:-Evolution-of-NF)
+* [**Chapter 1: Evolution of NF**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-1:-Evolution-of-NF)
 
-* [Chapter 2: Plugins and Modules](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-2:-Plugins-and-Modules)
+* [**Chapter 2: Plugins and Modules**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-2:-Plugins-and-Modules)
 
