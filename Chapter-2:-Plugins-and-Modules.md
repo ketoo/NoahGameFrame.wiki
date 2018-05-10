@@ -1,35 +1,79 @@
 When I was learning the Ogre3D engine, the first concept I learned was the plugin. Everything is a plugin in Ogre's world. The author of Ogre abstracted the important interfaces such as file management, rendering engine, and scene manager into plugins. Users can simply re-implement that interface as a new plugin to replace the default plugin. For instance, you can replace the D3D rendering plugin with an OpenGL plugin to replace the renderer Ogre uses, and hot-swap it without recompiling or restarting the application.
 
-In NoahGameFrame's world, a plugin is a container which organizes modules within it. The NFPluginManager class manages all plugins and modules.
+NF's plug-in management system is slightly more complicated than OGRE's, mainly because of how each plugin contains modules, which are each registered to the PluginManager and managed by it. NFPluginLoader is the programs executable entry point. It will automatically find the Plugin.xml file located in the startup directory, and then load each plugin listed in this XML config file.
 
-### How to load the plugin?
-
-In NoahGameFrame's world, all plugin names will be saved in a file named "Plugin.xml" located in the _Out/NFDataCfg/Debug or _Out/NFDataCfg/Release folders.
-
-Let's look at an example:
+Let's take a look at an example Plugin.xml file:
 
 
 ```XML
 <XML>
-    <GameServer>
-        <Plugin Name="NFKernelPlugin" />
-        <Plugin Name="NFConfigPlugin" />
-        <Plugin Name="NFGameServerPlugin" />
-        <Plugin Name="NFGameServerNet_ServerPlugin" />
-        <Plugin Name="NFGameServerNet_ClientPlugin" />
-        <Plugin Name="NFLogPlugin" />
-        <ConfigPath Name="../" />		
-    </GameServer>
+        <GameServer>
+                <Plugin Name="NFKernelPlugin" />
+                <Plugin Name="NFConfigPlugin" />
+                <Plugin Name="NFGameServerPlugin" />
+                <Plugin Name="NFGameServerNet_ServerPlugin" />
+                <Plugin Name="NFGameServerNet_ClientPlugin" />
+                <Plugin Name="NFLogPlugin" />
+            <ConfigPath Name="../" />                
+        </GameServer>
+
+        <LoginServer>
+                <Plugin Name="NFKernelPlugin" />
+                <Plugin Name="NFConfigPlugin" />        
+                <Plugin Name="NFLoginLogicPlugin" />
+                <Plugin Name="NFLoginNet_ServerPlugin" />
+                <Plugin Name="NFLoginNet_ClientPlugin" />
+                <Plugin Name="NFLogPlugin" />
+            <ConfigPath Name="../" />                
+        </LoginServer>
+
+        <MasterServer>
+                <Plugin Name="NFKernelPlugin" />
+                <Plugin Name="NFConfigPlugin" />
+                <Plugin Name="NFMasterServerPlugin" />
+                <Plugin Name="NFMasterNet_ServerPlugin" />
+                <Plugin Name="NFMasterNet_HttpServerPlugin" />
+                <Plugin Name="NFLogPlugin" />
+            <ConfigPath Name="../" />                
+        </MasterServer>
+
+        <ProxyServer>
+                <Plugin Name="NFKernelPlugin" />
+                <Plugin Name="NFConfigPlugin" />
+                <Plugin Name="NFProxyLogicPlugin" />
+                <Plugin Name="NFProxyServerNet_ClientPlugin" />
+                <Plugin Name="NFProxyServerNet_ServerPlugin" />
+                <Plugin Name="NFLogPlugin" />
+            <ConfigPath Name="../" />                                
+        </ProxyServer>
+
+        <WorldServer>
+                <Plugin Name="NFKernelPlugin" />
+                <Plugin Name="NFConfigPlugin" />
+                <Plugin Name="NFWorldNet_ClientPlugin" />
+                <Plugin Name="NFWorldNet_ServerPlugin" />
+                <Plugin Name="NFLogPlugin" />        
+            <ConfigPath Name="../" />                
+        </WorldServer>
+        
+        <TutorialServer>
+                <Plugin Name="NFKernelPlugin" />
+                <Plugin Name="NFConfigPlugin" />
+                <Plugin Name="NFLogPlugin" />        
+                <Plugin Name="Tutorial1" />        
+            <ConfigPath Name="../" />                
+        </TutorialServer>
 </XML>
 ```
 
-When we start the application with the args `-d Server=GameServer ID=3`, the application will load the plugins from the GameServer section that show above. In this example there are 6 plugins: NFKernelPlugin, NFConfigPlugin, NFGameServerPlugin, NFGameServerNet_ServerPlugin, NFGameServerNet_ClientPlugin and NFLogPlugin.
+Plugin.xml declares each plugin name and the configuration file (NFDataCfg) path for each server to load when started. Because a script is usually used to start the server in batches, an app ID can be passed to the script, for example:
 
-The arg "-d" means the application is started in daemon mode (Only supported on Linux/mac/Unix), the arg "ID=3" means the application's ID is 3.
+```
+./NFPluginLoader_d -d Server=MasterServer ID=3
+./NFPluginLoader_d -d PluginX.xml Server=MasterServer ID=3
+```
 
-So, who will load these plugins?
-
-The NFCPluginManager singleton class handles it all. When the application started, the NFCPluginManager class will be created and starts loading all plugins listed in the "Plugin.xml" file.
+The NFCPluginManager singleton class handles all plugin loading. When the application started, the NFCPluginManager singleton will be created and starts loading all plugins listed in the "Plugin.xml" file.
 
 Below is the code:
 
@@ -59,6 +103,7 @@ int main(int argc, char* argv[])
 }
 ```
 
+------
 
 The function LoadPluginConfig will be called from in function NFCPluginManager::Awake(). LoadPluginConfig loads and parses the XML file. After that, the NFCPluginManager class will create a plugin instance for each plugin.
 
