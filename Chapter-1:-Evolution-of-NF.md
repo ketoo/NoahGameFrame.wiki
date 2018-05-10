@@ -71,9 +71,14 @@ masterserver manages all loginservers and worldservers. Maintains list of all se
 
 worldserver manages all GameServers and ProxyServers under this service, and saves their state (all gameservers and proxyservers must register with worldserver when they are started). Can be configured to use multiple worldservers without additional code to avoid a single point of failure.
 
-##### (2) loginserver
+##### (3) loginserver
 
 The loginserver is mainly used to display the service list to the user and handle login logic. Can be configured to use multiple loginservers without additional code to avoid a single point of failure.
 
-##### (3) gameserver
+##### (4) gameserver
 
+When started, the gameserver registers itself with the worldserver and accepts management. If the worldserver broadcasts a list of other worldservers, it also needs to connect to the other worldservers (almost all servers will follow this logic to maintain communication between each other). The gameserver must also accept connection from the proxyserver. gameserver also connects to the database, and because the gameserver is an Actor (Actor model), a Database gateway like before is not needed here.
+
+##### (5) proxyserver
+
+The proxyserver is mainly used to act as an intermediary for client data requests and to check the type of messages. Once started, it needs to connect to the worldserver and accept management, and obtain the gameserver list from worldserver, and then actively connect to all gameservers. The proxyserver reports its own status and open ports to the worldserver. Can be configured to use multiple proxyservers without additional code to avoid a single point of failure.
