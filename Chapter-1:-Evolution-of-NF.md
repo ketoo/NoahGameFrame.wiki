@@ -53,6 +53,8 @@ Avoids the problem of having a single point of failure. Various functions are sp
 ## The disadvantages:
 More complex than both previously shown solutions.
 
+-------
+
 ### Some other features:
 
 From the diagram, it's clear that the architecture includes Master Server, World Server, Game Server, Login Server and Proxy Server.
@@ -64,4 +66,3 @@ The Master server (NFMasterNet_ServerPlugin) holds all World Server peers and Lo
 
 ### World Server:
 The World Server holds all Game Server peers and Proxy Server peers. In addition, the World Server response for reporting the Proxy-State and Game State to the Master Server.
-
