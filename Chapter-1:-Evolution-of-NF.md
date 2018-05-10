@@ -65,4 +65,15 @@ Now let's take a look at some basic elements of NF's server architecture.
 
 ##### (1) masterserver
 
-masterserver manages
+masterserver manages all loginservers and worldservers. Maintains list of all servers and their statuses (all loginservers and worldservers must register with the masterserver when they are started). It is the boss and center node of the entire architecture. Can be configured to use multiple masterservers without additional code to avoid a single point of failure.
+
+##### (2) worldserver
+
+worldserver manages all GameServers and ProxyServers under this service, and saves their state (all gameservers and proxyservers must register with worldserver when they are started). Can be configured to use multiple worldservers without additional code to avoid a single point of failure.
+
+##### (2) loginserver
+
+The loginserver is mainly used to display the service list to the user and handle login logic. Can be configured to use multiple loginservers without additional code to avoid a single point of failure.
+
+##### (3) gameserver
+
