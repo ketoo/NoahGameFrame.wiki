@@ -4,7 +4,7 @@ NF's plug-in management system is slightly more complicated than OGRE's, mainly 
 
 NFPluginLoader is the programs executable entry point. It will automatically find the Plugin.xml file located in the startup directory, and then load each plugin listed in this XML config file.
 
-Let's take a look at an example Plugin.xml file:
+Let's look at an example Plugin.xml file:
 
 
 ```XML
