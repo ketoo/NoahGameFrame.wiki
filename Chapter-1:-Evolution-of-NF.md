@@ -57,7 +57,7 @@ More complex than both previously shown solutions.
 
 Now let's take a look at some basic elements of NF's server architecture.
 
-### 1. Managing regional deployment
+### 1. Regional deployment
 
 NF is designed to be split up into Areas for each region your game is deployed into. This is set in the Server.xml file using the "Area" attribute. To simply deploy to all regions, the Area attribute should be the same for all servers in the Server.xml file. To deploy to one region specifically, you can change the value of "Area" to 1, 2, 3 to represent for example America, EU, and Asia.
 
