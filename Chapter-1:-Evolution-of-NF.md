@@ -1,6 +1,6 @@
 Many years ago, I worked as a front-end developer. It was hard to find an architecture with a good object/data management feature, so I decided to write a framework to use at my workplace.
 
-During my career, I learned Ogre, Mygui, Bigworld, and Unity3D, which gave me some ideas I could use in my own engine, especially BigWorld and Ogre. Eventually I created NoahGameFrame (NF), my own engine which today can be used as a high performance multiplayer gaming solution.
+During my career, I learned Ogre, Mygui, Bigworld, and Unity3D, which gave me some ideas I could use in my own engine, especially BigWorld and Ogre. Eventually, I created NoahGameFrame (NF), my own engine which today can be used as a high performance multiplayer gaming solution.
 
 When it started out, NF was first designed as a client game engine, but later was changed into a game server engine. Because it started as a client engine, it absorbed many advantages of the engines it was inspired by, including Ogre's plug-in and module management system, and Mygui's hierarchical design system. NF has evolved into a set of game development solutions after years of evolution and refinement. Today, NF includes an open-source server architecture, a network library (built on top of libevent), and the source code of a unity3d client demo. NF has been used in multiple projects by multiple companies, including the popular Chinese action MMO, "All People Without Warriors," (Chinese: 《全民无双》).
 
