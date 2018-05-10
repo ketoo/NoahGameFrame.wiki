@@ -92,4 +92,9 @@ When any NF server is started, it loads the plug-ins specified in the `Plugin.xm
 
 The Actor model is used to solve the bottleneck of synchronous blocking accesses, such as database access, http requests, and other long-running operations. In NF, a large number of processes can be split up each running an Actor to increase the game server's maximum traffic load.
 
-### 5: Linear nosql database mechanism
+### 5: Direct NoSQL database mechanism
+
+From the architecture diagram, it can be seen that the gameserver is directly connected to the database, and does not use a gateway node like previous architectures shown. This is because NoSQL is getting better and better, and it is no longer a bottleneck to connect directly to the database. The actor model solves the problem of synchronous saving/loading of data.
+
+
+Now you are done learning about the general design and inner workings of NoahGameFrame. If you are interested in it, please read on to the next chapter. We will continue to explain the entire design of NF and the process of using it to create your own game server.
