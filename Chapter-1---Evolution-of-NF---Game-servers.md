@@ -1,0 +1,65 @@
+# 1 NoahGameFrame architecture intro
+
+Many years ago, I worked as a front-end developer. It was hard to find an architecture with a good object/data management feature, so I decided to write a framework to use at my workplace.
+
+During my career, I learned Ogre, Mygui, Bigworld, and Unity3D, which gave me some ideas I could use in my own engine, especially BigWorld and Ogre. Eventually I created NoahGameFrame, my own engine which can be used as a high performance multiplayer gaming solution.
+
+In the bad old days, many people had to write their own networking libraries and back-end architecture. It was hard to maintain, and hard to add new modules because all code had to work together and interface with the many internal parts. Today I’ll talk about a new architecture, which can be a great help when developing your project. I hope this new architecture can open a new door for anyone who is still working with a bad, hard to maintain architecture.
+
+All right, let's see the first solution used in the bad old days...
+
+![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/11.png)
+
+Well, it's always best to consider the easiest solution first...
+
+## The advantages:
+Technically speaking, it's so simple and easy to understand, new team members will find it easy to pick up and join in quickly.
+
+## The disadvantages:
+It's bad for scaling, and when a game crash occurs, it will kick all players offline simultaneously.
+
+All right, we can add some new features to solve this: load balancing and server to interface with the Database for us. Our new design is pictured below:
+
+![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/22.jpg)
+
+## The advantages:
+Having gateways/multiple processes allows it to scale a little better, while also avoiding a single point of failure.
+
+The GateServer can shield the GameServer from illegal external data, preventing hostile attacks and ensuring safety.
+
+Having the DBServer gateway means we don't have to directly connect to the database, which will increase processing speed.
+
+## The disadvantages:
+More complex than the first solution, and we'll have to write some logic for asynchronous database accessing.
+Still not ideal for scaling.
+
+...Let's looks the third and final solution (the one NoahGameFrame uses):
+
+
+![](https://github.com/ketoo/NoahGameFrame/blob/develop/Introduce/img/NF_server_arch.png)
+
+
+## The advantages:
+Great for scaling. Uses a multi-thread/process Actor model which can be dynamically expanded while maintaining a proportional response to the traffic load. Theoretically, by continuously expanding the hardware, the upper limit of the load can also be continuously increased.
+
+Supports load balancing. Clients can be directed to connect to the server with the current lowest traffic load to distribute processing among a cluster of machines.
+
+Supports a plugin architecture. Instead of maintaining a monolithic system, a large number of basic library plugins can used to increase development efficiency and simplicity.
+
+Avoids the problem of having a single point of failure. Various functions are split into separate servers, effectively lowering the risk of having any single point of failure. A problem in one server won't bring down the entire cluster.
+
+## The disadvantages:
+More complex than both previously shown solutions.
+
+### Some other features:
+
+From the diagram, it's clear that the architecture includes Master Server, World Server, Game Server, Login Server and Proxy Server.
+
+### Master Server:
+
+The Master server (NFMasterNet_ServerPlugin) holds all World Server peers and Login Server peers.
+
+
+### World Server:
+The World Server holds all Game Server peers and Proxy Server peers. In addition, the World Server response for reporting the Proxy-State and Game State to the Master Server.
+
