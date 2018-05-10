@@ -4,6 +4,8 @@ During my career, I learned Ogre, Mygui, Bigworld, and Unity3D, which gave me so
 
 When it started out, NF was first designed as a client game engine, but later was changed into a game server engine. Because it started as a client engine, it absorbed many advantages of the engines it was inspired by, including Ogre's plug-in and module management system, and Mygui's hierarchical design system. NF has evolved into a set of game development solutions after years of evolution and refinement. Today, NF includes an open-source server architecture, a network library (built on top of libevent), and the source code of a unity3d client demo. NF has been used in multiple projects by multiple companies, including the popular Chinese action MMO, "All People Without Warriors," (Chinese: 《全民无双》).
 
+-------
+
 In the bad old days, many people had to write their own networking libraries and back-end architecture. It was hard to maintain, and hard to add new modules because all code had to work together and interface with the many internal parts. Today I’ll talk about a new architecture, which can be a great help when developing your project. I hope this new architecture can open a new door for anyone who is still working with a bad, hard to maintain architecture.
 
 All right, let's see the first solution used in the bad old days...
