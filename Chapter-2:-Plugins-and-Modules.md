@@ -68,7 +68,7 @@ Let's look at an example Plugin.xml file:
 </XML>
 ```
 
-Plugin.xml declares each plugin name and the configuration file (NFDataCfg) path for each server to load when started. Because a script is usually used to start the server in batches, an app ID can be passed to the script, for example:
+Plugin.xml declares each plugin name and the path to the configuration files (NFDataCfg folder) for each server to load when started. Because a script is usually used to start the server in batches, an app ID can be passed to the script, for example:
 
 ```
 ./NFPluginLoader_d -d Server=MasterServer ID=3
