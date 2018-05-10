@@ -1,12 +1,12 @@
 # 1 NoahGameFrame architecture intro
 
-Many years ago, I worked as a front-end developer, it's hard to find an architecture that with a good object/data management feature, this is the reason I want to write a frame and using it in my workplace.
+Many years ago, I worked as a front-end developer. It was hard to find an architecture with a good object/data management feature, so I decided to write a framework to use at my workplace.
 
-During my career, I learned Ogre, Mygui, Bigworld, and Unity3D, and I got some ideas form these frame especially BigWorld and Ogre. Now NoahGameFrame can be used as a solution in gaming field with high performance.
+During my career, I learned Ogre, Mygui, Bigworld, and Unity3D, which gave me some ideas I could use in my own engine, especially BigWorld and Ogre. Eventually I created NoahGameFrame, my own engine which can be used as a high performance multiplayer gaming solution.
 
-In the bad old days, many people write a networking library as a back-end architecture, it's hard to maintain and expand new module because all code working together and the coupling is too high. Today I’ll talk about a new architecture, which has a great help when developing your project, I hope this architecture can open a new door for those people who now working with a bad architecture.
+In the bad old days, many people had to write their own networking libraries and back-end architecture. It was hard to maintain, and hard to add new modules because all code had to work together and interface with the many internal parts. Today I’ll talk about a new architecture, which can be a great help when developing your project. I hope this new architecture can open a new door for anyone who is still working with a bad, hard to maintain architecture.
 
-All right, let us see the first solution in the bad old days...
+All right, let us see the first solution used in the bad old days...
 
 ![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/11.png)
 
