@@ -1,5 +1,3 @@
-# 1 NoahGameFrame architecture intro
-
 Many years ago, I worked as a front-end developer. It was hard to find an architecture with a good object/data management feature, so I decided to write a framework to use at my workplace.
 
 During my career, I learned Ogre, Mygui, Bigworld, and Unity3D, which gave me some ideas I could use in my own engine, especially BigWorld and Ogre. Eventually I created NoahGameFrame (NF), my own engine which today can be used as a high performance multiplayer gaming solution.
