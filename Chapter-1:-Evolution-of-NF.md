@@ -55,14 +55,14 @@ More complex than both previously shown solutions.
 
 -------
 
-### Some other features:
+Now let's take a look at some basic elements of NF's server architecture.
 
-From the diagram, it's clear that the architecture includes Master Server, World Server, Game Server, Login Server and Proxy Server.
+### 1. Service management system
 
-### Master Server:
+[not yet translated]
 
-The Master server (NFMasterNet_ServerPlugin) holds all World Server peers and Login Server peers.
+### 2. Server management mechanism
 
+##### (1) masterserver
 
-### World Server:
-The World Server holds all Game Server peers and Proxy Server peers. In addition, the World Server response for reporting the Proxy-State and Game State to the Master Server.
+masterserver manages
