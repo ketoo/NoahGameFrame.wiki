@@ -12,4 +12,4 @@
 
 * [**Chapter 2: Plugins and Modules**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-2:-Plugins-and-Modules)
 
-* [**Chapter 3: Introduction to attribute management**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-3:-Introduction-to-attribute-management)
+* [**Chapter 3: Introduction to attribute management**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-3:-Introduction-to-property-management)
