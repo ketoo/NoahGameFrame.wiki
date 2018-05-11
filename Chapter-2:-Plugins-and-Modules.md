@@ -75,7 +75,7 @@ Plugin.xml declares each plugin name and the path to the configuration files (NF
 ./NFPluginLoader_d -d PluginX.xml Server=MasterServer ID=3
 ```
 
-The NFCPluginManager singleton class handles all plugin loading. When the application started, the NFCPluginManager singleton will be created and starts loading all plugins listed in the "Plugin.xml" file.
+The NFCPluginManager singleton class handles all plugin loading. When the application started, the NFCPluginManager singleton will be created and starts loading all plugins dynamic libraries (.so on Linux/Mac, .dll on Windows) listed in the "Plugin.xml" file.
 
 Below is the code:
 
@@ -105,67 +105,123 @@ int main(int argc, char* argv[])
 }
 ```
 
-------
-
-The function LoadPluginConfig will be called from in function NFCPluginManager::Awake(). LoadPluginConfig loads and parses the XML file. After that, the NFCPluginManager class will create a plugin instance for each plugin.
-
-### How do you add a new plugin and module? 
-
-In Linux/Mac, a plugin is a .so file, but on Windows, it's a .dll file.
-To begin creating a new plugin for NoahGameFrame's world, we will copy the project from Tutorial1, it's the best and easiest way to start creating a new plugin.
-
-We can know from the Tutorial1 that the simplest plugin includes three classes, the one is a class inheritance NFIModule and the other two are the classes that inherit the class NFIplugin.
-
-The codes are below:
+All plugins must inherit the NFIPlugin class, and contain modules, which in turn implement the NFIModule class. All modules must implement the following functions (Awake, Init, AfterInit, CheckConfig, BeforeShut, Shut, ReadyExecute, and Execute):
 
 ```C++
-class Tutorial1 : public NFIPlugin
+class NFIModule
 {
+
 public:
-    Tutorial1(NFIPluginManager* p);
+        virtual bool Awake()
+        {
+                return true;
+        }
 
-    virtual const int GetPluginVersion();
+        virtual bool Init()
+        {
+                return true;
+        }
 
-    virtual const std::string GetPluginName();
+        virtual bool AfterInit()
+        {
+                return true;
+        }
 
-    virtual void Install()
-    {
-        REGISTER_MODULE(pPluginManager, NFIHelloWorld1, NFCHelloWorld1);
-    }
+        virtual bool CheckConfig()
+        {
+                return true;
+        }
 
-    virtual void Uninstall();
+        virtual bool BeforeShut()
+        {
+                return true;
+        }
+
+        virtual bool Shut()
+        {
+                return true;
+        }
+
+        virtual bool ReadyExecute()
+        {
+                return true;
+        }
+
+        virtual bool Execute()
+        {
+                return true;
+        }
 };
+```
 
-NFIHelloWorld1: public NFIModule
+The order in which these functions are called is the same as the order shown in the previous NFCPluginManager code snippet. Each class that inherits NFIModule will have these functions called in that order.
+
+All modules inheriting from the NFIModule class are dynamic libraries, so in order to allow loading, NF first abstracts the dynamic library into a class called NFCDynLib (thanks again to Ogre for this concept). The NFCPluginManager class stores pointers to all loaded NFCDynLib objects and manages them. NFCDynLib also requires platform specific code for loading libraries on each operating system, summary pseudo code is shown below:
+
+```C++
+class NFCDynLib
 {
 
-};
-
-class NFCHelloWorld1 : public NFIHelloWorld1
-{
 public:
-    NFCHelloWorld1(NFIPluginManager* p);
 
-    virtual bool Init();
-    virtual bool AfterInit();
+        NFCDynLib(const std::string& strName)
+        {
+                mbMain = false;
+                mstrName = strName;
+#ifdef NF_DEBUG_MODE
+                mstrName.append("_d");
+#endif
 
-    virtual bool Execute();
+#if NF_PLATFORM == NF_PLATFORM_WIN
+                mstrName.append(".dll");
+#else
+  mstrName.append(".so");
+#endif
 
-    virtual bool BeforeShut();
-    virtual bool Shut();
+                printf("LoadPlugin:%s\n", mstrName.c_str());
+        }
+
+        ~NFCDynLib()
+        {
+
+        }
+
+        bool Load()
+        {
+                std::string strLibPath = "./";
+                strLibPath += mstrName;
+                mInst = (DYNLIB_HANDLE)DYNLIB_LOAD(strLibPath.c_str());
+
+                return mInst! = NULL;
+        }
+
+        bool UnLoad()
+        {
+                DYNLIB_UNLOAD(mInst);
+                return true;
+        }
+
+        const std::string& GetName(void) const
+        {
+                return mstrName;
+        }
+
+        const bool GetMain(void) const
+        {
+                return mbMain;
+        }
+
+        void* GetSymbol(const char* szProcName)
+        {
+                return (DYNLIB_HANDLE)DYNLIB_GETSYM(mInst, szProcName);
+        }
 
 protected:
 
+        std::string mstrName;
+        bool mbMain;
+
+        DYNLIB_HANDLE mInst;
 };
 ```
 
-People who want to create an instance for one module, it's better to use the Macro REGISTER_MODULE to do this.
-By the way, if we want to use the other module we can find a module by their interface class's name, such as:
-
-```C++
-NFCHelloWorld1::AfterInit()
-{
-    m_pKernelModule = pPluginManager->FindModule<NFIKernelModule>();
-    m_pHelloWorld1 = pPluginManager->FindModule<NFIHelloWorld1>();
-};
-```
