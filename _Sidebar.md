@@ -13,3 +13,5 @@
 * [**Chapter 2: Plugins and Modules**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-2:-Plugins-and-Modules)
 
 * [**Chapter 3: Introduction to property management**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-3:-Introduction-to-property-management)
+
+* [**Chapter 4: Data driven programming**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-4:-Data-driven-programming)
