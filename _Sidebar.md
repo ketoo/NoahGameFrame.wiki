@@ -15,3 +15,5 @@
 * [**Chapter 4: Data Driven Programming**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-4:-Data-Driven-Programming)
 
 * [**Chapter 5: Object Management**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-5:-Object-Management)
+
+* [**Chapter 6: Data Mapping**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-6:-Data-Mapping)
