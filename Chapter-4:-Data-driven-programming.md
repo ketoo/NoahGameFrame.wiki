@@ -1,18 +1,16 @@
-The data-driven development likes the test-driven development 
+Data-driven development can be likened to test-driven development 
 
-Test-driven development means we would design the interface for tester and design the testing case, after that the developer implement the interface. The same is true for developing that we would design the product's data first.
+In test-driven development, the program is designed around the test cases. Whenever adding something new to our program we first design the new test case, after that we implement new code to pass these new tests. Data-driven development is similar in that we design our code's data first, and then implement our code around our pre-planned data.
 
-General speaking, data and driven mode are the two parts of data-driven development, in this section, I'd like to talk about the driven mode that base on the virtual logic class (data).
+In traditional game programming, the workflow is:
 
-In traditional gaming programming, the workflow is:
-
-Analyzing the business -> designing dynamic business struct -> designing static configuration struct by developer -> coding (loading configuration file and implement the needs) -> release version
+Analyzing the requirements -> design a conceptual blueprint -> developer designs pseudo code from blueprint -> developer implements actual code -> release version
 
 In NoahGameFrame, the workflow is:
 
-Analyzing the business (using excel generate the configuration/data struct automatically) -> designing business interface -> coding (just implement the needs) -> release version
+Analyze the requirements (while using excel to generate the data structure automatically) -> design business interface -> coding (just implement the needs) -> release version
 
-We can clear to know from the workflow that it can generate the configuration/data struct automatically when the developer analyzing the business with the designer, it's the way to design the logic class.
+It's clear to know from the workflow that we can generate the configuration/data struct automatically when the developer analyzes the requirements with the designer, it's the way to design a logic class.
 
 After we have the logic class struct, then we can add an observer for these classes, below are the examples:
 
@@ -50,7 +48,7 @@ void NFCProperty::RegisterCallback(const PROPERTY_EVENT_FUNCTOR_PTR& cb)
 }
 ```
 
-Then we change the value of this property, it will trigger the event handler automatically.
+Then, when we change the value of this property, it will trigger the event handler automatically.
 
 ```
 bool NFCProperty::SetInt(const NFINT64 value)
@@ -77,7 +75,7 @@ bool NFCProperty::SetInt(const NFINT64 value)
 }
 ```
 
-Finnally the trigger working:
+Finally the trigger working:
 
 ```
 int NFCProperty::OnEventHandler(const NFIDataList::TData& oldVar, const NFIDataList::TData& newVar)
