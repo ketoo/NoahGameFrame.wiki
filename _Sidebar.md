@@ -6,7 +6,7 @@
 
 [**Tutorial & Concept**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial-&-Concept)
 
-**Chapters**:
+**Tutorial Chapters**:
 
 * [**Chapter 1: Evolution of NF**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-1:-Evolution-of-NF)
 
