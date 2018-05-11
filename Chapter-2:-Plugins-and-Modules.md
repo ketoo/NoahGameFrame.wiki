@@ -156,7 +156,7 @@ public:
 
 The order in which these functions are called is the same as the order shown in the previous NFCPluginManager code snippet. Each class that inherits NFIModule will have these functions called in that order.
 
-All modules inheriting from the NFIModule class are dynamic libraries, so in order to allow loading, NF first abstracts the dynamic library into a class called NFCDynLib (thanks again to Ogre for this concept). The NFCPluginManager class stores pointers to all loaded NFCDynLib objects and manages them. NFCDynLib also requires platform specific code for loading libraries on each operating system, summary pseudo code is shown below:
+All modules inheriting from the NFIModule class are dynamic libraries, so in order to allow loading, NF first abstracts the dynamic library into a class called NFCDynLib (thanks again to Ogre for this concept). The NFCPluginManager class stores pointers to all loaded NFCDynLib objects and manages them. NFCDynLib also requires platform specific code for loading libraries on each operating system, summary code is shown below:
 
 ```C++
 class NFCDynLib
@@ -225,3 +225,48 @@ protected:
 };
 ```
 
+The `NFCPluginManager::Awake()` function calls `LoadPluginConfig()` first to load the plugin list from the Plugin.xml config file:
+
+```C++
+bool NFCPluginManager::LoadPluginConfig()
+{
+    std::string strContent;
+    GetFileContent(mstrConfigName, strContent);
+
+    rapidxml::xml_document<> xDoc;
+    xDoc.parse<0>((char*)strContent.c_str());
+
+    rapidxml::xml_node<>* pRoot = xDoc.first_node();
+    rapidxml::xml_node<>* pAppNameNode = pRoot->first_node(mstrAppName.c_str());
+    if (!pAppNameNode)
+    {
+        NFASSERT(0, "There are no App ID", __FILE__, __FUNCTION__);
+        return false;
+    }
+
+    for (rapidxml::xml_node<>* pPluginNode = pAppNameNode->first_node("Plugin"); pPluginNode; pPluginNode = pPluginNode->next_sibling("Plugin"))
+    {
+        const char* strPluginName = pPluginNode->first_attribute("Name")->value();
+
+        mPluginNameMap.insert(PluginNameMap::value_type(strPluginName, true));
+
+    }
+
+    rapidxml::xml_node<>* pPluginConfigPathNode = pAppNameNode->first_node("ConfigPath");
+    if (!pPluginConfigPathNode)
+    {
+        NFASSERT(0, "There are no ConfigPath", __FILE__, __FUNCTION__);
+        return false;
+    }
+
+    if (NULL == pPluginConfigPathNode->first_attribute("Name"))
+    {
+        NFASSERT(0, "There are no ConfigPath.Name", __FILE__, __FUNCTION__);
+        return false;
+    }
+
+    mstrConfigPath = pPluginConfigPathNode->first_attribute("Name")->value();
+
+    return true;
+}
+```
