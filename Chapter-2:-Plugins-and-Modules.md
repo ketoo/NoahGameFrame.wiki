@@ -270,3 +270,70 @@ bool NFCPluginManager::LoadPluginConfig()
     return true;
 }
 ```
+
+Next, NFCPluginManager's initialization functions Init and AfterInit will be called. These functions will call the corresponding functions of the same name on each NFIPlugin, and each NFIPlugin will call these functions on all of it its modules:
+
+```C++
+// First NFCPluginManager Init function is called and iterates over all NFIPlugins, calling their Init functions
+virtual bool NFCPluginManager::Init()
+{
+    PluginInstanceMap::iterator itInstance = mPluginInstanceMap.begin();
+    for (itInstance; itInstance != mPluginInstanceMap.end(); itInstance++)
+    {
+        itInstance->second->Init();
+    }
+
+    return true;
+}
+```
+
+```C++
+// Now each NFIPlugin also iterates over all its NFIModules, calling all their Init functions
+virtual bool NFIPlugin::Init()
+{
+    NFIModule* pModule = First();
+    while (pModule)
+    {
+        bool bRet = pModule->Init();
+        if (!bRet)
+        {
+            assert(0);
+        }
+
+        pModule = Next();
+    }
+}
+```
+
+After a successful initialization, the main loop is started and the network library, heartbeat library, etc, each have the opportunity to handle their own logic (such as receiving messages, and calling the modules within them to handle different parts of the logic.
+
+```C++
+// Look familiar?
+virtual bool NFCPluginManager::Execute()
+{
+    NFIModule* pModule = First();
+    while (pModule)
+    {
+        pModule->Execute();
+
+        pModule = Next();
+    }
+
+    return true;
+}
+
+virtual bool NFIPlugin::Execute()
+{
+    NFIModule* pModule = First();
+    while (pModule)
+    {
+        pModule->Execute();
+
+        pModule = Next();
+    }
+
+    return true;
+}
+```
+
+In NF's plugin architecture, modules contain most of the logic and do most of the work. Plug-ins act only as carriers for modules. When a module is instantiated, it has almost nothing to do with plug-ins. Modules can use other modules from other plugins without restrictions.
