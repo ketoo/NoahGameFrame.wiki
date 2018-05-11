@@ -1,19 +1,16 @@
-
-All we are know that everything is an object.
-
 In the NoahGameFrame world, everything is an NFCObject/NFIObject, this object can include any props and can be used as an object such as NPC, monster, item or player, therefore you don't need to design your business class/struct such as the dog, cat and so on, sometimes we can compare the NFIObject to the model of MVC.
 
-By the way, all objects must exist in a group unit, actually, the players create a room just creating a new group.
+Additionally, all objects must exist in a group unit. Each group unit is like an instance dungeon/room in your game, and you can create a new room by creating a new group.
 
-A scene unit likes a high building with many stories, and a group unit likes one floor of this building, more remarkable, all groups in one scene have the same data but the objects (NPC, monster, player).
+A scene unit is like a high building with many stories, and a group unit is like one floor of this building. More remarkable, all groups in one scene have the same data besides objects within (NPC, monster, player).
 
-When the application starts, the scene management will create one group (group 0, nonremovable) as the base group for each scene, all players who want to switch to the scene must switch to the base group first, then switch to the goal group (maybe allocate a new group every time). Correspondently, when a player want to leave from one scene, the player must switch to the base group from its group, then switch the scene.
+When the application starts, the scene management will create one group (group 0, non-removable) as the base group for each scene, and all players who want to switch to this scene must switch to the base group first, then switch to the desired group (maybe allocate a new group every time). Correspondingly, when a player wants to leave from one scene, the player must switch to the base group of their current scene, then switch the new scene.
 
-The graph about the relationship between the group and the scene is below:
+Here's a diagram of the relationship between groups & scenes:
 
 ![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/scene_group.png)
 
-The object management of class NFIObject is class NFIKernelModule which have provide many interfaces for operating the object, such as:
+NF's base object class NFIObject inherits class NFIKernelModule which provides many interfaces for operating on the object, such as:
 
 ```
     virtual bool ExistObject(const NFGUID& ident);
@@ -44,6 +41,6 @@ The object management of class NFIObject is class NFIKernelModule which have pro
     virtual const NFVector3& GetPropertyVector3(const NFGUID& self, const std::string& strPropertyName);
 ```
 
-The sequence diagram of creating the instance for the logic class is below:
+Below is a diagram of what happens when you want to create an instance of your logic class:
 
 ![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/createobject.png)
