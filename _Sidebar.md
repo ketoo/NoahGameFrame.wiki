@@ -4,6 +4,8 @@
 
 [**FAQ**](https://github.com/ketoo/NoahGameFrame/wiki/FAQ)
 
+[**Tutorial & Concept**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial-&-Concept)
+
 **Tutorial Chapters**:
 
 * [**Chapter 1: Evolution of NF**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-1:-Evolution-of-NF)
