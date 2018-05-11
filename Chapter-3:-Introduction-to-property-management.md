@@ -1,4 +1,4 @@
-The purpose of NF's original design was to have a way to manage objects and data in a unified manner, and use a unified interface without the need to expand new interfaces and data fields as the business grew. This idea came from Ogre's concept of a Node. After also learning from Bigworld's data management methods, abstractions NFIClass, NFIObject and NFIElementModule were designed, which are the most important three classes of NF, and important cornerstones supporting NF's concept of data-oriented programming.
+The purpose of NF's original design was to have a way to manage objects and data in a unified manner, and use a unified interface without the need to expand new interfaces and data fields as the business grew. This idea came from Ogre's concept of a Node. After also learning from Bigworld's data management methods, abstractions NFIClass, NFIObject and NFIElementModule were designed, which are the most important three classes of NF and important cornerstones supporting NF's concept of data-oriented programming.
 
 In the bad old days, the programmer had to write all the classes by hand, for example:
 
