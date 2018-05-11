@@ -15,3 +15,5 @@
 * [**Chapter 3: Introduction to Property Management**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-3:-Introduction-to-Property-Management)
 
 * [**Chapter 4: Data Driven Programming**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-4:-Data-Driven-Programming)
+
+* [**Chapter 5: Object Management**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-5:-Object-Management)
