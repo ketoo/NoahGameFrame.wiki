@@ -130,3 +130,7 @@ Here is an example XML file for our dog class:
     </Propertys>
 </XML>
 ```
+
+What do all these fields mean?
+
+* test
