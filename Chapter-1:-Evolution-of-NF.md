@@ -77,7 +77,7 @@ The loginserver is mainly used to display the service list to the user and handl
 
 ##### (4) gameserver
 
-When started, the gameserver registers itself with the worldserver and accepts management. If the worldserver broadcasts a list of other worldservers, it also needs to connect to the other worldservers (almost all servers will follow this logic to maintain communication between each other). The gameserver must also accept connection from the proxyserver. gameserver also connects to the database, and because the gameserver is an Actor (Actor model), a Database gateway like before is not needed here.
+When started, the gameserver registers itself with the worldserver and accepts management. If the worldserver broadcasts a list of other worldservers, it also needs to connect to the other worldservers (almost all servers will follow this logic to maintain communication between each other). The gameserver must also accept connection from the proxyserver. gameserver also connects to the database, and because the gameserver is an Actor (Actor model), a Database gateway like before is not needed here. When accessing the database, a coroutine is used to make the asynchronous access look like a synchronous one, allowing for better maintainability of the code.
 
 ##### (5) proxyserver
 
