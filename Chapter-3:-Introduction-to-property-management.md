@@ -142,4 +142,4 @@ What do all these fields mean?
 * Ref: True: Reference to another property (please set to false before you know NF deeply)
 * Save: True: Save this prop to Mysql or other databases.
 * Type: The type of this prop, such as int, float, string, object, vector2, vector3
-* Upload: Allow the client to upload the data to the server and override the server's data.
+* Upload: Allow the client to upload prop's data to the server and override the server's data.
