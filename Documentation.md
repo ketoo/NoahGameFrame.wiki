@@ -6,32 +6,39 @@ Have you read the readme on the main page? https://github.com/ketoo/NoahGameFram
 
 ### How to run the hello world1?
 
-1. Open the file "_Out\NFDataCfg\Debug\Plugin.xml" and find the section <TutorialServer> then change the plugin "Tutorial4Plugin" as "Tutorial1"
+1. Run the script **_Out\runtutorial.bat** or **_Out\runtutoriald.sh**  can start the tutorial demo
 
-2. Run the script **_Out\runtutorial.bat** or **_Out\runtutorial.sh**
+2. Open the file "_Out\runtutorial.bat" or "_Out\runtutoriald.sh" and change "Tutorial1.xml" as "Tutorial2.xml" then you can run the tutorial2.
 
-**PS: if you want to run other tutorial plugins please find them in the directory "_Out\Debug" and change the "Tutorial4Plugin" as its name in the file "_Out\NFDataCfg\Debug\Plugin.xml"**
+**PS: if you want to run other tutorial2 plugins please Open the file "_Out\runtutorial.bat" or "_Out\runtutoriald.sh" and change "Tutorial1.xml" as "Tutorial2.xml".
 
 ### How to debug the hello world1 with VS?
 
-1. Open the file _Out\NFDataCfg\Debug\Plugin.xml and find the section <TutorialServer> then change the plugin "Tutorial4Plugin" as "Tutorial1"
+Solution 1:
+a. Set the project named "NFPluginLoader" as the startup project
 
-2. Set the project named "NFPluginLoader" as the startup project
+b. Set the debugging command arguments as "Server=TutorialServer ID=0 Tutorial1.xml"
 
-3. Set the debugging command arguments as "Server=TutorialServer ID=0"
+c. Set the debugging working directory as "$(SolutionDir)\_Out\$(Configuration)\"
 
-4. Set the debugging working directory as "$(SolutionDir)\_Out\$(Configuration)\"
+d. Run the project named "NFPluginLoader" in VS
 
-5. Run the project named "NFPluginLoader" in VS
+Solution 2:
+a. Open the properties of the project named "Tutorial1"
 
-**PS: if you want to debug other tutorial plugins please find them in the directory "_Out\Debug" and change the "Tutorial4Plugin" as its name in the file "_Out\NFDataCfg\Debug\Plugin.xml"**
+b. Set the debugging command arguments as "Server=TutorialServer ID=0 Tutorial1.xml"
 
+c. Set the debugging working directory as "$(SolutionDir)\_Out\$(Configuration)\"
+
+d. Set the command as "$(SolutionDir)\_Out\Debug\NFPluginLoader_d.exe"
+
+e. Run the project named "Tutorial1" in VS then you can debug the Tutorial1 plugin.
 
 # Architecture
 ![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/NF_server_arch.png)
 
 ## Master Server
-Regarding to Master Server, the plugin named NFMasterNet_ServerPlugin holding all Wolrd Server peers and Login Server peers.
+Regarding Master Server, the plugin named NFMasterNet_ServerPlugin holding all Wolrd Server peers and Login Server peers.
 
 ### Master: Handling Login Server Peers
 
