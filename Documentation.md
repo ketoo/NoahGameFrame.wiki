@@ -59,7 +59,7 @@ The Master called the OnWorldRegisteredProcess function when a World Server regi
 The Master called the OnRefreshWorldInfoProcess function when a World Server reported the state to the Master Server
 
 ## Login Server
-The Login Server (NFLoginNet_ServerPlugin) holding all client peers when the front-end first time connect to the back-end, once the front-end got the proxy information than disconnect from the Login Server.
+The Login Server (NFLoginNet_ServerPlugin) holding all client peers when the front-end first time connect to the back-end, once the front-end got the proxy information then disconnect from the Login Server.
 
 ### Login: Handling Client Peers
 #### OnClientConnected
