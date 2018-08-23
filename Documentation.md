@@ -28,7 +28,7 @@ a. Open the properties of the project named "Tutorial1"
 
 b. Set the debugging command arguments as "Server=TutorialServer ID=0 Tutorial1.xml"
 
-c. Set the debugging working directory as "$(SolutionDir)\_Out\$(Configuration)"
+c. Set the debugging working directory as "$(SolutionDir)/\_Out/\$(Configuration)"
 
 d. Set the command as "$(SolutionDir)\_Out\Debug\NFPluginLoader_d.exe"
 
