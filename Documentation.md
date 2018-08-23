@@ -19,7 +19,7 @@ a. Set the project named "NFPluginLoader" as the startup project
 
 b. Set the debugging command arguments as "Server=TutorialServer ID=0 Tutorial1.xml"
 
-c. Set the debugging working directory as "$(SolutionDir)\_Out\$(Configuration)\"
+c. Set the debugging working directory as "$(SolutionDir)\\_Out\\$(Configuration)\"
 
 d. Run the project named "NFPluginLoader" in VS
 
