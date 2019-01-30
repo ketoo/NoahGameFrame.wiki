@@ -1,5 +1,3 @@
-[**Home**](https://github.com/ketoo/NoahGameFrame/wiki)
-
 [**Documentation**](https://github.com/ketoo/NoahGameFrame/wiki/Documentation)
 
 [**FAQ**](https://github.com/ketoo/NoahGameFrame/wiki/FAQ)
