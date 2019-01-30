@@ -1,18 +1,19 @@
 The features:
 
+有任何问题，欢迎加入QQ群 341159815 提问
 
 [**Documentation**](https://github.com/ketoo/NoahGameFrame/wiki/Documentation)
 
 [**FAQ**](https://github.com/ketoo/NoahGameFrame/wiki/FAQ)
 
 **FAQ LIST**:
-* [**How to build NF**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**How to run Hello world**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**How to login with a new account**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**How to save user's data to database**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**How to build NF**](https://github.com/ketoo/NoahGameFrame/wiki/CN/Helloworld)
+* [**How to run Hello world**](https://github.com/ketoo/NoahGameFrame/wiki/CN/Helloworld)
+* [**How to login with a new account**](https://github.com/ketoo/NoahGameFrame/wiki/CN/Helloworld)
+* [**How to save user's data to database**](https://github.com/ketoo/NoahGameFrame/wiki/CN/Helloworld)
 
 **中文教程&&资料**:
-* [**NF Helloworld实现**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**NF Helloworld实现**](https://github.com/ketoo/NoahGameFrame/wiki/CN/Helloworld)
 
 
 **Tutorial Chapters**:
