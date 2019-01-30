@@ -16,7 +16,7 @@
 * [**How to run the Hello world**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to debug the hello world1 with VS**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to login with a new account**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**How to save user's data to database**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**How to save the user's data to database**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to setup HTTP server?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to broadcast user' data to the client?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to use the log system to solve bugs?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
