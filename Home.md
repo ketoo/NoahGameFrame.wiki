@@ -1,6 +1,7 @@
-The features:
+*The features:
 
-有任何问题，欢迎加入QQ群 341159815 提问
+*有任何问题，欢迎加入QQ群 341159815 提问
+
 [**Documentation**](https://github.com/ketoo/NoahGameFrame/wiki/Documentation)
 
 [**FAQ**](https://github.com/ketoo/NoahGameFrame/wiki/FAQ)
