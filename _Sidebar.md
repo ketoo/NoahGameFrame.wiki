@@ -5,7 +5,7 @@
 [**FAQ**](https://github.com/ketoo/NoahGameFrame/wiki/FAQ)
 
 **中文教程&&资料**:
-* [**NF Helloworld实现**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-1:-Evolution-of-NF)
+* [**NF Helloworld实现**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 
 
 **Tutorial Chapters**:
