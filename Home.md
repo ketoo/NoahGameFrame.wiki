@@ -27,6 +27,7 @@
 * [**How to produce the .xml files?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to add the .xml files?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to add a new module or plugin?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**How to send a message to client from game server?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 
 -------
 
@@ -36,6 +37,7 @@
 * [**What is the Load Balancing Workflow?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**What is the Scaling Workflow?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**What is the Scene Manager?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**What are the roles of the servers in NF?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 
 -------
 
