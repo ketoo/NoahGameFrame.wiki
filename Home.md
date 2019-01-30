@@ -11,6 +11,9 @@
 **Frequently FAQ LIST**:
 
 * [**Is there a client available for the framework?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**Is the framework multi-threaded?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+
+-------
 
 * [**How to build NF**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to run the Hello world**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
@@ -23,18 +26,16 @@
 * [**How to add new attributes to entities?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to produce the .xml files?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to add the .xml files?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**How to add a new module or plugin?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 
+-------
 
 * [**Where is the application entry point?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-
-
-
-* [**What is the Property System?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**What is the Property/attribute System?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**What is the Record System?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**What is the Load Balancing Workflow?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**What is the Scaling Workflow?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**What is the Scene Manager?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**Is the framework multi-threaded?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 
 
 
