@@ -1,9 +1,5 @@
 The features:
 
-Tutorial:
-
-https://github.com/ketoo/NoahGameFrame/wiki/Tutorial-&-Concept
-
-Docs:
+English Docs:
 
 https://github.com/ketoo/NoahGameFrame/wiki/Documentation
