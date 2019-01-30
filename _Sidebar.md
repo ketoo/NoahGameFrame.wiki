@@ -4,6 +4,10 @@
 
 [**FAQ**](https://github.com/ketoo/NoahGameFrame/wiki/FAQ)
 
+**中文教程&&资料**:
+* [**NF Helloworld实现**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-1:-Evolution-of-NF)
+
+
 **Tutorial Chapters**:
 
 * [**Chapter 1: Evolution of NF**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-1:-Evolution-of-NF)
