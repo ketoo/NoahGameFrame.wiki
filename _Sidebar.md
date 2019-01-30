@@ -2,11 +2,24 @@
 
 [**FAQ**](https://github.com/ketoo/NoahGameFrame/wiki/FAQ)
 
-**FAQ LIST**:
+**Frequently FAQ LIST**:
 * [**How to build NF**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**How to run Hello world**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**How to run the Hello world**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**How to debug the hello world1 with VS**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to login with a new account**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to save user's data to database**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**How to setup HTTP server?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**How to broadcast user' data to the client?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**How to use the log system to solve bugs?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+
+* [**What is the Property System?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**What is the Record System?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**What is the Load Balancing Workflow?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**What is the Scaling Workflow?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**What is the Scene Manager?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+
+
+
 
 **中文教程&&资料**:
 * [**NF Helloworld实现**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
