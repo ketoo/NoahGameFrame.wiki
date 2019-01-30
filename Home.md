@@ -37,11 +37,12 @@
 * [**What is the Scaling Workflow?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**What is the Scene Manager?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 
-
+-------
 
 **中文教程&&资料**:
 * [**NF Helloworld实现**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 
+-------
 
 **Tutorial Chapters**:
 
