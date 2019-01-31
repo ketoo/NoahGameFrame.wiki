@@ -1,48 +1,71 @@
 
-## Get the Sources:
+# Architecture
+![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/NF_server_arch.png)
 
-git clone https://github.com/ketoo/NoahGameFrame.git
+## Master Server
+Regarding Master Server, the plugin named NFMasterNet_ServerPlugin holding all Wolrd Server peers and Login Server peers.
 
-or
+### Master: Handling Login Server Peers
 
-svn checkout https://github.com/ketoo/NoahGameFrame
+#### OnLoginRegisteredProcess
+The Master called the OnLoginRegisteredProcess function when a Login Server registered to the Master Server
 
+#### OnRefreshLoginInfoProcess
+The Master called the OnLoginRegisteredProcess function when a Login Server reported the state to the Master Server
 
-## Dependencies
+### Master: Handling World Server Peers
 
-- libevent 2.0.22
-- easylogging++ 9.80
-- mysql++ 3.2.2
-- google protobuf 3.6
-- redis-cpp-client 
-- Theron 6.00.01
+#### OnWorldRegisteredProcess
+The Master called the OnWorldRegisteredProcess function when a World Server registered to the Master Server
 
-## IF YOU CAN NOT BUILD THE DEPENDENCIES THEN PLEASE RUN THE CMDS BELOW TO SET UP THE ENVIRONMENT:
+#### OnRefreshWorldInfoProcess
+The Master called the OnRefreshWorldInfoProcess function when a World Server reported the state to the Master Server
 
-* sudo apt-get g++
-* sudo apt-get cmake
-* sudo apt-get install automake
-* sudo apt-get install zip unzip
+## Login Server
+The Login Server (NFLoginNet_ServerPlugin) holding all client peers when the front-end first time connect to the back-end, once the front-end got the proxy information then disconnect from the Login Server.
 
-## Supported Compilers
+### Login: Handling Client Peers
+#### OnClientConnected
+The Login Servers call the OnClientConnected operation once the clients are connected to the Login Server.
 
-* GCC >= 4.8 (**Tested in Ubuntu 15.04**)
-* MSVC >= VS2015 (**Tested in Win7/10**)
+## World Server
+The World Server holding all Game Server peers and Proxy Server peers. Besides, the World Server response for reporting the Proxy-State and Game State to the Master Server.
+### OnGameServerRegisteredProcess
 
-## Build and Install
-### MSVC >= 2015
+### OnRefreshGameServerInfoProcess
 
-1. Git pull all source
-2. Open the solution: **NoahFrame.sln**, build FileProcessTool project
-3. Run **GenerateConfigXML.bat** to generate configuration files
-4. Open the solution: **NoahFrame.sln**
-5. Build the solution(if u build failed, please build again(not rebuild))
-6. Run the binary file by **_Out/rund.bat**
+```C++
+NFCGameServerToWorldModule::ServerReport
+```
 
-### CMake(Linux) ---- please use administrator(or sudo) to do these:
-1. Git pull all source
-2. Install cmake[>= 3.1] please choose options for installing: **Add CMake to the system PATH for all users and restart your computer**
-3. Install VS2015 or gcc[>= 4.8]
-4. Run **Dependencies/build_dep.sh**
-5. Run **install4cmake.bat** or **install4cmake.sh** to build NF
-6. Run the binary file by **_Out/rund.bat** or **_Out/rund.sh**
+The Game Servers call the ServerReport function when the Proxy Server or Game Server connected to the World Server or disconnected, this function describes how the game servers report their current workload to the World Server.
+
+```C++
+NFCWorldNet_ServerModule::SynGameToProxy
+```
+
+The World Servers call the SynGameToProxy function when the Proxy Server or Game Server connected to the World Server or disconnected, this function describes how the world servers report the game state to the Proxy Server.
+
+### Register
+The World Servers call the Register operation once after they are connected to the Master Server.
+
+World: Handling Game Server Peers
+
+World: Handling Proxy Server Peers
+```C++
+OnProxyServerRegisteredProcess
+OnRefreshProxyServerInfoProcess
+```
+
+World: Reporting World states to the Master
+
+## Game Server
+
+### Game Server: Handling Proxy Peers
+### Game Server: Reporting the Game States to the World
+
+## Proxy Server
+
+### Proxy Server: Handling Client Peers
+### Proxy Server: Reporting Proxy States to the Master
+

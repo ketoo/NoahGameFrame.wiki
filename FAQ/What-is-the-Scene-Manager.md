@@ -1,48 +1,44 @@
 
-## Get the Sources:
 
-git clone https://github.com/ketoo/NoahGameFrame.git
+# Scene management
 
-or
+![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/scene_group.png)
 
-svn checkout https://github.com/ketoo/NoahGameFrame
+Swapping between two scenes:
 
+Below the chart shows the flow about how to swap from the scene 1 (group 4) to the scene 2 (group 6):
+![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/swap_scene.png)
 
-## Dependencies
+NFObjects in the scene are divided into 3 parts: **Self Player(Self), Other Players(OP), Other Objects(OO)**. Clients will receive NFObjects data in 3 steps:
+* Receive NFObject Id: ObjectEnterEvent, ObjectLeaveEvent
+* Receive NFOBject Properties: PropertyEnterEvent
+* Receive NFOBject Records: RecordEnterEvent
 
-- libevent 2.0.22
-- easylogging++ 9.80
-- mysql++ 3.2.2
-- google protobuf 3.6
-- redis-cpp-client 
-- Theron 6.00.01
+Below steps shows the data flow swapping from the scene 1 (group 4) to the scene 2 (group 6):
+1. Stage 1 - **Self** leaves group 4 to group 0 (scene 1, group 4 -> scene 1, group 0)
 
-## IF YOU CAN NOT BUILD THE DEPENDENCIES THEN PLEASE RUN THE CMDS BELOW TO SET UP THE ENVIRONMENT:
+* Tell **OP** : **Self** _id_ leaves.
 
-* sudo apt-get g++
-* sudo apt-get cmake
-* sudo apt-get install automake
-* sudo apt-get install zip unzip
+* Tell **Self** : **OP** _id_ leaves.
 
-## Supported Compilers
+* Tell **Self** : **OO** _id_ leaves.
 
-* GCC >= 4.8 (**Tested in Ubuntu 15.04**)
-* MSVC >= VS2015 (**Tested in Win7/10**)
+2. Stage 2 - **Self** enter scene 2 (scene 1, group 0 -> scene 2, group 0)
 
-## Build and Install
-### MSVC >= 2015
+* Tell **Self** : Property [SceneID] changed.
 
-1. Git pull all source
-2. Open the solution: **NoahFrame.sln**, build FileProcessTool project
-3. Run **GenerateConfigXML.bat** to generate configuration files
-4. Open the solution: **NoahFrame.sln**
-5. Build the solution(if u build failed, please build again(not rebuild))
-6. Run the binary file by **_Out/rund.bat**
+3. Stage 3 - **Self** enter group 6 from group 0 (scene 2, group 0 -> scene 2, group 6)
 
-### CMake(Linux) ---- please use administrator(or sudo) to do these:
-1. Git pull all source
-2. Install cmake[>= 3.1] please choose options for installing: **Add CMake to the system PATH for all users and restart your computer**
-3. Install VS2015 or gcc[>= 4.8]
-4. Run **Dependencies/build_dep.sh**
-5. Run **install4cmake.bat** or **install4cmake.sh** to build NF
-6. Run the binary file by **_Out/rund.bat** or **_Out/rund.sh**
+* Tell **OP** : **Self** _id_ enters.
+
+* Tell **Self** : **OP** _id_ enters.
+
+* Tell **Self** : **OO** _id_ enters.
+
+* Tell **Self** : **OP** _properties_ enter. 
+
+* Tell **Self** : **OP** _records_ enter.
+
+* Tell **OP** : **Self** _properties_ enter.
+
+* Tell **OP** : **Self** _records_ enter.

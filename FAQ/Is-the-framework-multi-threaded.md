@@ -1,0 +1,3 @@
+### Is the framework multi-threaded? ###
+
+The main logic execution is written in a single-threaded style, only the network library [libevent](https://github.com/libevent/libevent) and the actor model library [Theron](http://www.theron-library.com/) use multiple threads for their execution. As the result, we can write code in main logic execution without thread-lock to meet the highest performance and reduce your mental burden.

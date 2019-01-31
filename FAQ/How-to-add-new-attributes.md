@@ -1,48 +1,19 @@
 
-## Get the Sources:
+### How to add new attributes to entities? ###
 
-git clone https://github.com/ketoo/NoahGameFrame.git
+The framework uses a data-driven design which allows for such changes outside of the framework code. Attributes defined in Excel files located in [_Out/Server/NFDataCfg/Excel_Ini](../tree/master/_Out/Server/NFDataCfg/Excel_Ini) will be transformed into code by utilizing the `NFFileProcess` application that will be located in [_Out/Server/NFDataCfg/Tool](../tree/master/_Out/Server/NFDataCfg/Tool) after building the framework.
 
-or
+Besides the property name, also type and attributes can be defined:
+- **Public:** Whether to inform the client of other players about changes of this attribute. For example, you may want to broadcast changes to the player level, but not to the players experience value, because other players can only see the level but not the experience points. If other players should not know about this property, set the attribute to `FALSE`.
+- **Private:** Whether to inform the client about changes to this property. If this property is only meant to be visible to the server but not to the client, this attribute should be set to `FALSE`.
+- **Save:** Whether the property should be persisted in the database (i.e. the state should be stored on logout). This attribute should be set to `FALSE` for transient properties (e.g. a calculated `total_hp` property that combines character HP and equipment HP).
+- **Cache:** TODO
+- **Ref:** TODO
+- **Upload:** TODO
+- **Desc:** A small description for the property.
 
-svn checkout https://github.com/ketoo/NoahGameFrame
+Example:
+To add the new attribute `Test` to the `Player` entity open the [Player.xlsx](../tree/master/_Out/Server/NFDataCfg/Excel_Ini/Player.xlsx) and add a new `Property` like shown below:
 
+![adding new property to the player entity](http://blog.noahframe.com/wp-content/uploads/2016/02/addproperty_test.png)
 
-## Dependencies
-
-- libevent 2.0.22
-- easylogging++ 9.80
-- mysql++ 3.2.2
-- google protobuf 3.6
-- redis-cpp-client 
-- Theron 6.00.01
-
-## IF YOU CAN NOT BUILD THE DEPENDENCIES THEN PLEASE RUN THE CMDS BELOW TO SET UP THE ENVIRONMENT:
-
-* sudo apt-get g++
-* sudo apt-get cmake
-* sudo apt-get install automake
-* sudo apt-get install zip unzip
-
-## Supported Compilers
-
-* GCC >= 4.8 (**Tested in Ubuntu 15.04**)
-* MSVC >= VS2015 (**Tested in Win7/10**)
-
-## Build and Install
-### MSVC >= 2015
-
-1. Git pull all source
-2. Open the solution: **NoahFrame.sln**, build FileProcessTool project
-3. Run **GenerateConfigXML.bat** to generate configuration files
-4. Open the solution: **NoahFrame.sln**
-5. Build the solution(if u build failed, please build again(not rebuild))
-6. Run the binary file by **_Out/rund.bat**
-
-### CMake(Linux) ---- please use administrator(or sudo) to do these:
-1. Git pull all source
-2. Install cmake[>= 3.1] please choose options for installing: **Add CMake to the system PATH for all users and restart your computer**
-3. Install VS2015 or gcc[>= 4.8]
-4. Run **Dependencies/build_dep.sh**
-5. Run **install4cmake.bat** or **install4cmake.sh** to build NF
-6. Run the binary file by **_Out/rund.bat** or **_Out/rund.sh**

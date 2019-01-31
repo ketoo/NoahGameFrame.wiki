@@ -3,15 +3,10 @@
 * 有任何问题，欢迎加入QQ群 341159815 提问或者请在[**Issues区域**](https://github.com/ketoo/NoahGameFrame/issues)提问
 * Please leave your question at [**Issues**](https://github.com/ketoo/NoahGameFrame/issues), I will respond here ASAP.
 
-
-[**Documentation**](https://github.com/ketoo/NoahGameFrame/wiki/Documentation)
-
-[**FAQ**](https://github.com/ketoo/NoahGameFrame/wiki/FAQ)
-
 **Frequently FAQ LIST**:
 
-* [**Is there a client available for the framework?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**Is the framework multi-threaded?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**Is there a client available for the framework?**](https://github.com/ketoo/NoahGameFrame/wiki/Is-there-a-client-available)
+* [**Is the framework multi-threaded?**](https://github.com/ketoo/NoahGameFrame/wiki/Is-the-framework-multi-threaded)
 
 -------
 
@@ -22,6 +17,7 @@
 * [**How to login with a new account**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-login-with-a-new-account)
 * [**How to save the user's data to database**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-save-the-data)
 * [**How to set up the HTTP server?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-set-up-the-HTTP-server)
+* [**How to set up the TCP server?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-set-up-the-TCP-server)
 * [**How to sync the user' data between different users?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-sync-user-data)
 * [**How to use the log system to solve bugs?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-use-the-log-system)
 * [**How to add new attributes to entities?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-add-new-attributes)
