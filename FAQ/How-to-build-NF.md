@@ -51,9 +51,7 @@ svn checkout https://github.com/ketoo/NoahGameFrame
 
 ############
 
-### What we would do about the memory leak of Theron? ###
-
-If you get an error like
+###If you meet an error like --- Theron###
 ```
 Detected build differences between Theron library and user code
 Client: 6.00.64bit.64bytes.gcc.cpp11.posix.unhandled.build
