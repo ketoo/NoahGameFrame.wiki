@@ -107,6 +107,6 @@ The class NFDataList::TData it is the same mean as the object of java/c#.
 By now we can know that when we change the data the observer will call the callback function which we registered! So we can monitor the value of the props and add a logic function. For example, if we want to add some items for players when their level is changed, we just need to register a function as the callback function of the property named "Level", then we can add items for those players. It's easy to divide a big function into several small functions to reduce complexity.
 
 The workflow of data-driven as below:
-![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/NF_Event_driver.png)
+![](https://github.com/ketoo/NoahGameFrame/wiki/images/architecture/NF_Event_driver.png)
 
 

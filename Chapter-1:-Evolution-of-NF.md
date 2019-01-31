@@ -21,7 +21,7 @@ It's bad for scaling, and when a game crash occurs, it will kick all players off
 
 All right, we can add some new features to solve this: load balancing and server to interface with the Database for us. Our new design is pictured below:
 
-![](https://github.com/ketoo/NoahGameFrame/wiki/images/architecture//22.jpg)
+![](https://github.com/ketoo/NoahGameFrame/wiki/images/architecture/22.jpg)
 
 ## The advantages:
 Having gateways/multiple processes allows it to scale a little better, while also avoiding a single point of failure.
@@ -37,7 +37,7 @@ Still not ideal for scaling.
 ...Let's looks the third and final solution (the one NoahGameFrame uses):
 
 
-![](https://github.com/ketoo/NoahGameFrame/wiki/images/architecture//NF_server_arch.png)
+![](https://github.com/ketoo/NoahGameFrame/wiki/images/architecture/NF_server_arch.png)
 
 
 ## The advantages:

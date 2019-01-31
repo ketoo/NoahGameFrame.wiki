@@ -8,7 +8,7 @@ When the application starts, the scene management will create one group (group 0
 
 Here's a diagram of the relationship between groups & scenes:
 
-![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/scene_group.png)
+![](https://github.com/ketoo/NoahGameFrame/wiki/images/architecture/scene_group.png)
 
 NF's base object class NFIObject inherits class NFIKernelModule which provides many interfaces for operating on the object, such as:
 
@@ -43,4 +43,4 @@ NF's base object class NFIObject inherits class NFIKernelModule which provides m
 
 Below is a diagram of what happens when you want to create an instance of your logic class:
 
-![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/createobject.png)
+![](https://github.com/ketoo/NoahGameFrame/wiki/images/architecture/createobject.png)
