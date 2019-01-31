@@ -35,7 +35,8 @@
 -------
 
 * [**Where is the application entry point?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**What is the Property/attribute System?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**What is the Module/Plugin Manager?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**What is the Property/Attribute System?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**What is the Record System?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**What is the Load Balancing Workflow?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**What is the Scaling Workflow?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
