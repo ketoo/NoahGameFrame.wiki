@@ -1,29 +1,47 @@
-[**Documentation**](https://github.com/ketoo/NoahGameFrame/wiki/Documentation)
-
-[**FAQ**](https://github.com/ketoo/NoahGameFrame/wiki/FAQ)
 
 **Frequently FAQ LIST**:
-* [**How to build NF**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**How to run the Hello world**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**How to debug the hello world1 with VS**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**How to login with a new account**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**How to save user's data to database**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**How to setup HTTP server?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**How to broadcast user' data to the client?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**How to use the log system to solve bugs?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 
-* [**What is the Property System?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**What is the Record System?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**What is the Load Balancing Workflow?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**What is the Scaling Workflow?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**What is the Scene Manager?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**Is there a client available for the framework?**](https://github.com/ketoo/NoahGameFrame/wiki/Is-there-a-client-available)
+* [**Is the framework multi-threaded?**](https://github.com/ketoo/NoahGameFrame/wiki/Is-the-framework-multi-threaded)
 
+-------
 
+* [**How to build NF**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-build-NF)
+* [**How to run the Hello world**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-run-the-Helloworld)
+* [**How to debug the hello world1 with VS**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-debug-with-VS)
+* [**How to debug the hello world1 with VSCode**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-debug-with-VScode)
+* [**How to login with a new account**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-login-with-a-new-account)
+* [**How to save the user's data to database**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-save-the-data)
+* [**How to set up the HTTP server?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-set-up-the-HTTP-server)
+* [**How to set up the TCP server?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-set-up-the-TCP-server)
+* [**How to sync the user' data between different users?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-sync-user-data)
+* [**How to use the log system to solve bugs?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-use-the-log-system)
+* [**How to add new attributes to entities?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-add-new-attributes)
+* [**How to produce the .xml files?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-produce-xml-files)
+* [**How to add the .xml files?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-add-the-xml-files)
+* [**How to add a new module or plugin?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-add-a-module-plugin)
+* [**How to send a message to client from game server?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-send-a-message-to-client)
+* [**How to add a handler for a message that from the client?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-add-message-handler)
+* [**How to kill a monster and get the exp to up your level?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-kill-a-monster-to-level-up)
+* [**How to use an item to full your HP/MP?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-use-an-item-to-full-hp)
 
+-------
+
+* [**Where is the application entry point?**](https://github.com/ketoo/NoahGameFrame/wiki/Where-is-the-application-entry-point)
+* [**What is the Module/Plugin Manager?**](https://github.com/ketoo/NoahGameFrame/wiki/What-is-the-Module-Plugin-Manager)
+* [**What is the Property/Attribute System?**](https://github.com/ketoo/NoahGameFrame/wiki/What-is-the-Property-Attribute-System)
+* [**What is the Record System?**](https://github.com/ketoo/NoahGameFrame/wiki/What-is-the-Record-System)
+* [**What is the Load Balancing Workflow?**](https://github.com/ketoo/NoahGameFrame/wiki/Load-Balancing-Workflow)
+* [**What is the Scaling Workflow?**](https://github.com/ketoo/NoahGameFrame/wiki/Scaling-Workflow)
+* [**What is the Scene Manager?**](https://github.com/ketoo/NoahGameFrame/wiki/What-is-the-Scene-Manager)
+* [**What are the roles of these servers in NF?**](https://github.com/ketoo/NoahGameFrame/wiki/What-are-the-roles-of-these-servers)
+
+-------
 
 **中文教程&&资料**:
 * [**NF Helloworld实现**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 
+-------
 
 **Tutorial Chapters**:
 
