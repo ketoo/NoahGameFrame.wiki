@@ -15,7 +15,7 @@
 
 -------
 
-* [**How to build NF**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**How to build NF**](https://github.com/ketoo/NoahGameFrame/FAQ/How-to-build-NF)
 * [**How to run the Hello world**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to debug the hello world1 with VS**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to login with a new account**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
