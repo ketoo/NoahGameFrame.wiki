@@ -21,13 +21,15 @@
 * [**How to login with a new account**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to save the user's data to database**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to set up the HTTP server?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**How to broadcast the user' data to the client?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**How to sync the user' data between different users?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to use the log system to solve bugs?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to add new attributes to entities?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to produce the .xml files?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to add the .xml files?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to add a new module or plugin?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to send a message to client from game server?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**How to add a handler for a message that from client?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**How to kill a monster and get the exp to up your level?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 
 -------
 
