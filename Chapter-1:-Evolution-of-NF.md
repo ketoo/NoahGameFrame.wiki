@@ -10,7 +10,7 @@ In the bad old days, many people had to write their own networking libraries and
 
 All right, let's see the first solution used in the bad old days...
 
-![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/11.png)
+![](https://github.com/ketoo/NoahGameFrame/wiki/images/architecture/11.png)
 
 Well, it's always best to consider the easiest solution first...
 
