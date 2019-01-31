@@ -9,7 +9,6 @@ When it started out, NF was first designed as a client game engine, but later wa
 In the bad old days, many people had to write their own networking libraries and back-end architecture. It was hard to maintain, and hard to add new modules because all code had to work together and interface with the many internal parts. Today I’ll talk about a new architecture, which can be a great help when developing your project. I hope this new architecture can open a new door for anyone who is still working with a bad, hard to maintain architecture.
 
 All right, let's see the first solution used in the bad old days...
-
 ![](https://github.com/ketoo/NoahGameFrame/wiki/images/architecture/11.png)
 
 Well, it's always best to consider the easiest solution first...
