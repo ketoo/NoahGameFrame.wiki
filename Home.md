@@ -30,6 +30,7 @@
 * [**How to send a message to client from game server?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to add a handler for a message that from client?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to kill a monster and get the exp to up your level?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**How to use a item to full your HP/MP?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 
 -------
 
