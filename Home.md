@@ -1,7 +1,7 @@
 * The features:
 
 * 有任何问题，欢迎加入QQ群 341159815 提问或者请在[**Issues区域**](https://github.com/ketoo/NoahGameFrame/issues)提问
-* Please leave your question at [**Issues**](https://github.com/ketoo/NoahGameFrame/issues), i will respose here ASAP.
+* Please leave your question at [**Issues**](https://github.com/ketoo/NoahGameFrame/issues), I will respond here ASAP.
 
 
 [**Documentation**](https://github.com/ketoo/NoahGameFrame/wiki/Documentation)
@@ -28,9 +28,9 @@
 * [**How to add the .xml files?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to add a new module or plugin?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to send a message to client from game server?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**How to add a handler for a message that from client?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**How to add a handler for a message that from the client?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 * [**How to kill a monster and get the exp to up your level?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
-* [**How to use a item to full your HP/MP?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* [**How to use an item to full your HP/MP?**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
 
 -------
 
