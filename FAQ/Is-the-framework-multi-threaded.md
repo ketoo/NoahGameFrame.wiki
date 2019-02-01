@@ -3,7 +3,7 @@
 
 NF use multi-process with single business thread rather than using multiple threads in one process.
 
-In general, multi-threaded applications automatically share memory among threads. A pointer to a block of memory is automatically accessible to all threads. This can improve performance especially when we concurrently handle so many user's requests in the game server, but it requires you to think a lot about locking and mutual exclusion to prevent threads from corrupting memory, it's dangerous when developing a big project. 
+In general, multi-threaded applications automatically share memory among threads. A pointer to a block of memory is automatically accessible to all threads. This can improve performance especially we handle so many user's requests concurrently, but it requires you to think a lot about locking and mutual exclusion to prevent threads from corrupting memory, it's dangerous when developing a big project. 
 
 In contrast, multi-process applications run in isolated address spaces and can modify memory without locking. So it's easy to maintain and the code can be read clean.
 
