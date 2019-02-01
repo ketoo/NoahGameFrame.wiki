@@ -1,7 +1,9 @@
 
 ### How to add new attributes to entities? ###
 
-The framework uses a data-driven design which allows for such changes outside of the framework code. Attributes defined in Excel files located in [_Out/Server/NFDataCfg/Excel_Ini](../tree/master/_Out/Server/NFDataCfg/Excel_Ini) will be transformed into code by utilizing the `NFFileProcess` application that will be located in [_Out/Server/NFDataCfg/Tool](../tree/master/_Out/Server/NFDataCfg/Tool) after building the framework.
+The framework uses a data-driven design which allows for such changes outside of the framework code. 
+
+The attribute defined in Excel files located in [_Out/Server/NFDataCfg/Excel_Ini](../tree/master/_Out/Server/NFDataCfg/Excel_Ini) will be transformed into code by utilizing the `NFFileProcess` application that will be located in [_Out/Server/NFDataCfg/Tool](../tree/master/_Out/Server/NFDataCfg/Tool) after building the framework.
 
 Besides the property name, also type and attributes can be defined:
 - **Public:** Whether to inform the client of other players about changes of this attribute. For example, you may want to broadcast changes to the player level, but not to the players experience value, because other players can only see the level but not the experience points. If other players should not know about this property, set the attribute to `FALSE`.
