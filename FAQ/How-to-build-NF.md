@@ -51,7 +51,7 @@ svn checkout https://github.com/ketoo/NoahGameFrame
 
 ############
 
-###If you meet an error like --- Theron###
+###If you meet an error like below--- Theron###
 ```
 Detected build differences between Theron library and user code
 Client: 6.00.64bit.64bytes.gcc.cpp11.posix.unhandled.build
@@ -63,3 +63,8 @@ it is mostly because the Makefile does not distinguish between the debug and rel
 ```
 OBJDIR_DEBUG_X64 = .objs_d
 OBJDIR_RELEASE_X64 = .objs_r
+
+###If you meet an error like below--- libevent###
+```
+
+```
