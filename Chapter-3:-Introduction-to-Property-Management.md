@@ -24,8 +24,6 @@ class Dog
     int nMP;
 
     std::string strDogName;
-
-    std::list<DogFriend> lDogFriendList;
 };
 ```
 
