@@ -1,0 +1,1 @@
+How to show a property value by text with unity
