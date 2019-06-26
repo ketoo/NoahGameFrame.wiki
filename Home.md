@@ -61,8 +61,8 @@
 NFClient
 
 * [**How to connect to the server?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-connect-to-the-server)
-* [**How to show a property value by text with Unity?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-show a-property-value-by-text-with-unity)
-* [**How to show a record value by scroll with Unity?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-show a-record-value-by-scroll-with-unity)
+* [**How to show a property value by text with Unity?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-show-a-property-value-by-text-with-unity)
+* [**How to show a record value by a scroll view with Unity?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-show-a-record-value-by-scroll-with-unity)
 
 
 
