@@ -58,6 +58,16 @@
 * [**What are the roles of these servers in NF?**](https://github.com/ketoo/NoahGameFrame/wiki/What-are-the-roles-of-these-servers)
 
 -------
+NFClient
+
+* [**How to connect to the server?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-connect-to-the-server)
+* [**How to show a property value by text with Unity?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-show a-property-value-by-text-with-unity)
+* [**How to show a record value by scroll with Unity?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-show a-record-value-by-scroll-with-unity)
+
+
+
+-------
+
 
 **中文教程&&资料**:
 * [**NF Helloworld实现**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
