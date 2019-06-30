@@ -11,6 +11,6 @@ Drag the script "NFPropertyView.cs" too the text widget as a component.
 
 "Group" means the property belongs to a group, else belong to the player.
 
-"Original" means the text will show the data as a text.
+"Original" means the text will show the data as a string.
 
 "Gold" is the property's name, you can change as any property you want.
