@@ -1,0 +1,1 @@
+Run the script "GenerateConfigXML.bat" or "GenerateConfigXML.sh" to produce the xml files from excel files.
