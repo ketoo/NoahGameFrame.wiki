@@ -2,7 +2,8 @@
 # Networking
 
 See the code:
-'''
+
+```
 
 NF_SHARE_PTR<NFIClass> xLogicClass = m_pClassModule->GetElement(NFrame::Server::ThisName());
 	if (xLogicClass)
@@ -34,7 +35,7 @@ NF_SHARE_PTR<NFIClass> xLogicClass = m_pClassModule->GetElement(NFrame::Server::
 			}
 		}
 	}
-'''
+```
 
 
 The networking of NoahGameFrame using TCP protocol to communicate between different server, addition, using Protocol-buf to help pack and unpack the TCP stream.
