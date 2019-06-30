@@ -1,0 +1,1 @@
+A record is an array..............Let's imagine, how you use your excel file?
