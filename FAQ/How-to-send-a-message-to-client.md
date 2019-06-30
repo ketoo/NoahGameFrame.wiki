@@ -22,5 +22,5 @@ public:
 ```
 
 
-In terms of WorldServer, you can follow your heart.
+In terms of WorldServer, you would follow your heart.
 
