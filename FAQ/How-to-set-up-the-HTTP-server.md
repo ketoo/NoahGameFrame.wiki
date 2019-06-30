@@ -25,4 +25,7 @@ To setup Http service you must call the code below:
 	m_pHttpNetModule->InitServer(8080);
 ```
 
+
+
+
 About the details, you can debug the project Tutorial5.
