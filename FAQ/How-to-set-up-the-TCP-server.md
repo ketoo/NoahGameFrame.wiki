@@ -1,9 +1,17 @@
 
 # Networking
 
+The Key-Code is the line below;
+
+```
+int nRet = m_pNetModule->Initialization(nMaxConnect, nPort, nCpus);
+```
+
+
 See the code:
 
 ```
+
 
 NF_SHARE_PTR<NFIClass> xLogicClass = m_pClassModule->GetElement(NFrame::Server::ThisName());
 	if (xLogicClass)
