@@ -28,7 +28,7 @@ void NFGameServerPlugin::Install()
 
 void NFGameServerPlugin::Uninstall()
 {
-	UNREGISTER_MODULE(pPluginManager, NFITestModule, NFTestModule)
+    UNREGISTER_MODULE(pPluginManager, NFITestModule, NFTestModule)
 }
 
 ```
