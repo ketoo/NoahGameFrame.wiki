@@ -169,13 +169,13 @@ NFGameServerToWorldModule::ServerReport()
 NFAutoBroadcastModule
 ```
 
-# This module's job is to broadcast players' property and record to other players
+This module's job is to broadcast players' property and record to other players
 ```
 
 NFSceneAutoBroadcastModule
 ```
 
-# This module's job is to broadcast the group's property and record to the player who in this group
+This module's job is to broadcast the group's property and record to the player who in this group
 
 
 ### Game Server: Game Logic (NFGameServerPlugin and NFGameLogicPlugin)
