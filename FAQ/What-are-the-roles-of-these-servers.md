@@ -3,36 +3,36 @@
 ![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/NF_server_arch.png)
 
 ## Master Server
-Regarding Master Server, the plugin named NFMasterNet_ServerPlugin holding all Wolrd Server peers and Login Server peers.
+Regarding Master Server, the plugin named NFMasterNet_ServerPlugin holding all Wolrd Server peers and Login Server peers. Besides, the plugin NFMasterNet_HttpServerPlugin holding provides the HTTP service to expand more feature.
 
 ### Master: Handling Login Server Peers
 
-#### OnLoginRegisteredProcess
+#### NFMasterNet_ServerModule::OnLoginRegisteredProcess
 The Master called the OnLoginRegisteredProcess function when a Login Server registered to the Master Server
 
-#### OnRefreshLoginInfoProcess
+#### NFMasterNet_ServerModule::OnRefreshLoginInfoProcess
 The Master called the OnLoginRegisteredProcess function when a Login Server reported the state to the Master Server
 
 ### Master: Handling World Server Peers
 
-#### OnWorldRegisteredProcess
+#### NFMasterNet_ServerModule::OnWorldRegisteredProcess
 The Master called the OnWorldRegisteredProcess function when a World Server registered to the Master Server
 
-#### OnRefreshWorldInfoProcess
+#### NFMasterNet_ServerModule::OnRefreshWorldInfoProcess
 The Master called the OnRefreshWorldInfoProcess function when a World Server reported the state to the Master Server
 
 ## Login Server
 The Login Server (NFLoginNet_ServerPlugin) holding all client peers when the front-end first time connect to the back-end, once the front-end got the proxy information then disconnect from the Login Server.
 
 ### Login: Handling Client Peers
-#### OnClientConnected
+#### NFLoginLogicModule::OnClientConnected
 The Login Servers call the OnClientConnected operation once the clients are connected to the Login Server.
 
 ## World Server
 The World Server holding all Game Server peers and Proxy Server peers. Besides, the World Server response for reporting the Proxy-State and Game State to the Master Server.
-### OnGameServerRegisteredProcess
+### NFLoginLogicModuleOnGameServerRegisteredProcess
 
-### OnRefreshGameServerInfoProcess
+### NFLoginLogicModuleOnRefreshGameServerInfoProcess
 
 ```C++
 NFCGameServerToWorldModule::ServerReport
@@ -68,4 +68,3 @@ World: Reporting World states to the Master
 
 ### Proxy Server: Handling Client Peers
 ### Proxy Server: Reporting Proxy States to the Master
-
