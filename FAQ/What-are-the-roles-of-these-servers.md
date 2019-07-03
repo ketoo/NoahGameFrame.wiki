@@ -122,43 +122,100 @@ The World Servers call those functions when the Proxy Server, DB Server and Game
 
 ### Game Server: Handling Proxy Peers (NFGameServerNet_ServerPlugin)
 
+```
+    void OnProxyServerRegisteredProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+    void OnProxyServerUnRegisteredProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+    void OnRefreshProxyServerInfoProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
 
+```
 
+### Game Server: Sending messages to Players (NFGameServerNet_ServerPlugin)
 
+```
+    virtual void SendMsgPBToGate(const uint16_t nMsgID, google::protobuf::Message& xMsg, const NFGUID& self);
+	virtual void SendGroupMsgPBToGate(const uint16_t nMsgID, google::protobuf::Message& xMsg, const int nSceneID, const int nGroupID);
+	virtual void SendGroupMsgPBToGate(const uint16_t nMsgID, google::protobuf::Message& xMsg, const int nSceneID, const int nGroupID, const NFGUID exceptID);
+
+	virtual void SendMsgToGate(const uint16_t nMsgID, const std::string& strMsg, const NFGUID& self);
+	virtual void SendGroupMsgPBToGate(const uint16_t nMsgID, const std::string& strMsg, const int nSceneID, const int nGroupID);
+	virtual void SendGroupMsgPBToGate(const uint16_t nMsgID, const std::string& strMsg, const int nSceneID, const int nGroupID, const NFGUID exceptID);
+
+```
+
+### Game Server: Handling messages from players (NFGameServerNet_ServerPlugin)
+
+```
+        m_pNetModule->AddReceiveCallBack(NFMsg::EGMI_REQ_ENTER_GAME, this, &NFGameServerNet_ServerModule::OnClientEnterGameProcess);
+	m_pNetModule->AddReceiveCallBack(NFMsg::EGMI_REQ_LEAVE_GAME, this, &NFGameServerNet_ServerModule::OnClientLeaveGameProcess);
+	m_pNetModule->AddReceiveCallBack(NFMsg::EGMI_REQ_ROLE_LIST, this, &NFGameServerNet_ServerModule::OnReqRoleListProcess);
+	m_pNetModule->AddReceiveCallBack(NFMsg::EGMI_REQ_CREATE_ROLE, this, &NFGameServerNet_ServerModule::OnCreateRoleGameProcess);
+	m_pNetModule->AddReceiveCallBack(NFMsg::EGMI_REQ_DELETE_ROLE, this, &NFGameServerNet_ServerModule::OnDeleteRoleGameProcess);
+	m_pNetModule->AddReceiveCallBack(NFMsg::EGMI_REQ_SWAP_SCENE, this, &NFGameServerNet_ServerModule::OnClientSwapSceneProcess);
+	m_pNetModule->AddReceiveCallBack(NFMsg::EGMI_REQ_ENTER_GAME_FINISH, this, &NFGameServerNet_ServerModule::OnClientEnterGameFinishProcess);
+
+```
 
 ### Game Server: Reporting the Game States to the World (NFGameServerNet_ClientPlugin)
 
-### Game Server: Reporting the Game States to the DB (NFGameServerNet_ClientPlugin)
+The Game Servers call the ServerReport function when connected to the World Server, this function describes how the game servers report their current workload to the World Server.
+
+```
+NFGameServerToWorldModule::ServerReport()
+```
 
 ### Game Server: Broadcasting messages to players (NFGameServerNet_ServerPlugin)
 
 ```
 NFAutoBroadcastModule
+```
 
 # This module's job is to broadcast players' property and record to other players
+```
 
 NFSceneAutoBroadcastModule
-# This module's job is to broadcast the group's property and record to the player who in this group
-
 ```
+
+# This module's job is to broadcast the group's property and record to the player who in this group
 
 
 ### Game Server: Game Logic (NFGameServerPlugin and NFGameLogicPlugin)
 
 
-The Game Servers call the ServerReport function when the Proxy Server or Game Server connected to the World Server or disconnected, this function describes how the game servers report their current workload to the World Server.
-```
-NFCGameServerToWorldModule::ServerReport
-```
-
 -----------------------------------------------------
 
 ## Proxy Server
 
-### Proxy Server: Handling Client Peers
+### Proxy Server: Handling Client Peers (NFProxyServerNet_ServerPlugin)
+```
+    void OnSocketClientEvent(const NFSOCK nSockIndex, const NF_NET_EVENT eEvent, NFINet* pNet);
 
+    void OnClientDisconnect(const NFSOCK nAddress);
+    void OnClientConnected(const NFSOCK nAddress);
 
-### Proxy Server: Reporting Proxy States to the Master
+    void OnConnectKeyProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+    void OnReqServerListProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+    void OnSelectServerProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+    void OnReqRoleListProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+    void OnReqCreateRoleProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+    void OnReqDelRoleProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+    void OnReqEnterGameServer(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+
+    //////////////////////////////////////////////////////////////////////////
+
+    void OnOtherMessage(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+```
+
+### Proxy Server: Reporting Proxy States to the World (NFProxyServerNet_ClientPlugin)
+```
+NFProxyServerToWorldModule::ServerReport()
+```
+
+### Proxy Server: Conntecting the Game and World (NFProxyServerNet_ClientPlugin)
+```
+NFProxyServerToWorldModule::OnServerInfoProcess
+```
+
+When the Proxy connected to one World Server, that World Server will tell all the World Servers and Game Server to this Proxy, then this Proxy will try to connect those servers.
 
 -----------------------------------------------------
 
@@ -196,8 +253,3 @@ NFDBToWorldModule::Register(NFINet* pNet)
 
 
 ## MidWare
-
-
-
-
-
