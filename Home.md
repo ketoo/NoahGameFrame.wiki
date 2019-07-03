@@ -34,7 +34,7 @@
 * [**What is the Load Balancing Workflow?**](https://github.com/ketoo/NoahGameFrame/wiki/Load-Balancing-Workflow)
 * [**What is the Scaling Workflow?**](https://github.com/ketoo/NoahGameFrame/wiki/Scaling-Workflow)
 * [**What is the Scene Manager?**](https://github.com/ketoo/NoahGameFrame/wiki/What-is-the-Scene-Manager)
-* [**What are the roles of these servers in NF?**](https://github.com/ketoo/NoahGameFrame/wiki/What-are-the-roles-of-these-servers)
+* [**What are the roles of these servers in NF?**](https://github.com/ketoo/NoahGameFrame/wiki/What-are-the-roles-of-these-servers-in-nf)
 
 -------
 
