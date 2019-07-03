@@ -122,12 +122,28 @@ The World Servers call those functions when the Proxy Server, DB Server and Game
 
 ### Game Server: Handling Proxy Peers (NFGameServerNet_ServerPlugin)
 
+
+
+
+
 ### Game Server: Reporting the Game States to the World (NFGameServerNet_ClientPlugin)
 
 ### Game Server: Reporting the Game States to the DB (NFGameServerNet_ClientPlugin)
 
-### Game Server: Game Logic (NFGameServerPlugin and NFGameLogicPlugin)
+### Game Server: Broadcasting messages to players (NFGameServerNet_ServerPlugin)
 
+```
+NFAutoBroadcastModule
+
+# This module's job is to broadcast players' property and record to other players
+
+NFSceneAutoBroadcastModule
+# This module's job is to broadcast the group's property and record to the player who in this group
+
+```
+
+
+### Game Server: Game Logic (NFGameServerPlugin and NFGameLogicPlugin)
 
 
 The Game Servers call the ServerReport function when the Proxy Server or Game Server connected to the World Server or disconnected, this function describes how the game servers report their current workload to the World Server.
@@ -148,12 +164,40 @@ NFCGameServerToWorldModule::ServerReport
 
 ## DB Server
 
-### DB Server: Handling Client Peers
+### DB Server: Handling Client Peers (NFDBNet_ServerPlugin)
+
+```
+	void OnClientDisconnect(const NFSOCK nAddress);
+	void OnClientConnected(const NFSOCK nAddress);
+
+	void OnRequireRoleListProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+	void OnCreateRoleGameProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+	void OnDeleteRoleGameProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+	void OnLoadRoleDataProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+	void OnSaveRoleDataProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
 
 
-### DB Server: Reporting Proxy States to the Master
+```
+
+### DB Server: Reporting DB States to the World Server (NFDBNet_ClientPlugin)
+
+```
+NFDBToWorldModule::ServerReport
+```
+
+### DB Server: Connecting the World Server (NFDBNet_ClientPlugin)
+
+```
+NFDBToWorldModule::AfterInit()
+NFDBToWorldModule::Register(NFINet* pNet)
+
+```
+
 
 
 ## MidWare
+
+
+
 
 
