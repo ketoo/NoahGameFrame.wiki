@@ -5,7 +5,7 @@
 ## Master Server
 Regarding Master Server, the plugin named NFMasterNet_ServerPlugin holding all Wolrd Server peers and Login Server peers. Besides, the plugin NFMasterNet_HttpServerPlugig provides the HTTP service to expand more feature.
 
-### Master: Handling Login Server Peers
+### Master: Handling Login Server Peers (NFMasterNet_ServerPlugin)
 
 ```
  NFMasterNet_ServerModule::OnLoginRegisteredProcess
@@ -17,7 +17,7 @@ NFMasterNet_ServerModule::OnRefreshLoginInfoProcess
 ```
 The Master called the OnLoginRegisteredProcess function when a Login Server reported the state to the Master Server
 
-### Master: Handling World Server Peers
+### Master: Handling World Server Peers (NFMasterNet_ServerPlugin)
 
 ```
 NFMasterNet_ServerModule::OnWorldRegisteredProcess
@@ -29,23 +29,34 @@ NFMasterNet_ServerModule::OnRefreshWorldInfoProcess
 ```
 The Master called the OnRefreshWorldInfoProcess function when a World Server reported the state to the Master Server
 
+### Master: Providing Http Services (NFMasterNet_HttpServerPlugin)
+
+-----------------------------------------------------
+
 ## Login Server
 The plugin named NFLoginNet_ServerPlugin holding all client peers when the front-end first time connect to the back-end, once the front-end got the proxy information then disconnect from the Login Server.
 
-### Login: Handling Client Peers
+### Login: Handling Client Peers (NFLoginNet_ServerPlugin)
 
 ```
 NFLoginLogicModule::OnClientConnected
 ```
 The Login Servers call the OnClientConnected operation once one client has connected to the Login Server.
 
+### Login: Handling Client Requests (NFLoginLogicPlugin)
+
 ```
 NFLoginLogicModule::OnLoginProcess
 ```
+### Login: Providing Http Services (NFLoginNet_HttpServerPlugin)
 
 
 ## World Server
 The World Server holding all Game Server peers and Proxy Server peers. Besides, the World Server response for reporting the Proxy-State and Game State to the Master Server.
+
+
+### World: Handling Login Server Peers (NFWorldNet_ServerPlugin)
+
 ```
 NFLoginLogicModule::OnGameServerRegisteredProcess
 ```
@@ -54,10 +65,10 @@ NFLoginLogicModule::OnGameServerRegisteredProcess
 NFLoginLogicModule::OnRefreshGameServerInfoProcess
 ```
 
+### World: Handling Login Server Peers (NFWorldNet_ServerPlugin)
 
-```
-NFCGameServerToWorldModule::ServerReport
-```
+
+
 
 The Game Servers call the ServerReport function when the Proxy Server or Game Server connected to the World Server or disconnected, this function describes how the game servers report their current workload to the World Server.
 
@@ -88,7 +99,9 @@ World: Reporting World states to the Master
 
 ### Game Server: Reporting the Game States to the World
 
-
+```
+NFCGameServerToWorldModule::ServerReport
+```
 
 ## Proxy Server
 
