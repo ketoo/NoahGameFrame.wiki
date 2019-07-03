@@ -24,6 +24,18 @@
 * [**Is there a client available for the framework?**](https://github.com/ketoo/NoahGameFrame/wiki/Is-there-a-client-available)
 * [**Is the framework multi-threaded?**](https://github.com/ketoo/NoahGameFrame/wiki/Is-the-framework-multi-threaded)
 
+
+-------
+
+* [**Where is the application entry point?**](https://github.com/ketoo/NoahGameFrame/wiki/Where-is-the-application-entry-point)
+* [**What is the Module/Plugin Manager?**](https://github.com/ketoo/NoahGameFrame/wiki/What-is-the-Module-Plugin-Manager)
+* [**What is the Property/Attribute System?**](https://github.com/ketoo/NoahGameFrame/wiki/What-is-the-Property-Attribute-System)
+* [**What is the Record System?**](https://github.com/ketoo/NoahGameFrame/wiki/What-is-the-Record-System)
+* [**What is the Load Balancing Workflow?**](https://github.com/ketoo/NoahGameFrame/wiki/Load-Balancing-Workflow)
+* [**What is the Scaling Workflow?**](https://github.com/ketoo/NoahGameFrame/wiki/Scaling-Workflow)
+* [**What is the Scene Manager?**](https://github.com/ketoo/NoahGameFrame/wiki/What-is-the-Scene-Manager)
+* [**What are the roles of these servers in NF?**](https://github.com/ketoo/NoahGameFrame/wiki/What-are-the-roles-of-these-servers)
+
 -------
 
 * [**How to build NF**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-build-NF)
@@ -45,17 +57,6 @@
 * [**How to add a handler for a message that from the client?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-add-message-handler)
 * [**How to kill a monster and get the exp to up your level?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-kill-a-monster-to-level-up)
 * [**How to use an item to full your HP/MP?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-use-an-item-to-full-hp)
-
--------
-
-* [**Where is the application entry point?**](https://github.com/ketoo/NoahGameFrame/wiki/Where-is-the-application-entry-point)
-* [**What is the Module/Plugin Manager?**](https://github.com/ketoo/NoahGameFrame/wiki/What-is-the-Module-Plugin-Manager)
-* [**What is the Property/Attribute System?**](https://github.com/ketoo/NoahGameFrame/wiki/What-is-the-Property-Attribute-System)
-* [**What is the Record System?**](https://github.com/ketoo/NoahGameFrame/wiki/What-is-the-Record-System)
-* [**What is the Load Balancing Workflow?**](https://github.com/ketoo/NoahGameFrame/wiki/Load-Balancing-Workflow)
-* [**What is the Scaling Workflow?**](https://github.com/ketoo/NoahGameFrame/wiki/Scaling-Workflow)
-* [**What is the Scene Manager?**](https://github.com/ketoo/NoahGameFrame/wiki/What-is-the-Scene-Manager)
-* [**What are the roles of these servers in NF?**](https://github.com/ketoo/NoahGameFrame/wiki/What-are-the-roles-of-these-servers)
 
 -------
 NFClient
