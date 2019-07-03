@@ -51,6 +51,9 @@ NFLoginLogicModule::OnLoginProcess
 ### Login: Providing Http Services (NFLoginNet_HttpServerPlugin)
 
 
+-----------------------------------------------------
+
+
 ## World Server
 The World Server holding all Game Server peers and Proxy Server peers. Besides, the World Server response for reporting the Proxy-State and Game State to the Master Server.
 
@@ -93,6 +96,8 @@ World: Reporting World states to the Master
 
 
 
+-----------------------------------------------------
+
 ## Game Server
 
 ### Game Server: Handling Proxy Peers
@@ -102,6 +107,8 @@ World: Reporting World states to the Master
 ```
 NFCGameServerToWorldModule::ServerReport
 ```
+
+-----------------------------------------------------
 
 ## Proxy Server
 
