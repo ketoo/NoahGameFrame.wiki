@@ -55,22 +55,33 @@ NFLoginLogicModule::OnLoginProcess
 
 
 ## World Server
-The World Server holding all Game Server peers and Proxy Server peers. Besides, the World Server response for reporting the Proxy-State and Game State to the Master Server.
+The World Server holding all Game Server peers, DB Server peers and Proxy Server peers. Additionally, the World Server responses for reporting the Proxy-State and Game State to the Master Server. Besides, the World Server responses some business that cross Game Server (NFWorldLogicPlugin).
 
 
-### World: Handling Login Server Peers (NFWorldNet_ServerPlugin)
-
-```
-NFLoginLogicModule::OnGameServerRegisteredProcess
-```
+### World: Handling Game Server Peers (NFWorldNet_ServerPlugin)
 
 ```
-NFLoginLogicModule::OnRefreshGameServerInfoProcess
+
+    void OnGameServerRegisteredProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+    void OnGameServerUnRegisteredProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+    void OnRefreshGameServerInfoProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+
 ```
 
-### World: Handling Login Server Peers (NFWorldNet_ServerPlugin)
+### World: Handling DB Server Peers (NFWorldNet_ServerPlugin)
+```
+	void OnDBServerRegisteredProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+	void OnDBServerUnRegisteredProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+	void OnRefreshDBServerInfoProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
 
+```
 
+### World: Handling Proxy Server Peers (NFWorldNet_ServerPlugin)
+```
+    void OnProxyServerRegisteredProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+    void OnProxyServerUnRegisteredProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+    void OnRefreshProxyServerInfoProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen);
+```
 
 
 The Game Servers call the ServerReport function when the Proxy Server or Game Server connected to the World Server or disconnected, this function describes how the game servers report their current workload to the World Server.
@@ -116,3 +127,12 @@ NFCGameServerToWorldModule::ServerReport
 
 
 ### Proxy Server: Reporting Proxy States to the Master
+
+-----------------------------------------------------
+
+## DB Server
+
+### DB Server: Handling Client Peers
+
+
+### DB Server: Reporting Proxy States to the Master
