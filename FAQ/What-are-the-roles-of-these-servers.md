@@ -84,37 +84,53 @@ The World Server holding all Game Server peers, DB Server peers and Proxy Server
 ```
 
 
-The Game Servers call the ServerReport function when the Proxy Server or Game Server connected to the World Server or disconnected, this function describes how the game servers report their current workload to the World Server.
+
+### World: Reporting World States to the Master (NFWorldNet_ClientPlugin)
 
 ```
-NFCWorldNet_ServerModule::SynGameToProxy
+NFWorldToMasterModule::ServerReport
 ```
 
-The World Servers call the SynGameToProxy function when the Proxy Server or Game Server connected to the World Server or disconnected, this function describes how the world servers report the game state to the Proxy Server.
+The World Servers call the function NFWorldToMasterModule::ServerReport to report the information about the workload to the Master Server per 10 Seconds.
 
-### Register
-The World Servers call the Register operation once after they are connected to the Master Server.
+### World: Synchronize Status to the Game, DB and Proxy (NFWorldNet_ServerPlugin)
 
-World: Handling Game Server Peers
-
-World: Handling Proxy Server Peers
 ```
-OnProxyServerRegisteredProcess
-OnRefreshProxyServerInfoProcess
+	void SynGameToProxy();
+        void SynGameToProxy(const NFSOCK nFD);
+
+	void SynWorldToProxy();
+	void SynWorldToProxy(const NFSOCK nFD);
+
+	void SynWorldToGame();
+	void SynWorldToGame(const NFSOCK nFD);
+
+	void SynWorldToDB();
+	void SynWorldToDB(const NFSOCK nFD);
+
+	void SynDBToGame();
+	void SynDBToGame(const NFSOCK nFD);
 ```
 
-World: Reporting World states to the Master
 
+The World Servers call those functions when the Proxy Server, DB Server and Game Server connected to the World Server or disconnected, which to synchronize the information to all servers.
 
 
 -----------------------------------------------------
 
 ## Game Server
 
-### Game Server: Handling Proxy Peers
+### Game Server: Handling Proxy Peers (NFGameServerNet_ServerPlugin)
 
-### Game Server: Reporting the Game States to the World
+### Game Server: Reporting the Game States to the World (NFGameServerNet_ClientPlugin)
 
+### Game Server: Reporting the Game States to the DB (NFGameServerNet_ClientPlugin)
+
+### Game Server: Game Logic (NFGameServerPlugin and NFGameLogicPlugin)
+
+
+
+The Game Servers call the ServerReport function when the Proxy Server or Game Server connected to the World Server or disconnected, this function describes how the game servers report their current workload to the World Server.
 ```
 NFCGameServerToWorldModule::ServerReport
 ```
@@ -136,3 +152,8 @@ NFCGameServerToWorldModule::ServerReport
 
 
 ### DB Server: Reporting Proxy States to the Master
+
+
+## MidWare
+
+
