@@ -30,13 +30,19 @@ NFMasterNet_ServerModule::OnRefreshWorldInfoProcess
 The Master called the OnRefreshWorldInfoProcess function when a World Server reported the state to the Master Server
 
 ## Login Server
-The Login Server (NFLoginNet_ServerPlugin) holding all client peers when the front-end first time connect to the back-end, once the front-end got the proxy information then disconnect from the Login Server.
+The plugin named NFLoginNet_ServerPlugin holding all client peers when the front-end first time connect to the back-end, once the front-end got the proxy information then disconnect from the Login Server.
 
 ### Login: Handling Client Peers
+
 ```
 NFLoginLogicModule::OnClientConnected
 ```
-The Login Servers call the OnClientConnected operation once the clients are connected to the Login Server.
+The Login Servers call the OnClientConnected operation once one client has connected to the Login Server.
+
+```
+NFLoginLogicModule::OnLoginProcess
+```
+
 
 ## World Server
 The World Server holding all Game Server peers and Proxy Server peers. Besides, the World Server response for reporting the Proxy-State and Game State to the Master Server.
@@ -90,4 +96,3 @@ World: Reporting World states to the Master
 
 
 ### Proxy Server: Reporting Proxy States to the Master
-
