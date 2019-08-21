@@ -72,3 +72,4 @@ NFClient
 
 **中文教程&&资料**:
 * [**NF Helloworld实现**](https://github.com/ketoo/NoahGameFrame/wiki/Helloworld)
+* https://gameinstitute.qq.com/community/user/1174187
