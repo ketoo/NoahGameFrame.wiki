@@ -1,4 +1,4 @@
 
 # Plugin & Module management
 
-![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/NF_app_arch.png)
+![](https://github.com/ketoo/NoahGameFrame/wiki/images/architecture/NF_server_arch.png)
