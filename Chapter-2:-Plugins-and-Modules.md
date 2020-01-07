@@ -2,7 +2,7 @@ When I was learning the Ogre3D engine, the first concept I learned was the plugi
 
 NF's plug-in management system is slightly more complicated than OGRE's, mainly because of how each plugin contains modules, which are each registered to the PluginManager and managed by it.
 
-NFPluginLoader is the programs executable entry point. It will automatically find the Plugin.xml file located in the startup directory, and then load each plugin listed in this XML config file.
+NFServer is the programs executable entry point. It will automatically find the Plugin.xml file located in the startup directory, and then load each plugin listed in this XML config file.
 
 Let's look at an example Plugin.xml file:
 
@@ -71,8 +71,8 @@ Let's look at an example Plugin.xml file:
 Plugin.xml declares each plugin name and the path to the configuration files (NFDataCfg folder) for each server to load when started. Because a script is usually used to start the server in batches, an app ID can be passed to the script, for example:
 
 ```
-./NFPluginLoader_d -d Server=MasterServer ID=3
-./NFPluginLoader_d -d PluginX.xml Server=MasterServer ID=3
+./NFServer -d Server=MasterServer ID=3
+./NFServer -d PluginX.xml Server=MasterServer ID=3
 ```
 
 The NFCPluginManager singleton class handles all plugin loading. When the application started, the NFCPluginManager singleton will be created and starts loading all plugins dynamic libraries (.so on Linux/Mac, .dll on Windows) listed in the "Plugin.xml" file.

@@ -3,7 +3,7 @@
 
 Solution 1:
 
-a. Set the project named "NFPluginLoader" as the startup project
+a. Set the project named "NFServer" as the startup project
 
 b. Set the debugging command arguments as "Server=TutorialServer ID=0 Tutorial1.xml"
 
