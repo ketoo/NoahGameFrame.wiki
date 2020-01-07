@@ -9,7 +9,7 @@ b. Set the debugging command arguments as "Server=TutorialServer ID=0 Tutorial1.
 
 c. Set the debugging working directory as "$(SolutionDir)/\_Out/\$(Configuration)"
 
-d. Run the project named "NFPluginLoader" in VS
+d. Run the project named "NFServer" in VS
 
 Solution 2:
 
@@ -19,6 +19,6 @@ b. Set the debugging command arguments as "Server=TutorialServer ID=0 Tutorial1.
 
 c. Set the debugging working directory as "$(SolutionDir)/\_Out/\$(Configuration)"
 
-d. Set the command as "$(SolutionDir)\_Out\Debug\NFPluginLoader_d.exe"
+d. Set the command as "$(SolutionDir)\_Out\Debug\ NFServer.exe"
 
 e. Run the project named "Tutorial1" in VS then you can debug the Tutorial1 plugin.
