@@ -5,7 +5,7 @@ Solution 1:
 
 a. Set the project named "NFServer" as the startup project
 
-b. Set the debugging command arguments as "Server=TutorialServer ID=0 Tutorial1.xml"
+b. Set the debugging command arguments as "Server=TutorialServer ID=0 Plugin=Tutorial1.xml"
 
 c. Set the debugging working directory as "$(SolutionDir)/\_Out/\$(Configuration)"
 
