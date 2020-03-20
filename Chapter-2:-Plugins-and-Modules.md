@@ -143,7 +143,7 @@ int main(int argc, char* argv[])
 }
 ```
 
-All plugins must inherit the NFIPlugin class, and contain modules, which in turn implement the NFIModule class. All modules must implement the following functions (Awake, Init, AfterInit, CheckConfig, BeforeShut, Shut, ReadyExecute, and Execute):
+All plugins must inherit the NFIPlugin class, and manage some modules that inherit the NFIModule class. All modules must implement the following functions (Awake, Init, AfterInit, CheckConfig, BeforeShut, Shut, ReadyExecute, and Execute):
 
 ```C++
 class NFIModule
@@ -194,15 +194,15 @@ public:
 
 The order in which these functions are called is the same as the order shown in the previous NFCPluginManager code snippet. Each class that inherits NFIModule will have these functions called in that order.
 
-All modules inheriting from the NFIModule class are dynamic libraries, so in order to allow loading, NF first abstracts the dynamic library into a class called NFCDynLib (thanks again to Ogre for this concept). The NFCPluginManager class stores pointers to all loaded NFCDynLib objects and manages them. NFCDynLib also requires platform specific code for loading libraries on each operating system, summary code is shown below:
+All modules inheriting from the NFIModule class are dynamic libraries, so in order to allow loading, NF first abstracts the dynamic library into a class called NFCDynLib (thanks again to Ogre for this concept). The NFCPluginManager class stores pointers to all loaded NFCDynLib objects and manages them. NFCDynLib also requires platform-specific code for loading libraries on each operating system, summary code is shown below:
 
 ```C++
-class NFCDynLib
+class NFDynLib
 {
 
 public:
 
-        NFCDynLib(const std::string& strName)
+        NFDynLib(const std::string& strName)
         {
                 mbMain = false;
                 mstrName = strName;
@@ -219,7 +219,7 @@ public:
                 printf("LoadPlugin:%s\n", mstrName.c_str());
         }
 
-        ~NFCDynLib()
+        ~NFDynLib()
         {
 
         }
@@ -263,10 +263,10 @@ protected:
 };
 ```
 
-The `NFCPluginManager::Awake()` function calls `LoadPluginConfig()` first to load the plugin list from the Plugin.xml config file:
+The `NFPluginManager::Awake()` function calls `LoadPluginConfig()` first to load the plugin list from the Plugin.xml config file:
 
 ```C++
-bool NFCPluginManager::LoadPluginConfig()
+bool NFPluginManager::LoadPluginConfig()
 {
     std::string strContent;
     GetFileContent(mstrConfigName, strContent);
@@ -309,11 +309,11 @@ bool NFCPluginManager::LoadPluginConfig()
 }
 ```
 
-Next, NFCPluginManager's initialization functions Init and AfterInit will be called. These functions will call the corresponding functions of the same name on each NFIPlugin, and each NFIPlugin will call these functions on all of it its modules:
+Next, NFPluginManager's initialization functions Init and AfterInit will be called. These functions will call the corresponding functions of the same name on each NFIPlugin, and each NFIPlugin will call these functions on all of it its modules:
 
 ```C++
 // First NFCPluginManager Init function is called and iterates over all NFIPlugins, calling their Init functions
-virtual bool NFCPluginManager::Init()
+virtual bool NFPluginManager::Init()
 {
     PluginInstanceMap::iterator itInstance = mPluginInstanceMap.begin();
     for (itInstance; itInstance != mPluginInstanceMap.end(); itInstance++)
@@ -347,7 +347,7 @@ After successful initialization, the main loop is started and the network librar
 
 ```C++
 // Look familiar?
-virtual bool NFCPluginManager::Execute()
+virtual bool NFPluginManager::Execute()
 {
     NFIModule* pModule = First();
     while (pModule)
