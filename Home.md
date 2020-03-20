@@ -28,7 +28,6 @@
 -------
 
 * [**Where is the application entry point?**](https://github.com/ketoo/NoahGameFrame/wiki/Where-is-the-application-entry-point)
-* [**What is the Module/Plugin Manager?**](https://github.com/ketoo/NoahGameFrame/wiki/What-is-the-Module-Plugin-Manager)
 * [**What is the Property/Attribute System?**](https://github.com/ketoo/NoahGameFrame/wiki/What-is-the-Property-Attribute-System)
 * [**What is the Record System?**](https://github.com/ketoo/NoahGameFrame/wiki/What-is-the-Record-System)
 * [**What is the Load Balancing Workflow?**](https://github.com/ketoo/NoahGameFrame/wiki/Load-Balancing-Workflow)
