@@ -59,34 +59,85 @@ Plugin.xml declares each plugin name and the path to the configuration files (NF
 
 ```
 ./NFServer -d Server=MasterServer ID=3
-./NFServer -d PluginX.xml Server=MasterServer ID=3
+./NFServer -d Plugin=PluginX.xml Server=MasterServer ID=3
 ```
 
-The NFCPluginManager singleton class handles all plugin loading. When the application started, the NFCPluginManager singleton will be created and starts loading all plugins dynamic libraries (.so on Linux/Mac, .dll on Windows) listed in the "Plugin.xml" file.
+The NFPluginManager singleton class handles all plugin loading. When the application started, the NFCPluginManager singleton will be created and starts loading all plugins dynamic libraries (.so on Linux/Mac, .dll on Windows) listed in the "Plugin.xml" file.
 
 Below is the code:
 
 ```C++
+
+void MidWareLoader(NFIPluginManager* pPluginManager)
+{
+#if NF_PLATFORM == NF_PLATFORM_WIN
+	//TUTORIAL
+	CREATE_PLUGIN(pPluginManager, Tutorial1)
+	CREATE_PLUGIN(pPluginManager, Tutorial2)
+	CREATE_PLUGIN(pPluginManager, Tutorial3Plugin)
+	CREATE_PLUGIN(pPluginManager, Tutorial4Plugin)
+	CREATE_PLUGIN(pPluginManager, Tutorial5)
+	CREATE_PLUGIN(pPluginManager, Tutorial6)
+	CREATE_PLUGIN(pPluginManager, Tutorial7)
+#endif
+}
+////////////////////////////////////////////////////////
+
 int main(int argc, char* argv[])
 {
-    ProcessParameter(argc, argv);
+	std::cout << "__cplusplus:" << __cplusplus << std::endl;
 
-    NFCPluginManager::GetSingletonPtr()->Awake();
-    NFCPluginManager::GetSingletonPtr()->Init();
-    NFCPluginManager::GetSingletonPtr()->AfterInit();
-    NFCPluginManager::GetSingletonPtr()->CheckConfig();
-    NFCPluginManager::GetSingletonPtr()->ReadyExecute();
+	std::vector<NF_SHARE_PTR<NFPluginServer>> serverList;
 
-    while (true)
-    {
-        std::this_thread::sleep_for(std::chrono::milliseconds(1));
-        NFCPluginManager::GetSingletonPtr()->Execute();
-    }
+	std::string strArgvList;
+	for (int i = 0; i < argc; i++)
+	{
+		strArgvList += " ";
+		strArgvList += argv[i];
+	}
 
-    NFCPluginManager::GetSingletonPtr()->BeforeShut();
-    NFCPluginManager::GetSingletonPtr()->Shut();
+	if (argc == 1)
+	{
+		//IDE
+		serverList.push_back(NF_SHARE_PTR<NFPluginServer>(NF_NEW NFPluginServer(strArgvList + " Server=MasterServer ID=3 Plugin=Plugin.xml")));
+		serverList.push_back(NF_SHARE_PTR<NFPluginServer>(NF_NEW NFPluginServer(strArgvList + " Server=WorldServer ID=7 Plugin=Plugin.xml")));
+		serverList.push_back(NF_SHARE_PTR<NFPluginServer>(NF_NEW NFPluginServer(strArgvList + " Server=LoginServer ID=4 Plugin=Plugin.xml")));
+		serverList.push_back(NF_SHARE_PTR<NFPluginServer>(NF_NEW NFPluginServer(strArgvList + " Server=DBServer ID=8 Plugin=Plugin.xml")));
+		serverList.push_back(NF_SHARE_PTR<NFPluginServer>(NF_NEW NFPluginServer(strArgvList + " Server=ProxyServer ID=5 Plugin=Plugin.xml")));
+		serverList.push_back(NF_SHARE_PTR<NFPluginServer>(NF_NEW NFPluginServer(strArgvList + " Server=GameServer ID=6 Plugin=Plugin.xml")));
+	}
+	else
+	{
+		serverList.push_back(NF_SHARE_PTR<NFPluginServer>(NF_NEW NFPluginServer(strArgvList)));
+	}
 
-    NFCPluginManager::GetSingletonPtr()->ReleaseInstance();
+	for (auto item : serverList)
+	{
+		item->SeMidWareLoader(MidWareLoader);
+		item->Init();
+	}
+
+	////////////////
+	uint64_t nIndex = 0;
+	while (true)
+	{
+		nIndex++;
+
+		std::this_thread::sleep_for(std::chrono::milliseconds(1));
+		for (auto item : serverList)
+		{
+			item->Execute();
+		}
+	}
+
+	////////////////
+
+	for (auto item : serverList)
+	{
+		item->Final();
+	}
+
+	serverList.clear();
 
     return 0;
 }
