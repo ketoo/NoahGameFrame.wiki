@@ -15,8 +15,7 @@ Let's look at an example Plugin.xml file:
                 <Plugin Name="NFGameServerPlugin" />
                 <Plugin Name="NFGameServerNet_ServerPlugin" />
                 <Plugin Name="NFGameServerNet_ClientPlugin" />
-                <Plugin Name="NFLogPlugin" />
-            <ConfigPath Name="../" />                
+                <Plugin Name="NFLogPlugin" />             
         </GameServer>
 
         <LoginServer>
@@ -25,8 +24,7 @@ Let's look at an example Plugin.xml file:
                 <Plugin Name="NFLoginLogicPlugin" />
                 <Plugin Name="NFLoginNet_ServerPlugin" />
                 <Plugin Name="NFLoginNet_ClientPlugin" />
-                <Plugin Name="NFLogPlugin" />
-            <ConfigPath Name="../" />                
+                <Plugin Name="NFLogPlugin" />             
         </LoginServer>
 
         <MasterServer>
@@ -35,8 +33,7 @@ Let's look at an example Plugin.xml file:
                 <Plugin Name="NFMasterServerPlugin" />
                 <Plugin Name="NFMasterNet_ServerPlugin" />
                 <Plugin Name="NFMasterNet_HttpServerPlugin" />
-                <Plugin Name="NFLogPlugin" />
-            <ConfigPath Name="../" />                
+                <Plugin Name="NFLogPlugin" />             
         </MasterServer>
 
         <ProxyServer>
@@ -45,8 +42,7 @@ Let's look at an example Plugin.xml file:
                 <Plugin Name="NFProxyLogicPlugin" />
                 <Plugin Name="NFProxyServerNet_ClientPlugin" />
                 <Plugin Name="NFProxyServerNet_ServerPlugin" />
-                <Plugin Name="NFLogPlugin" />
-            <ConfigPath Name="../" />                                
+                <Plugin Name="NFLogPlugin" />                              
         </ProxyServer>
 
         <WorldServer>
@@ -54,21 +50,12 @@ Let's look at an example Plugin.xml file:
                 <Plugin Name="NFConfigPlugin" />
                 <Plugin Name="NFWorldNet_ClientPlugin" />
                 <Plugin Name="NFWorldNet_ServerPlugin" />
-                <Plugin Name="NFLogPlugin" />        
-            <ConfigPath Name="../" />                
+                <Plugin Name="NFLogPlugin" />                    
         </WorldServer>
-        
-        <TutorialServer>
-                <Plugin Name="NFKernelPlugin" />
-                <Plugin Name="NFConfigPlugin" />
-                <Plugin Name="NFLogPlugin" />        
-                <Plugin Name="Tutorial1" />        
-            <ConfigPath Name="../" />                
-        </TutorialServer>
 </XML>
 ```
 
-Plugin.xml declares each plugin name and the path to the configuration files (NFDataCfg folder) for each server to load when started. Because a script is usually used to start the server in batches, an app ID can be passed to the script, for example:
+Plugin.xml declares each plugin name and the path to the configuration files (NFDataCfg folder) for each server to load when it started. Because a script is usually used to start the server in batches, an app ID can be passed to the script, for example:
 
 ```
 ./NFServer -d Server=MasterServer ID=3
@@ -305,7 +292,7 @@ virtual bool NFIPlugin::Init()
 }
 ```
 
-After a successful initialization, the main loop is started and the network library, heartbeat library, etc, each have the opportunity to handle their own logic (such as receiving messages, and calling the modules within them to handle different parts of the logic.
+After successful initialization, the main loop is started and the network library, heartbeat library, etc, each has the opportunity to handle their own logic (such as receiving messages and calling the modules within them to handle different parts of the logic.
 
 ```C++
 // Look familiar?
@@ -336,4 +323,4 @@ virtual bool NFIPlugin::Execute()
 }
 ```
 
-In NF's plugin architecture, modules contain most of the logic and do most of the work. Plug-ins act only as carriers for modules. When a module is instantiated, it has almost nothing to do with plug-ins. Modules can use other modules across plugins without restrictions. Because NF uses interface-oriented programming, any module only needs to depend on the interfaces of other modules. So, how can you obtain one module from inside another? When each module is initialized, it will call Awake, Init, AfterInit, and ReadyExecute functions. These functions are generally used as follows: `NFIModule::Awake` is used to initialize a modules own resources, for example for what is needed to provide services to other modules, such as providing random number pools, pre-generated objects, etc.; `NFIModule::Init` is used mainly to initialize interfaces of other modules it needs, by using the `pPluginManager->GetModule<NFIModule>()` function to obtain them. Replace NFIModule with your own module. Take note that in NF's world, only core modules should starts with NFI or NFC, and if you prefix your own module with these instead of NF, it may fail to find your module. `NFIModule::AfterInit`: After obtaining the interfaces of other modules, your module may depend on the resources of some of these other modules to do some more of its own initialization. `NFIModule::ReadyExecute` is mainly used in the network message processor's snoop handling function.
+In NF's plugin architecture, modules contain most of the logic and do most of the work. Plug-ins act only as carriers for modules. When a module is instantiated, it has almost nothing to do with plug-ins. Modules can use other modules across plugins without restrictions. Because NF uses interface-oriented programming, any module only needs to depend on the interfaces of other modules. So, how can you obtain one module from inside another? When each module is initialized, it will call Awake, Init, AfterInit, and ReadyExecute functions. These functions are generally used as follows: `NFIModule::Awake` is used to initialize modules own resources, for example for what is needed to provide services to other modules, such as providing random number pools, pre-generated objects, etc.; `NFIModule::Init` is used mainly to initialize interfaces of other modules it needs, by using the `pPluginManager->GetModule<NFIModule>()` function to obtain them. Replace NFIModule with your own module. Take note that in NF's world, only core modules should start with NFI or NFC, and if you prefix your own module with these instead of NF, it may fail to find your module. `NFIModule::AfterInit`: After obtaining the interfaces of other modules, your module may depend on the resources of some of these other modules to do some more of its own initialization. `NFIModule::ReadyExecute` is mainly used in the network message processor's snoop handling function.
