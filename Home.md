@@ -37,7 +37,6 @@
 
 -------
 
-* [**How to build NF**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-build-NF)
 * [**How to run the Hello world**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-run-the-Helloworld)
 * [**How to debug the hello world1 with VS**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-debug-with-VS)
 * [**How to debug the hello world1 with VSCode**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-debug-with-VScode)
