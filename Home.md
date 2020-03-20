@@ -39,7 +39,6 @@
 
 * [**How to run the Hello world**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-run-the-Helloworld)
 * [**How to debug with Unity3D**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-debug-with-unity3d)
-* [**How to login with a new account**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-login-with-a-new-account)
 * [**How to save the user's data to database**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-save-the-data)
 * [**How to set up the HTTP server?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-set-up-the-HTTP-server)
 * [**How to set up the TCP server?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-set-up-the-TCP-server)
