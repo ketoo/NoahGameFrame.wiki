@@ -41,6 +41,10 @@ To debug with Unity3D, first of all, you need to run the game server before star
 
 #4: Input your IP (if you game server running with you client-side in the same machine, normally 127.0.0.1) and click Login button:
 
+###Defaultly the account and the password are the same, for example: 
+
+Account: 123456
+Password: 123456
 
 ![](https://raw.githubusercontent.com/wiki/ketoo/NoahGameFrame/images/helloworld/7.png)
 ![](https://raw.githubusercontent.com/wiki/ketoo/NoahGameFrame/images/helloworld/13.png)
