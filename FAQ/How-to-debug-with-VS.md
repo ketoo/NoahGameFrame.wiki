@@ -5,7 +5,7 @@ Solution 1:
 
 a. Set the project named "NFServer" as the startup project
 
-b. Set the debugging command arguments as "Server=TutorialServer ID=0 Plugin=Tutorial1.xml"
+b. Set the debugging command arguments as "Server=GameServer ID=6 Plugin=Plugin.xml"
 
 c. Set the debugging working directory as "$(SolutionDir)/\_Out/\$(Configuration)"
 
@@ -13,12 +13,10 @@ d. Run the project named "NFServer" in VS
 
 Solution 2:
 
-a. Open the properties of the project named "Tutorial1"
+a. Set the project named "NFServer" as the startup project
 
-b. Set the debugging command arguments as "Server=TutorialServer ID=0 Tutorial1.xml"
+b. Set the debugging working directory as "$(SolutionDir)/\_Out/\$(Configuration)"
 
-c. Set the debugging working directory as "$(SolutionDir)/\_Out/\$(Configuration)"
+c. Set the command as "$(SolutionDir)\_Out\Debug\ NFServer.exe"
 
-d. Set the command as "$(SolutionDir)\_Out\Debug\ NFServer.exe"
-
-e. Run the project named "Tutorial1" in VS then you can debug the Tutorial1 plugin.
+d. Run the project named "NFServer" in VS, then the server will load all plugins.
