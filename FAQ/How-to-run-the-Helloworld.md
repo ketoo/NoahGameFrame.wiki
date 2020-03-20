@@ -1,7 +1,12 @@
 ### How to run the hello world1?
 
-1. Run the script **_Out\runtutorial.bat** or **_Out\runtutoriald.sh**  can start the tutorial demo
+Way 1:
+1. Run the script **_Out\Tutorial.bat** can start the game server with tutorial plugins
 
-2. Open the file "_Out\runtutorial.bat" or "_Out\runtutoriald.sh" and change "Tutorial1.xml" as "Tutorial2.xml" then you can run the tutorial2.
+![](https://raw.githubusercontent.com/wiki/ketoo/NoahGameFrame/images/helloworld/3.png)
 
-**PS: if you want to run other tutorial2 plugins please Open the file "_Out\runtutorial.bat" or "_Out\runtutoriald.sh" and change "Tutorial1.xml" as "Tutorial2.xml".
+Way 2:
+
+Debug NFServer with parameters: Server=NFGameServer ID=6 Plugin=Tutorial.xml
+
+![](https://raw.githubusercontent.com/wiki/ketoo/NoahGameFrame/images/helloworld/2.png)
