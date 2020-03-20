@@ -38,8 +38,6 @@
 -------
 
 * [**How to run the Hello world**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-run-the-Helloworld)
-* [**How to debug the hello world1 with VS**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-debug-with-VS)
-* [**How to debug the hello world1 with VSCode**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-debug-with-VScode)
 * [**How to debug with Unity3D**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-login-with-a-new-account)
 * [**How to login with a new account**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-login-with-a-new-account)
 * [**How to save the user's data to database**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-save-the-data)
