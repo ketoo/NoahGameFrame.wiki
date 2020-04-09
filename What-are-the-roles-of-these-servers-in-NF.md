@@ -1,9 +1,9 @@
 
 # Architecture
-![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/NF_server_arch.png)
+![App Architecture](https://github.com/ketoo/NoahGameFrame/wiki/images/architecture/NF_app_arch.png)
 
 ## Master Server
-Regarding Master Server, the plugin named NFMasterNet_ServerPlugin holding all Wolrd Server peers and Login Server peers. Besides, the plugin NFMasterNet_HttpServerPlugig provides the HTTP service to expand more feature.
+Regarding Master Server, the plugin named NFMasterNet_ServerPlugin holding all Wolrd Server peers and Login Server peers. Besides, the plugin NFMasterNet_HttpServerPlugig provides the HTTP service to expand more features.
 
 ### Master: Handling Login Server Peers (NFMasterNet_ServerPlugin)
 
