@@ -253,5 +253,7 @@ In terms of DB Server, if you want to debug and store the player's data, please 
 
 requirepass "hello world"
 
+NoSqlServer.xlsx
+
 
 ## MidWare
