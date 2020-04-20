@@ -2,10 +2,13 @@
 
 * 有任何问题，欢迎加入QQ群 330241037 提问或者请在[**Issues区域**](https://github.com/ketoo/NoahGameFrame/issues)提问
 * Please leave your questions at [**Issues**](https://github.com/ketoo/NoahGameFrame/issues), I will respond your questions ASAP.
-
 -------
 
 **Tutorial Chapters**:
+
+-------
+
+**Concept Chapters**:
 
 * [**Chapter 1: Evolution of NF**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-1:-Evolution-of-NF)
 
