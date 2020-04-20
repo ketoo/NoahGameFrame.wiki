@@ -249,7 +249,9 @@ NFDBToWorldModule::AfterInit()
 NFDBToWorldModule::Register(NFINet* pNet)
 
 ```
+In terms of DB Server, if you want to debug and store the player's data, please running **REDIS** with pasword **NoahGameFrame** which like below:
 
+requirepass "hello world"
 
 
 ## MidWare
