@@ -55,6 +55,8 @@ Run script: ./redis.sh to start redis database.
 _Out/NFDataCfg/Excel/Side/NoSqlServer.xlsx
 ![](https://github.com/ketoo/NoahGameFrame/wiki/images/tutorial/redis.png)
 
+#### 但是在修改后，请一定要运行脚本 GenerateConfigXML.bat (GenerateConfigXML.sh) 来产生配置文件。
+#### After you modified the excel file, please run the script named GenerateConfigXML.bat (GenerateConfigXML.sh)  to generate configuration files
 
 #### more details please ref to: 
 #### 更多的细节请参考:
