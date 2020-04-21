@@ -1,6 +1,15 @@
 ## For windows users:
 ## 对于 windows用户：
 
+Download the binary file of Redis here I provided:
+请先直接下载我已经编译好的redis二进制文件： 
+https://github.com/ketoo/NoahGameFrame/wiki/software/Redis-x64-3.2.100.zip
+
+or here:
+或者从这里下载编译:
+https://github.com/ServiceStack/redis-windows
+
+
 Create a file named: redis.bat, the content listed below:
 在redis的目录下，创建一个文件名字为:redis.bat 的文件，它的内容如下:
 
