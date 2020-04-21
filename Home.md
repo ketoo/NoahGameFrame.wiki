@@ -6,7 +6,7 @@
 
 
 
-* [**How to debug with Unity3D**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-debug-with-unity3d)
+* [**How to debug with Unity3D**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial/-DownloadNF)
 
 
 **Tutorial Chapters**:
