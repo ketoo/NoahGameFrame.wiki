@@ -42,6 +42,8 @@ rebuild NF all（download and compile all dependence libraries）:install4cmake.
 only build NF（we dont download and compile any dependence library）: buildServer.sh
 只编译NF源码（不下载依赖库也不编译依赖库）: buildServer.sh
 
-Generate property system code and xml files from _Out/NFDataCfg/Excel/ : GenerateConfigXML.bat or GenerateConfigXML.sh
-从 _Out/NFDataCfg/Excel/ 自动产生NF property system 需要的代码以及xml文件: GenerateConfigXML.bat or GenerateConfigXML.sh
+#### Generate property system code and xml files from _Out/NFDataCfg/Excel/ : 
+#### 从 _Out/NFDataCfg/Excel/ 自动产生NF property system 需要的代码以及xml文件: 
+
+GenerateConfigXML.bat or GenerateConfigXML.sh
 
