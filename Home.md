@@ -1,7 +1,7 @@
 * The features:
 
 * 有任何问题，欢迎加入QQ群 330241037 提问或者请在[**Issues区域**](https://github.com/ketoo/NoahGameFrame/issues)提问
-* Please leave your questions at [**Issues**](https://github.com/ketoo/NoahGameFrame/issues), I will respond your questions ASAP.
+* Please leave your questions at [**Issues**](https://github.com/ketoo/NoahGameFrame/issues), I will respond to you ASAP.
 -------
 
 
@@ -14,25 +14,25 @@
 
 * [**Tutorial 1: Download NF (Client-side and game server)**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial/DownloadNF)
 
-* [**Tutorial 2: Compile NF**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-1:-Evolution-of-NF)
+* [**Tutorial 2: Compile NF**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial:-CompileNF)
 
-* [**Tutorial 3: Startup Redis Database**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-1:-Evolution-of-NF)
+* [**Tutorial 3: Startup Redis Database**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial:-StartupRedis)
 
-* [**Tutorial 4: Startup NF**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-1:-Evolution-of-NF)
+* [**Tutorial 4: Startup NF**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial:-StartupNF)
 
-* [**Tutorial 5: Login**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-1:-Evolution-of-NF)
+* [**Tutorial 5: Login**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial:-Login)
 
-* [**Tutorial 6: Walk around**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-1:-Evolution-of-NF)
+* [**Tutorial 6: Walk around**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial:-WalkAround)
 
-* [**Tutorial 7: Example: Chat System**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-1:-Evolution-of-NF)
+* [**Tutorial 7: Example: Chat System**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial:-ChatSystem)
 
-* [**Tutorial 8: Example: Inventory System**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-1:-Evolution-of-NF)
+* [**Tutorial 8: Example: Inventory System**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial:-Inventory)
 
-* [**Tutorial 9: Example: Item Consume System**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-1:-Evolution-of-NF)
+* [**Tutorial 9: Example: Item Consume System**]()
 
-* [**Tutorial 10: Example: Avatar System**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-1:-Evolution-of-NF)
+* [**Tutorial 10: Example: Avatar System**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial:-AvatarSystem)
 
-* [**Tutorial 11: Example: Skill System**](https://github.com/ketoo/NoahGameFrame/wiki/Chapter-1:-Evolution-of-NF)
+* [**Tutorial 11: Example: Skill System**]()
 
 -------
 
