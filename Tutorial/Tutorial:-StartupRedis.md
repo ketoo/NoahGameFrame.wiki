@@ -10,14 +10,14 @@ https://github.com/ketoo/NoahGameFrame/wiki/software/Redis-x64-3.2.100.zip
 https://github.com/ServiceStack/redis-windows
 
 
-Create a file named: redis.bat, the content listed below:
-在redis的目录下，创建一个文件名字为:redis.bat 的文件，它的内容如下:
+#### Create a file named: redis.bat, the content listed below:
+#### 在redis的目录下，创建一个文件名字为:redis.bat 的文件，它的内容如下:
 
 redis-server.exe "redis.windows.conf"
 
 
-Run script: redis.bat to start redis database.
-运行脚本: redis.bat 来启动redis数据库
+#### Run script: redis.bat to start redis database.
+#### 运行脚本: redis.bat 来启动redis数据库
 
 
 ## For non-windows users:
