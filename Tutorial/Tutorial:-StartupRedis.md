@@ -23,22 +23,22 @@ Run script: redis.bat to start redis database.
 ## For non-windows users:
 ## 对于非windoiws用户:
 
-$ wget http://download.redis.io/releases/redis-5.0.8.tar.gz
-$ tar xzf redis-5.0.8.tar.gz
-$ cd redis-5.0.8
-$ make
+##### $ wget http://download.redis.io/releases/redis-5.0.8.tar.gz
+##### $ tar xzf redis-5.0.8.tar.gz
+##### $ cd redis-5.0.8
+##### $ make
 
-**MODIFY PASSWORD FOR REDIS DATABASE**:
-**修改redis密码**:
+#### MODIFY PASSWORD FOR REDIS DATABASE:
+#### 修改redis密码:
 
-1. Find the file named: redis.conf
-找到文件名字为：redis.conf的文件
+###### 1. Find the file named: redis.conf
+###### 找到文件名字为：redis.conf的文件
 
-2. modify the password as: requirepass NoahGameFrame
-修改密码的地方为: requirepass NoahGameFrame
+###### 2. modify the password as: requirepass NoahGameFrame
+###### 修改密码的地方为: requirepass NoahGameFrame
 
-3. Create a file named: redis.sh located folder redis-5.0.8, the content listed below:
-在redis的目录下，创建一个文件名字为:redis.sh 的文件，它的内容如下:
+###### 3. Create a file named: redis.sh located folder redis-5.0.8, the content listed below:
+###### 在redis的目录下，创建一个文件名字为:redis.sh 的文件，它的内容如下:
 
  ./redis-server redis.conf &
 
