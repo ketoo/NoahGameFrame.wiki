@@ -58,5 +58,4 @@ _Out/NFDataCfg/Excel/Side/NoSqlServer.xlsx
 
 more details please ref to: 
 更多的细节请参考:
-
-![](https://github.com/ketoo/NoahGameFrame/wiki/How-to-debug-with-unity3d)
+[https://github.com/ketoo/NoahGameFrame/wiki/How-to-debug-with-unity3d](https://github.com/ketoo/NoahGameFrame/wiki/How-to-debug-with-unity3d)
