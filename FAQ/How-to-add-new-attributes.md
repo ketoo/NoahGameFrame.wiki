@@ -21,7 +21,7 @@ Each data in NF's world is an attribute(or record), it's the minimum data unit. 
 
 Let us have a look what it look like.
 
-![](https://github.com/ketoo/NoahGameFrame/wiki/images/faq/1.jpg)
+![](https://github.com/ketoo/NoahGameFrame/wiki/images/faq/1.png)
 
 We can know from the graph that there has these attributes in the entity named Player
 
