@@ -1,12 +1,12 @@
 ## For windows users:
 ## 对于 windows用户：
 
-Download the binary file of Redis here I provided:
-请先直接下载我已经编译好的redis二进制文件： 
+#### Download the binary file of Redis here I provided:
+#### 请先直接下载我已经编译好的redis二进制文件： 
 https://github.com/ketoo/NoahGameFrame/wiki/software/Redis-x64-3.2.100.zip
 
-or here:
-或者从这里下载编译:
+#### or here:
+#### 或者从这里下载编译:
 https://github.com/ServiceStack/redis-windows
 
 
@@ -49,13 +49,13 @@ Run script: ./redis.sh to start redis database.
 ## For cloud database service users:
 ## 对于使用云数据库服务的用户:
 
-You can modify the URL and password to connect your cloud database.
-你可以直接修改redis数据库的url 和密码
+#### You can modify the URL and password to connect your cloud database.
+#### 你可以直接修改redis数据库的url 和密码
 
 _Out/NFDataCfg/Excel/Side/NoSqlServer.xlsx
 ![](https://github.com/ketoo/NoahGameFrame/wiki/images/tutorial/redis.png)
 
 
-# more details please ref to: 
-# 更多的细节请参考:
+#### more details please ref to: 
+#### 更多的细节请参考:
 [https://github.com/ketoo/NoahGameFrame/wiki/How-to-debug-with-unity3d](https://github.com/ketoo/NoahGameFrame/wiki/How-to-debug-with-unity3d)
