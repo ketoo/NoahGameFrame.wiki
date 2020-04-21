@@ -12,7 +12,7 @@
 **Tutorial Chapters**:
 
 
-* [**Tutorial 1: Download NF (Client-side and game server)**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial/DownloadNF)
+* [**Tutorial 1: Download NF (Client-side and game server)**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial:-DownloadNF)
 
 * [**Tutorial 2: Compile NF**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial:-CompileNF)
 
