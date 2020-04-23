@@ -12,4 +12,4 @@ runr.sh (runr.bat) is to run NF with release mode.
 
 Before start NF, please make sure that you are running redis database, more details please ref to: 
 
-![](https://github.com/ketoo/NoahGameFrame/wiki/How-to-debug-with-unity3d)
+[https://github.com/ketoo/NoahGameFrame/wiki/How-to-debug-with-unity3d](https://github.com/ketoo/NoahGameFrame/wiki/How-to-debug-with-unity3d)
