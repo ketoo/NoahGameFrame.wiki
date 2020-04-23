@@ -26,12 +26,12 @@ This kind of scene is like a group scene, the backend creates room base on the s
 
 # Scene management
 
-![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/scene_group.png)
+![](https://github.com/ketoo/NoahGameFrame/wiki/images/architecture/scene_group.png)
 
 Swapping between two scenes:
 
-Below the chart shows the flow about how to swap from the scene 1 (group 4) to the scene 2 (group 6):
-![](https://github.com/ketoo/NoahGameFrame/blob/master/Introduce/img/swap_scene.png)
+Below the chart shows the flow about how to swap from scene 1 (group 4) to scene 2 (group 6):
+![](https://github.com/ketoo/NoahGameFrame/wiki/images/architecture/swap_scene.png)
 
 NFObjects in the scene are divided into 3 parts: **Self Player(Self), Other Players(OP), Other Objects(OO)**. Clients will receive NFObjects data in 3 steps:
 * Receive NFObject Id: ObjectEnterEvent, ObjectLeaveEvent
