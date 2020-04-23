@@ -16,28 +16,25 @@ Startup parameters for the binary file named NFServer.exe (NFServer)
 
 * If you startup NFServer with parameters listed below:
 
-`./NFServer -d Plugin=Plugin.xml Server=MasterServer ID=3`
+'''
 
-`sleep 1`
+./NFServer -d Plugin=Plugin.xml Server=MasterServer ID=3
 
-`./NFServer -d Plugin=Plugin.xml Server=WorldServer ID=7`
 
-`sleep 1`
+./NFServer -d Plugin=Plugin.xml Server=WorldServer ID=7
 
-`./NFServer -d Plugin=Plugin.xml Server=DBServer ID=8`
 
-`sleep 1`
+./NFServer -d Plugin=Plugin.xml Server=DBServer ID=8
 
-`./NFServer -d Plugin=Plugin.xml Server=LoginServer ID=4`
 
-`sleep 1`
+./NFServer -d Plugin=Plugin.xml Server=LoginServer ID=4
 
-`./NFServer -d Plugin=Plugin.xml Server=GameServer ID=6`
 
-`sleep 1`
+./NFServer -d Plugin=Plugin.xml Server=GameServer ID=6
 
-`./NFServer -d Plugin=Plugin.xml Server=ProxyServer ID=5`
 
+./NFServer -d Plugin=Plugin.xml Server=ProxyServer ID=5
+'''
 
 Before start NF, please make sure that you are running Redis database, more details please ref to: 
 
