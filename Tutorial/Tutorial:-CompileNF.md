@@ -48,13 +48,13 @@ GenerateConfigXML.bat or GenerateConfigXML.sh
 * sudo apt-get install automake
 * sudo apt-get install zip unzip
 
-## Supported Compilers
+## 支持的编译器
 
 * GCC >= 7 (**Tested in Ubuntu 16.04**)
 * MSVC >= VS2019 (**Tested in Win10**)
 
-## Build and Install
-### FOR WINDOWS, MSVC >= 2019
+## 编译和安装
+### windows用户, MSVC >= 2019
 
 1. Git pull all source
 2. Open the solution: **NoahFrame.sln**, build FileProcessTool project
@@ -63,7 +63,7 @@ GenerateConfigXML.bat or GenerateConfigXML.sh
 5. Build the solution(if u build failed, please build again(**not rebuild all**))
 6. Run the binary file by **_Out/rund.bat**
 
-### FOR LUNUX(UBUNTU, CENTOS) ---- please use administrator(or sudo) to do these:
+### linux用户(UBUNTU, CENTOS) ---- 请使用超级管理员账号 administrator(or sudo) 执行如下命令:
 1. Git pull all source
 2. Run **install4cmake.sh** to build NF (or run cd /Dependencies  ./build_dep.sh then run buildServer.sh)
 3. Run the binary file by **_Out/rund.sh**
