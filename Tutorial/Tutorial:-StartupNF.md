@@ -13,6 +13,7 @@ runr.sh (runr.bat) is to run NF with release mode and load plugins by the config
 ## Startup parameters for the binary file named NFServer.exe (NFServer)
 
 * If you startup NFServer with non-parameters, all game servers will run an instance with one process with one thread to have a quick test.
+![https://raw.githubusercontent.com/wiki/ketoo/NoahGameFrame/images/helloworld/11.png](https://raw.githubusercontent.com/wiki/ketoo/NoahGameFrame/images/helloworld/11.png)
 
 * If you startup NFServer with parameters listed below:
 
