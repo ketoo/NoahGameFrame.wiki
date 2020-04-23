@@ -34,7 +34,7 @@
 
 #### Generate property system code and xml files from _Out/NFDataCfg/Excel/ : 
 
-GenerateConfigXML.bat or GenerateConfigXML.sh
+* GenerateConfigXML.bat or GenerateConfigXML.sh
 
 ------------
 
@@ -74,4 +74,4 @@ GenerateConfigXML.bat or GenerateConfigXML.sh
 
 #### 从 _Out/NFDataCfg/Excel/ 自动产生NF property system 需要的代码以及xml文件: 
 
-GenerateConfigXML.bat or GenerateConfigXML.sh
+* GenerateConfigXML.bat or GenerateConfigXML.sh
