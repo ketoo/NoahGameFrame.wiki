@@ -1,6 +1,6 @@
 ## For windows users:
 
-#### Download the binary file of Redis here I provided:
+* #### Download the binary file of Redis here I provided:
 
 https://github.com/ketoo/NoahGameFrame/wiki/software/Redis-x64-3.2.100.zip
 
