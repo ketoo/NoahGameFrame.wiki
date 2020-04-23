@@ -29,10 +29,8 @@
 
 ###  PS:
 
-rebuild NF all（download and compile all dependence libraries）:install4cmake.sh
-
-
-only build NF（we don't download and compile any dependence library）: buildServer.sh
+* rebuild NF all（download and compile all dependence libraries）:install4cmake.sh
+* only build NF（we don't download and compile any dependence library）: buildServer.sh
 
 #### Generate property system code and xml files from _Out/NFDataCfg/Excel/ : 
 
