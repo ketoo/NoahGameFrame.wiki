@@ -1,1 +1,0 @@
-How to show a record value by scroll with unity
