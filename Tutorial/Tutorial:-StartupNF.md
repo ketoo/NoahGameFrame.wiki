@@ -1,3 +1,9 @@
+If you just want to startup NF with default plugins, you only need to run the script listed below:
+
+
+![](https://github.com/ketoo/NoahGameFrame/wiki/images/tutorial/startup_nf.png)
+
+
 NF is a plugin system, as a result, you must tell it which plugins that you want to load when startup.
 
 Normally, NF uses _Out/NFDataCfg/Debug/Plugin.xml (_Out/NFDataCfg/Release/Plugin.xml ) as the plugin configuration file to know which plugins you want to load.
