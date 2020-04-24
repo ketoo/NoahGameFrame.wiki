@@ -29,7 +29,7 @@ redis-server.exe "redis.windows.conf"
 
 
 ###### 2. modify the password as: requirepass NoahGameFrame
-
+![](https://github.com/ketoo/NoahGameFrame/wiki/images/tutorial/redis_password.png)
 
 ###### 3. Create a file named: redis.sh located folder redis-5.0.8, the content listed below:
 
@@ -85,6 +85,9 @@ redis-server.exe "redis.windows.conf"
 #### 修改redis密码:
 ###### 找到文件名字为：redis.conf的文件
 ###### 修改密码的地方为: requirepass NoahGameFrame
+
+![](https://github.com/ketoo/NoahGameFrame/wiki/images/tutorial/redis_password.png)
+
 ###### 在redis的目录下，创建一个文件名字为:redis.sh 的文件，它的内容如下:
  ./redis-server redis.conf &
 运行脚本: ./redis.bat 来启动redis数据库
