@@ -30,7 +30,7 @@
 * [**Tutorial 6: Walk around**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial:-WalkAround)
 
 * [**Tutorial 7: Example: Chat System**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial:-ChatSystem)
-
+<!-- 
 * [**Tutorial 8: Example: Inventory System**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial:-Inventory)
 
 * [**Tutorial 9: Example: Item Consume System**]()
@@ -38,7 +38,7 @@
 * [**Tutorial 10: Example: Avatar System**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial:-AvatarSystem)
 
 * [**Tutorial 11: Example: Skill System**]()
-
+-->
 -------
 
 **Concept Chapters**:
