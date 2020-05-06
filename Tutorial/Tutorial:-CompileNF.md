@@ -51,13 +51,10 @@
 
 ## 编译和安装
 ### windows用户, MSVC >= 2019
-
 1. Git pull all source
-2. Open the solution: **NoahFrame.sln**, build FileProcessTool project
-3. Run **GenerateConfigXML.bat** to generate configuration files
-4. Run the script file named **build_dep.bat** where located /Dependencies
-5. Build the solution(if u build failed, please build again(**not rebuild all**))
-6. Run the binary file by **_Out/rund.bat**
+2. Run the script file named **build_dep.bat** where located /Dependencies
+3. Build the solution(if u build failed, please build again(**not rebuild all**))
+4. Run the binary file by **_Out/rund.bat**
 
 ### linux用户(UBUNTU, CENTOS) ---- 请使用超级管理员账号 administrator(or sudo) 执行如下命令:
 1. Git pull all source
