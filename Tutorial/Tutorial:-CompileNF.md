@@ -52,7 +52,7 @@
 ## 编译和安装
 ### windows用户, MSVC >= 2019
 1. Git pull all source
-2. Run the script file named **build_dep.bat** where located /Dependencies
+2. 运行脚本 墙内下载依赖库.bat
 3. Build the solution(if u build failed, please build again(**not rebuild all**))
 4. Run the binary file by **_Out/rund.bat**
 
