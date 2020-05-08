@@ -5,7 +5,7 @@ The goal of this tutorial is to show how to handle the message that comes from t
 #### A message handler is a function that receives a TCP protocol and tries to decode and process the message data. 
 
 ------------
-## 1. First of all, we need to define the message-id for communicating between client-side and game server before we start (Now NF has done this for you.)
+#### 1. First of all, we need to define the message-id for communicating between client-side and game server before we start (Now NF has done this for you.)
 
 ```
 NFDefine.proto
@@ -16,7 +16,7 @@ NFDefine.proto
 
 ------------
 
-## 2. Besides, we need to define a message structure to describe what is that message's content (Now NF has done this for you.)
+#### 2. Besides, we need to define a message structure to describe what is that message's content (Now NF has done this for you.)
 
 ```
 NFMsgShare.proto
@@ -39,17 +39,17 @@ message ReqAccountLogin
 ```
 ------------
 
-## 3. In addition, we need to generate C++ code and C# code from IDL(Now protocol-buf)
+#### 3. In addition, we need to generate C++ code and C# code from IDL(Now protocol-buf)
 
 Run the script "NFComm/NFMessageDefine/cpp.bat" and "NFComm/NFMessageDefine/cs.bat" (cpp.sh cs.sh) to generate the source code, and copy the source code where located at _Out/NFDataCfg/client/ to the folder Assets/Resources/NFDataCfg/ (client-side)
 
 ------------
 
-## 4. Equally important, add a module for the login system. (Now NF has done this: NoahFrame/NFLoginNet_ServerPlugin/NFLoginNet_ServerModule)
+#### 4. Equally important, add a module for the login system. (Now NF has done this: NoahFrame/NFLoginNet_ServerPlugin/NFLoginNet_ServerModule)
 
 ------------
 
-## 5. Last but not least, add an observer(or call it as a watchdog?) for that message-id we defined at step 1
+#### 5. Last but not least, add an observer(or call it as a watchdog?) for that message-id we defined at step 1
 
 ```
 bool NFLoginNet_ServerModule::AfterInit()
@@ -107,11 +107,11 @@ void NFLoginNet_ServerModule::OnLoginProcess(const NFSOCK nSockIndex, const int 
 
 ------------
 
-#### In terms of client-side.
+## In terms of client-side.
 
 
 
-## That's all.
+#### That's all.
 
 
 
