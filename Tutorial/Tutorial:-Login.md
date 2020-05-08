@@ -1,17 +1,63 @@
+The goal of this tutorial is to show how to handle the message that comes from the client-side.
 
-### How to add a handler for a message that from the client? ###
+------------
 
+#### A message handler is a function that receives a TCP protocol and tries to decode and process the message data. 
 
+------------
+## 1. First of all, we need to define the message-id for communicating between client-side and game server before we start (Now NF has done this for you.)
 
-In terms of TCP SERVICES:
+```
+NFDefine.proto
 
-A message handler is a function that receives an TCP protocol and try to decode and process by the content. Message handlers derive from the abstract HttpMessageHandler class.
+	REQ_LOGIN								= 101;     	//
+	ACK_LOGIN								= 102;     	//
+```
 
-To use TCP services, we would set up the TCP server at first, about how to set up a tcp server please read this [**document**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-set-up-the-TCP-server)
+------------
 
-```C++
-	m_pNetModule->AddReceiveCallBack(NFMsg::EGMI_REQ_LOGIN, this, &NFCLoginNet_ServerModule::OnLoginProcess);
-	m_pNetModule->AddReceiveCallBack(NFMsg::EGMI_REQ_LOGOUT, this, &NFCLoginNet_ServerModule::OnLogOut);
+## 2. Besides, we need to define a message structure to describe what is that message's content (Now NF has done this for you.)
+
+```
+NFMsgShare.proto
+
+message ReqAccountLogin
+{ 
+    bytes 			account = 2;
+    bytes 			password = 3;
+    bytes 			security_code = 4;
+    bytes 			signBuff = 5;
+    int32 			clientVersion = 6;
+    ELoginMode		        loginMode = 7;
+    int32 			clientIP = 8;
+    int64 			clientMAC = 9;
+    bytes 			device_info = 10;
+    bytes 			extra_info = 11;
+    int32 			platform_type = 12;
+}
+
+```
+------------
+
+## 3. In addition, we need to generate C++ code and C# code from IDL(Now protocol-buf)
+
+Run the script "NFComm/NFMessageDefine/cpp.bat" and "NFComm/NFMessageDefine/cs.bat" (cpp.sh cs.sh) to generate the source code, and copy the source code where located at _Out/NFDataCfg/client/ to the folder Assets/Resources/NFDataCfg/ (client-side)
+
+------------
+
+## 4. Equally important, add a module for the login system. (Now NF has done this: NoahFrame/NFLoginNet_ServerPlugin/NFLoginNet_ServerModule)
+
+------------
+
+## 5. Last but not least, add an observer(or call it as a watchdog?) for that message-id we defined at step 1
+
+```
+bool NFLoginNet_ServerModule::AfterInit()
+{
+	m_pNetModule->AddReceiveCallBack(NFMsg::REQ_LOGIN, this, &NFLoginNet_ServerModule::OnLoginProcess);
+	return true;
+}
+
 
 void NFLoginNet_ServerModule::OnLoginProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen)
 {
@@ -27,17 +73,17 @@ void NFLoginNet_ServerModule::OnLoginProcess(const NFSOCK nSockIndex, const int 
 	{
 		if (pNetObject->GetConnectKeyState() == 0)
 		{
-			int nState = 0;//log in successful
+			int nState = 0;//successful
 			if (0 != nState)
 			{
 				std::ostringstream strLog;
 				strLog << "Check password failed, Account = " << xMsg.account() << " Password = " << xMsg.password();
-				m_pLogModule->LogNormal(NFILogModule::NLL_ERROR_NORMAL, NFGUID(0, nSockIndex), strLog, __FUNCTION__, __LINE__);
+				m_pLogModule->LogError(NFGUID(0, nSockIndex), strLog, __FUNCTION__, __LINE__);
 
 				NFMsg::AckEventResult xMsg;
-				xMsg.set_event_code(NFMsg::EGEC_ACCOUNTPWD_INVALID);
+				xMsg.set_event_code(NFMsg::ACCOUNTPWD_INVALID);
 
-				m_pNetModule->SendMsgPB(NFMsg::EGameMsgID::EGMI_ACK_LOGIN, xMsg, nSockIndex);
+				m_pNetModule->SendMsgPB(NFMsg::EGameMsgID::ACK_LOGIN, xMsg, nSockIndex);
 				return;
 			}
 
@@ -45,21 +91,18 @@ void NFLoginNet_ServerModule::OnLoginProcess(const NFSOCK nSockIndex, const int 
 			pNetObject->SetAccount(xMsg.account());
 
 			NFMsg::AckEventResult xData;
-			xData.set_event_code(NFMsg::EGEC_ACCOUNT_SUCCESS);
+			xData.set_event_code(NFMsg::ACCOUNT_SUCCESS);
 
-			m_pNetModule->SendMsgPB(NFMsg::EGameMsgID::EGMI_ACK_LOGIN, xData, nSockIndex);
+			m_pNetModule->SendMsgPB(NFMsg::EGameMsgID::ACK_LOGIN, xData, nSockIndex);
 
-			m_pLogModule->LogNormal(NFILogModule::NLL_INFO_NORMAL, NFGUID(0, nSockIndex), "Login successed :", xMsg.account().c_str());
+			m_pLogModule->LogInfo(NFGUID(0, nSockIndex), "Login successed :", xMsg.account().c_str());
 		}
 	}
 }
 ```
 
-We can know from the code above that these functions "OnLoginProcess" and "OnLogOut" are message handlers, and they interest in the messages "NFMsg::EGMI_REQ_LOGIN" and "NFMsg::EGMI_REQ_LOGOUT".
 
-It's worth to point out that the TCP message handler doesn't like the HTTP message handler as TCP message handler maybe not respond data to the asker, and sometimes may respond many messages to the asker and others.
+## That's all.
 
-
-In terms of Client side (Unity as the demo):
 
 
