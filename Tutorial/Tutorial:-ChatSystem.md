@@ -12,7 +12,7 @@ NFDefine.proto
 ------------
 ## 2. Besides, we need to define a message structure to describe what is that message's content (Now NF has done this for you.)
 
-'''
+```
 NFMsgShare.proto
 
 message ReqAckPlayerChat
@@ -45,8 +45,7 @@ message ReqAckPlayerChat
 	bytes chat_info = 7;
 	Ident	target_id = 8;
 }
-'''
-
+```
 ------------
 
 ## 3. In addition, we need to generate C++ code and C# code from IDL(Now protocol-buf)
