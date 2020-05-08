@@ -1,4 +1,4 @@
-### IF YOU LIVING IN A COUNTRY CANNOT ACCESS GITHUB FASTLY PLZ BUILD NF WITH VPN
+
 ### IF YOU CAN NOT BUILD THE DEPENDENCIES THEN PLEASE RUN THE CMDS BELOW TO SET UP THE ENVIRONMENT:
 
 * sudo apt-get install g++
@@ -63,7 +63,7 @@
 
 
 ###  PS:
-
+* 墙内下载依赖库.bat 此脚本只针对大陆不方便上github的同学使用，只有windows
 * 全部重新编译NF（包含重新下载和编译依赖库）:install4cmake.sh
 * 只编译NF源码（不下载依赖库也不编译依赖库）: buildServer.sh
 
