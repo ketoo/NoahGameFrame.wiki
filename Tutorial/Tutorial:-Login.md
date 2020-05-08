@@ -103,6 +103,14 @@ void NFLoginNet_ServerModule::OnLoginProcess(const NFSOCK nSockIndex, const int 
 ```
 
 
+------------
+
+------------
+
+#### In terms of client-side.
+
+
+
 ## That's all.
 
 
