@@ -1,17 +1,18 @@
-
-聊天系统，此教程主要展示了，如何使用NF发送一条消息给场景内（房间内）的人，或者发一条消息给全世界
-
-代码会列在这里，使用者，请根据此教程编写相关代码并且编译，以便加强对nf对理解。
+The goal of this tutorial is to show how to process the message that comes from the client-side and how to send a message to players who in the same room.
 
 
-1. 首先，在发消息之前，我们需要有一个消息id 和消息结构体，以方便前端和后端解包匹配（NF源码已经有了）
+1. First of all, we need to define the message-id for communicating between client-side and game server before we start (Now NF has done this for you.)
 
+```
 NFDefine.proto
 
 	REQ_CHAT								= 350;
 	ACK_CHAT								= 351;
+```
 
+2. Besides, we need to define a message structure to describe what is that message's content (Now NF has done this for you.)
 
+'''
 NFMsgShare.proto
 
 message ReqAckPlayerChat
@@ -44,31 +45,24 @@ message ReqAckPlayerChat
 	bytes chat_info = 7;
 	Ident	target_id = 8;
 }
+'''
 
+3. In addition, we need to generate C++ code and C# code from IDL(Now protocol-buf)
 
-3. 运行 NFComm/NFMessageDefine/cpp.bat 和 NFComm/NFMessageDefine/cs.bat (cpp.sh cs.sh) 产生 cpp 代码和cs代码，然后把cs代码（_Out/NFDataCfg/client/的所有目录） copy到客户端的Assets/Resources/NFDataCfg/ 目录里面去
+Run the script "NFComm/NFMessageDefine/cpp.bat" and "NFComm/NFMessageDefine/cs.bat" (cpp.sh cs.sh) to generate the source code, and copy the source code where located at _Out/NFDataCfg/client/ to the folder Assets/Resources/NFDataCfg/ (client-side)
+4. Equally important, add a Plugin and a module for chat system.(Now NF has done this: NoahFrame/NFExamples/NFChatPlugin)
 
-
-
-4. 添加一个Plugin和module(目录：NoahFrame/Tutorial/NFTutorialChatPlugin)
-
-添加plugin (NFTutorialChatPlugin) 和module (NFTutorialChatModule)
-
-CMakeLists.txt
-add_subdirectory(NFTutorialChatPlugin)
-
-
-5. 服务器AfterInit初始化对时候，添加网络消息对“观察者”函数
+5. Last but not least, add a observer(or call it as watch dog?) for that message-id we defined at step 1
 
 ```
-bool NFTutorialChatModule::AfterInit()
+bool NFChatModule::AfterInit()
 {
-	m_pNetModule->AddReceiveCallBack(NFMsg::REQ_CHAT, this, &NFTutorialChatModule::OnClientChatProcess);
+	m_pNetModule->AddReceiveCallBack(NFMsg::REQ_CHAT, this, &NFChatModule::OnClientChatProcess);
 
 	return true;
 }
 
-void NFTutorialChatModule::OnClientChatProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen)
+void NFChatModule::OnClientChatProcess(const NFSOCK nSockIndex, const int nMsgID, const char* msg, const uint32_t nLen)
 {
 	CLIENT_MSG_PROCESS( nMsgID, msg, nLen, NFMsg::ReqAckPlayerChat);
 
@@ -76,6 +70,7 @@ void NFTutorialChatModule::OnClientChatProcess(const NFSOCK nSockIndex, const in
 	{
 	case NFMsg::ReqAckPlayerChat::EGCC_GLOBAL:
 	{
+		//this code means the game server will sends a message to all players who playing game
 		m_pNetModule->SendMsgPBToAllClient(NFMsg::ACK_CHAT, xMsg);
 	}
 	break;
@@ -84,21 +79,19 @@ void NFTutorialChatModule::OnClientChatProcess(const NFSOCK nSockIndex, const in
 		const int sceneID = m_pKernelModule->GetPropertyInt(nPlayerID, NFrame::Player::SceneID());
 		const int groupID = m_pKernelModule->GetPropertyInt(nPlayerID, NFrame::Player::GroupID());
 
+		//this code means the game server will sends a message to all players who in the same room
 		m_pGameServerNet_ServerModule->SendGroupMsgPBToGate(NFMsg::ACK_CHAT, xMsg, sceneID, groupID);
 	}
 	break;
 	default:
-		break;;
+	{
+		//this code means the game server will sends a message yourself(nPlayerID)
+		m_pGameServerNet_ServerModule->SendMsgPBToGate(NFMsg::ACK_CHAT, xMsg, nPlayerID);
+	}
+	break;;
 	}
 }
 ```
 
-6. 客户端按钮事件，发送信息
-
-
-7. 当客户端发送消息之后，“观察者”函数会被nf系统调用，此时我们把客户端发送对消息，发送给房间内的人
-```
-m_pGameServerNet_ServerModule->SendGroupMsgPBToGate(NFMsg::ACK_CHAT, xMsg, sceneID, groupID);
-```
 
 That's all.
