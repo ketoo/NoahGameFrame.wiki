@@ -51,11 +51,14 @@ message ReqAckPlayerChat
 ## 3. In addition, we need to generate C++ code and C# code from IDL(Now protocol-buf)
 
 Run the script "NFComm/NFMessageDefine/cpp.bat" and "NFComm/NFMessageDefine/cs.bat" (cpp.sh cs.sh) to generate the source code, and copy the source code where located at _Out/NFDataCfg/client/ to the folder Assets/Resources/NFDataCfg/ (client-side)
-4. Equally important, add a Plugin and a module for chat system.(Now NF has done this: NoahFrame/NFExamples/NFChatPlugin)
 
 ------------
 
-## 4. Last but not least, add a observer(or call it as watch dog?) for that message-id we defined at step 1
+## 4. Equally important, add a Plugin and a module for the chat system. (Now NF has done this: NoahFrame/NFExamples/NFChatPlugin)
+
+------------
+
+## 5. Last but not least, add an observer(or call it as a watchdog?) for that message-id we defined at step 1
 
 ```
 bool NFChatModule::AfterInit()
