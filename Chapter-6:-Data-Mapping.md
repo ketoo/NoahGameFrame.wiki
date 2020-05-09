@@ -99,7 +99,7 @@ Now we have the data struct designed by Protocol-buf, if we want to send some me
 1. We would add the monitor/observer for the property named "Level"
 
 ```C++
-bool NFCHelloWorld2::AfterInit()
+bool NFHelloWorld2::AfterInit()
 {
      NFIObject* pObject = new NFCObject(NFGUID(0, 1), pPluginManager);
 
@@ -107,13 +107,13 @@ bool NFCHelloWorld2::AfterInit()
     pObject->GetPropertyManager()->AddProperty(pObject->Self(), "Level", TDATA_INT);
    
     //add a callback function for "Level" property
-    pObject->AddPropertyCallBack("Level", this, &NFCHelloWorld2::OnPropertyCallBackEvent);
+    pObject->AddPropertyCallBack("Level", this, &NFHelloWorld2::OnPropertyCallBackEvent);
     
     //set the "world" property value as 2222[than the function "HelloWorld2::OnPropertyCallBackEvent" will be called]
     pObject->SetPropertyInt("World", 2222);
 }
 
-int NFCHelloWorld2::OnPropertyCallBackEvent( const NFGUID& self, const std::string& strProperty, const NFData& oldVar, const NFData& newVar)
+int NFHelloWorld2::OnPropertyCallBackEvent( const NFGUID& self, const std::string& strProperty, const NFData& oldVar, const NFData& newVar)
 {
     
     std::cout << "OnPropertyCallBackEvent Property: " << strProperty << " OldValue: " << oldVar.GetInt() << " NewValue: " << newVar.GetInt() << std::endl;
@@ -126,7 +126,7 @@ int NFCHelloWorld2::OnPropertyCallBackEvent( const NFGUID& self, const std::stri
 2. We pack the message body as a string stream by Protocol-buf
 
 ```C++
-int NFCHelloWorld2::OnPropertyCallBackEvent( const NFGUID& self, const std::string& strProperty, const NFData& oldVar, const NFData& newVar)
+int NFHelloWorld2::OnPropertyCallBackEvent( const NFGUID& self, const std::string& strProperty, const NFData& oldVar, const NFData& newVar)
 {
     
     std::cout << "OnPropertyCallBackEvent Property: " << strProperty << " OldValue: " << oldVar.GetInt() << " NewValue: " << newVar.GetInt() << std::endl;

@@ -42,7 +42,7 @@ class NFIProperty
 First of all, we would register a handler into the property:
 
 ```
-void NFCProperty::RegisterCallback(const PROPERTY_EVENT_FUNCTOR_PTR& cb)
+void NFProperty::RegisterCallback(const PROPERTY_EVENT_FUNCTOR_PTR& cb)
 {
     mtPropertyCallback.push_back(cb);
 }
@@ -51,7 +51,7 @@ void NFCProperty::RegisterCallback(const PROPERTY_EVENT_FUNCTOR_PTR& cb)
 Then, when we change the value of this property, it will trigger the event handler automatically.
 
 ```
-bool NFCProperty::SetInt(const NFINT64 value)
+bool NFProperty::SetInt(const NFINT64 value)
 {
     if (eType != TDATA_INT)
     {
@@ -78,7 +78,7 @@ bool NFCProperty::SetInt(const NFINT64 value)
 Finally the trigger working:
 
 ```
-int NFCProperty::OnEventHandler(const NFIDataList::TData& oldVar, const NFIDataList::TData& newVar)
+int NFProperty::OnEventHandler(const NFIDataList::TData& oldVar, const NFIDataList::TData& newVar)
 {
     if (mtPropertyCallback.size() <= 0)
     {
