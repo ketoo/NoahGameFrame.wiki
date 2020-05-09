@@ -74,10 +74,9 @@
 * [**How to set up the HTTP server?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-set-up-the-HTTP-server)
 * [**How to set up the TCP server?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-set-up-the-TCP-server)
 * [**How to add new attributes to entities?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-add-new-attributes)
-* [**How to add the .xml files?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-add-the-xml-files)
-* [**How to add a new module or plugin?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-add-a-module-plugin)
+
 * [**How to send a message to client from game server?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-send-a-message-to-client)
-* [**How to add a handler for a message that from the client?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-add-message-handler)
+
 * [**How to kill a monster and get the exp to up your level?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-kill-a-monster-to-level-up)
 * [**How to use an item to full your HP/MP?**](https://github.com/ketoo/NoahGameFrame/wiki/How-to-use-an-item-to-full-hp)
 
