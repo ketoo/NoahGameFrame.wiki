@@ -3,7 +3,7 @@
 To debug with Unity3D, first of all, you need to run the game server before start your debug:
 
 
-##For the game server:
+## For the game server:
 
 1: Modify the Redis password as NoahGameFrame
 
@@ -23,25 +23,25 @@ To debug with Unity3D, first of all, you need to run the game server before star
 4: Wait for the game server setup
 ![](https://raw.githubusercontent.com/wiki/ketoo/NoahGameFrame/images/helloworld/12.png)
 
-##For the client side:
+## For the client-side:
 
-#1: Download the NFUnitySDK from github:
+# 1: Download the NFUnitySDK from GitHub:
 
 [https://github.com/ketoo/NFUnitySDK](https://github.com/ketoo/NFUnitySDK)
 
 ![](https://raw.githubusercontent.com/wiki/ketoo/NoahGameFrame/images/helloworld/5.png)
 
 
-#2: open NFUnitySDK with latest unity3d.
+# 2: open NFUnitySDK with the latest unity3d.
 ![](https://raw.githubusercontent.com/wiki/ketoo/NoahGameFrame/images/helloworld/6.png)
 
-#3: open NFRoot scene and run the game client
+# 3: open NFRoot scene and run the game client
 
 ![](https://raw.githubusercontent.com/wiki/ketoo/NoahGameFrame/images/helloworld/7.png)
 
-#4: Input your IP (if your game server running with you client-side in the same machine, normally 127.0.0.1) and click Login button:
+# 4: Input your IP (if your game server running with you client-side in the same machine, normally 127.0.0.1) and click Login button:
 
-###Defaultly the account and the password are the same, for example: 
+### Defaultly the account and the password are the same, for example: 
 
 Account: 123456
 Password: 123456
