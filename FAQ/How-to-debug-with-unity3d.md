@@ -41,7 +41,7 @@ To debug with Unity3D, first of all, you need to run the game server before star
 
 #### 4: Input your IP (if your game server running with you client-side in the same machine, normally 127.0.0.1) and click Login button:
 
-### Default, the account and the password are the same, for example: 
+### Default situation, the account and the password are the same, for example: 
 
 Account: 123456
 Password: 123456
