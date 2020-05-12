@@ -67,7 +67,7 @@
 * 全部重新编译NF（包含重新下载和编译依赖库）:install4cmake.sh
 * 只编译NF源码（不下载依赖库也不编译依赖库）: buildServer.sh
 
-![](https://github.com/ketoo/NoahGameFrame/wiki/images/tutorial/insidewall)
+![](https://github.com/ketoo/NoahGameFrame/wiki/images/tutorial/insidewall.png)
 
 #### 从 _Out/NFDataCfg/Excel/ 自动产生NF property system 需要的代码以及xml文件: 
 
