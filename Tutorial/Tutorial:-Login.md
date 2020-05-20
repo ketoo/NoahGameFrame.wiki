@@ -41,8 +41,8 @@ message ReqAccountLogin
 
 #### 3. In addition, we need to generate C++ code and C# code from IDL(Now protocol-buf)
 
-* * Run the script "**NFComm/NFMessageDefine/cpp.bat**" and "**NFComm/NFMessageDefine/cs.bat**" (cpp.sh cs.sh) to generate the source code
-* * Copy the source code files from **_Out/NFDataCfg/client/** to the folder **Assets/Resources/NFDataCfg/** (client-side)
+* Run the script "**NFComm/NFMessageDefine/cpp.bat**" and "**NFComm/NFMessageDefine/cs.bat**" (cpp.sh cs.sh) to generate the source code
+* Copy the source code files from **_Out/NFDataCfg/client/** to the folder **Assets/Resources/NFDataCfg/** (client-side)
 
 ------------
 
