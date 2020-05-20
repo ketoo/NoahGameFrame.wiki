@@ -4,7 +4,7 @@ The goal of this tutorial is to show how to process the message that comes from 
 #### 1. First of all, we need to define the message-id for communicating between client-side and game server before we start (Now NF has done this for you.)
 
 ```
-NFDefine.proto
+{ServerProject}/NFComm/NFMessageDefine/NFDefine.proto
 
 	REQ_CHAT								= 350;
 	ACK_CHAT								= 351;
