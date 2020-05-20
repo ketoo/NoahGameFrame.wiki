@@ -13,7 +13,7 @@ The goal of this tutorial is to show how to process the message that comes from 
 #### 2. Besides, we need to define a message structure to describe what is that message's content (Now NF has done this for you.)
 
 ```
-NFMsgShare.proto
+{ServerProject}/NFComm/NFMessageDefine/NFMsgShare.proto
 
 message ReqAckPlayerChat
 {
