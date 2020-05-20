@@ -8,7 +8,7 @@ The goal of this tutorial is to show how to handle the message that comes from t
 #### 1. First of all, we need to define the message-id for communicating between client-side and game server before we start (Now NF has done this for you.)
 
 ```
-NFDefine.proto
+{ProjectFolder}/NFComm/NFMessageDefine/NFDefine.proto
 
 	REQ_LOGIN								= 101;     	//
 	ACK_LOGIN								= 102;     	//
@@ -19,7 +19,7 @@ NFDefine.proto
 #### 2. Besides, we need to define a message structure to describe what is that message's content (Now NF has done this for you.)
 
 ```
-NFMsgShare.proto
+{ProjectFolder}/NFComm/NFMessageDefine/NFMsgShare.proto
 
 message ReqAccountLogin
 { 
@@ -41,7 +41,7 @@ message ReqAccountLogin
 
 #### 3. In addition, we need to generate C++ code and C# code from IDL(Now protocol-buf)
 
-Run the script "NFComm/NFMessageDefine/cpp.bat" and "NFComm/NFMessageDefine/cs.bat" (cpp.sh cs.sh) to generate the source code, and copy the source code where located at _Out/NFDataCfg/client/ to the folder Assets/Resources/NFDataCfg/ (client-side)
+Run the script "**NFComm/NFMessageDefine/cpp.bat**" and "**NFComm/NFMessageDefine/cs.bat**" (cpp.sh cs.sh) to generate the source code, and copy the source code where located at **_Out/NFDataCfg/client/** to the folder **Assets/Resources/NFDataCfg/** (client-side)
 
 ------------
 
