@@ -11,4 +11,6 @@ In NF's world, the business logic will run with a single-threaded style. As the 
 
 In NF's world, we commend the developer using single-threaded style but running all our business with multi-process which to void the single point of failure and to enhance the load when meeting too many users suddenly.
 
+In addition, if developers want to process some heavy tasks which might block the main thread, NF provides actor model to deal with this situation (Actor runs with the back ground threads).
+
 About how to scale your game server please read the document [**Scaling-Workflow**](https://github.com/ketoo/NoahGameFrame/wiki/Scaling-Workflow) and the document [**Load-Balancing-Workflow**](https://github.com/ketoo/NoahGameFrame/wiki/Load-Balancing-Workflow) 
