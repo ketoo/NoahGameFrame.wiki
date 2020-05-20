@@ -55,7 +55,7 @@ message ReqAckPlayerChat
 
 ------------
 
-#### 4. Equally important, add a Plugin and a module for the chat system. (Now NF has done this: NoahFrame/NFExamples/NFChatPlugin)
+#### 4. Equally important, add a Plugin and a module for the chat system. (Now NF has done this: {ServerProject}/NFExamples/NFChatPlugin)
 
 ------------
 
