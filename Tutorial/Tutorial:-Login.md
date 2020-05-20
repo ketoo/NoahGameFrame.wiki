@@ -8,7 +8,7 @@ The goal of this tutorial is to show how to handle the message that comes from t
 #### 1. First of all, we need to define the message-id for communicating between client-side and game server before we start (Now NF has done this for you.)
 
 ```
-{ProjectFolder}/NFComm/NFMessageDefine/NFDefine.proto
+{ServerProject}/NFComm/NFMessageDefine/NFDefine.proto
 
 	REQ_LOGIN								= 101;     	//
 	ACK_LOGIN								= 102;     	//
@@ -19,7 +19,7 @@ The goal of this tutorial is to show how to handle the message that comes from t
 #### 2. Besides, we need to define a message structure to describe what is that message's content (Now NF has done this for you.)
 
 ```
-{ProjectFolder}/NFComm/NFMessageDefine/NFMsgShare.proto
+{ServerProject}/NFComm/NFMessageDefine/NFMsgShare.proto
 
 message ReqAccountLogin
 { 
@@ -42,11 +42,11 @@ message ReqAccountLogin
 #### 3. In addition, we need to generate C++ code and C# code from IDL(Now protocol-buf)
 
 * Run the script "**NFComm/NFMessageDefine/cpp.bat**" and "**NFComm/NFMessageDefine/cs.bat**" (cpp.sh cs.sh) to generate the source code
-* Copy the source code files from **_Out/NFDataCfg/client/** (server-side) to the folder **Assets/Resources/NFDataCfg/** (client-side)
+* Copy the source code files from **{ServerProject}/_Out/NFDataCfg/client/** to the folder **{ClientProject}/Assets/Resources/NFDataCfg/**
 
 ------------
 
-#### 4. Equally important, add a module for the login system. (Now NF has done this: NoahFrame/NFLoginNet_ServerPlugin/NFLoginNet_ServerModule)
+#### 4. Equally important, add a module for the login system. (Now NF has done this: {ServerProject}/NFServer/NFLoginNet_ServerPlugin/NFLoginNet_ServerModule)
 
 ------------
 
