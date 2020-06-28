@@ -34,7 +34,7 @@ redis-server.exe "redis.windows.conf"
 ###### 3. Create a file named: redis.sh located folder redis-5.0.8, the content listed below:
 
 
- ./redis-server redis.conf &
+ ./src/redis-server redis.conf &
 
 
 Run script: ./redis.sh to start redis database.
@@ -89,8 +89,8 @@ redis-server.exe "redis.windows.conf"
 ![](https://github.com/ketoo/NoahGameFrame/wiki/images/tutorial/redis_password.png)
 
 ###### 在redis的目录下，创建一个文件名字为:redis.sh 的文件，它的内容如下:
- ./redis-server redis.conf &
-运行脚本: ./redis.bat 来启动redis数据库
+ ./src/redis-server redis.conf &
+运行脚本: ./redis.sh 来启动redis数据库
 
 
 -----
