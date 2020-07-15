@@ -13,7 +13,7 @@ The only way to change the static data is to reload it when you want to fix some
 
 # What is dynamic data? #
 
-The dynamic data means the data will be modified by the business requirement than store into the database, normally we called it as player's data.
+The dynamic data means the data will be modified by business requirements then store into the database, normally we called it as player's data.
 
 ---
 
