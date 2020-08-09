@@ -19,7 +19,7 @@ The goal of this tutorial is to show how to handle the message that comes from t
 #### 2. Besides, we need to define a message structure to describe what is that message's content (Now NF has done this for you.)
 
 ```
-{ServerProject}/NFComm/NFMessageDefine/NFMsgShare.proto
+{ServerProject}/NFComm/NFMessageDefine/NFMsgPreGame.proto
 
 message ReqAccountLogin
 { 
