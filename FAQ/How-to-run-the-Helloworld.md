@@ -8,6 +8,6 @@ Way 1:
 
 Way 2:
 
-Debug NFServer with parameters: Server=NFGameServer ID=6 Plugin=Tutorial.xml
+Start up NFServer with parameters: Server=NFGameServer ID=6 Plugin=Tutorial.xml
 
 ![](https://raw.githubusercontent.com/wiki/ketoo/NoahGameFrame/images/helloworld/2.png)
