@@ -17,13 +17,13 @@ The dynamic data means the data will be modified by business requirements then s
 
 ---
 
-Each data in NF's world is an attribute(or record), it's the minimum data unit. The framework uses the excel files to design the attributes that belong the player or global static data.
+Each data in NF's world is an attribute(or record), it's the minimum data unit. The framework uses the excel files to design the attributes that belong to the player or global static data.
 
-Let us have a look what it looks like.
+Let us have a look at what it looks like.
 
 ![](https://github.com/ketoo/NoahGameFrame/wiki/images/faq/1.png)
 
-We can know from the graph that there has these attributes in the entity named Player
+We can know from the graph that there have these attributes in the entity named Player
 
 The attribute defined in Excel files located in [_Out/Server/NFDataCfg/Excel_Ini] will be transformed into code by utilizing the `NFFileProcess` application that will be located in [_Out/Server/NFDataCfg/Tool] after building the framework.
 
@@ -37,7 +37,9 @@ Besides the property name, also type and attributes can be defined:
 - **Desc:** A small description for the property.
 
 Example:
-To add the new attribute `Test` to the `Player` entity open the [Player.xlsx](../tree/master/_Out/Server/NFDataCfg/Excel_Ini/Player.xlsx) and add a new `Property` like shown below:
+To add the new attribute `Test` for the `Player` entity.
 
-![adding new property to the player entity](http://blog.noahframe.com/wp-content/uploads/2016/02/addproperty_test.png)
+Open the [Player.xlsx](../tree/master/_Out/Server/NFDataCfg/Excel_Ini/Player.xlsx) and add a new `Property` like shown below:
+
+
 
