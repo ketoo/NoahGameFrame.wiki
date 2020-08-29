@@ -28,4 +28,4 @@ To setup Http service you must call the code below:
 
 
 
-About the details, you can debug the project Tutorial5.
+To know more details, please debug the project Tutorial5.
