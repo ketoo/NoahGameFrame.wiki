@@ -15,7 +15,7 @@ The Master called the OnLoginRegisteredProcess function when a Login Server regi
 ```
 NFMasterNet_ServerModule::OnRefreshLoginInfoProcess
 ```
-The Master called the OnLoginRegisteredProcess function when a Login Server reported the state to the Master Server
+The Master called the OnRefreshLoginInfoProcess function when a Login Server reported the state to the Master Server
 
 ### Master: Handling World Server Peers (NFMasterNet_ServerPlugin)
 
