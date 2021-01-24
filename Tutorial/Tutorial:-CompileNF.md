@@ -24,6 +24,7 @@
 ### FOR LINUX(UBUNTU, CENTOS) ---- please use administrator(or sudo) to do these:
 1. Git pull all source
 2. Run **install4cmake.sh** to build NF (or run cd /Dependencies  ./build_dep.sh then run buildServer.sh)
+PS： Some machine require run script like this: bash ./install4cmake.sh
 3. Run the binary file by **_Out/rund.sh**
 
 
@@ -63,6 +64,7 @@
 ### linux用户(UBUNTU, CENTOS) ---- 请使用超级管理员账号 administrator(or sudo) 执行如下命令:
 1. Git pull all source
 2. Run **install4cmake.sh** to build NF (or run cd /Dependencies  ./build_dep.sh then run buildServer.sh)
+PS： Some machine require run script like this: bash ./install4cmake.sh
 3. Run the binary file by **_Out/rund.sh**
 
 
