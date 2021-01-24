@@ -24,7 +24,6 @@
 ### FOR LINUX(UBUNTU, CENTOS) ---- please use administrator(or sudo) to do these:
 1. Git pull all source
 2. Run **install4cmake.sh** to build NF (or run cd /Dependencies  ./build_dep.sh then run buildServer.sh)
-PS： Some machine require run script like below: bash ./install4cmake.sh
 3. Run the binary file by **_Out/rund.sh**
 
 
@@ -32,7 +31,7 @@ PS： Some machine require run script like below: bash ./install4cmake.sh
 
 * rebuild NF all（download and compile all dependence libraries）:install4cmake.sh
 * only build NF（we don't download and compile any dependence library）: buildServer.sh
-
+* Some machine require run script like below: bash ./install4cmake.sh  bash ./buildServer.sh
 #### Generate property system code and xml files from _Out/NFDataCfg/Excel/ : 
 
 * GenerateConfigXML.bat or GenerateConfigXML.sh
@@ -63,7 +62,6 @@ PS： Some machine require run script like below: bash ./install4cmake.sh
 
 ### linux用户(UBUNTU, CENTOS) ---- 请使用超级管理员账号 administrator(or sudo) 执行如下命令:
 1. Git pull all source
-2. Run **install4cmake.sh** to build NF (or run cd /Dependencies  ./build_dep.sh then run buildServer.sh)
 PS： Some machine require run script like below: bash ./install4cmake.sh
 3. Run the binary file by **_Out/rund.sh**
 
@@ -72,6 +70,7 @@ PS： Some machine require run script like below: bash ./install4cmake.sh
 * 墙内下载依赖库.bat 此脚本只针对大陆不方便上github的同学使用，只有windows
 * 全部重新编译NF（包含重新下载和编译依赖库）:install4cmake.sh
 * 只编译NF源码（不下载依赖库也不编译依赖库）: buildServer.sh
+* 一些机器的环境要求像这样运行脚本: bash ./install4cmake.sh  bash ./buildServer.sh
 
 ![](https://github.com/ketoo/NoahGameFrame/wiki/images/tutorial/insidewall.png)
 
