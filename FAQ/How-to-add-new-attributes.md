@@ -31,9 +31,9 @@ Besides the property name, also type and attributes can be defined:
 - **Public:** Whether to inform other players about the modification in this attribute. For example, the game server will broadcast the modification of the player's level if you set the value of "Public" as `TRUE`.
 - **Private:** Whether to inform the client about changes to this property. If this property is only meant to be visible to the server but not to the client, this attribute should be set to `FALSE`.
 - **Save:** Whether the property should be persisted in the database (i.e. the state should be stored on logout). This attribute should be set to `FALSE` for transient properties (e.g. a calculated `total_hp` property that combines character HP and equipment HP).
-- **Cache:** TODO
-- **Ref:** TODO
-- **Upload:** TODO
+- **Cache:** Store this property into Redis when offlane.
+- **Ref:** The content is the key of another entity
+- **Upload:** The client can upload the data for this property
 - **Desc:** A small description for the property.
 
 Example:
