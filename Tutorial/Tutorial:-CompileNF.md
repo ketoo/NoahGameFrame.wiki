@@ -14,7 +14,7 @@
 ## Build and Install
 ### FOR WINDOWS, MSVC >= 2019
 
-1. Git pull all source
+1. Git pull all source: git clone https://github.com/ketoo/NoahGameFrame.git
 2. Run the script file named **build_dep.bat** where located /Dependencies ((墙内上网的同学请点击：墙内下载依赖库.bat))
 3. Build the solution, if the build failed
    - with "protoc" related issue, please execute the NFComm\NFMessageDefine\cpp.bat and try again
@@ -22,7 +22,7 @@
 4. Run the binary file by **_Out/rund.bat**
 
 ### FOR LINUX(UBUNTU, CENTOS) ---- please use administrator(or sudo) to do these:
-1. Git pull all source
+1. Git pull all source: git clone https://github.com/ketoo/NoahGameFrame.git
 2. Run **install4cmake.sh** to build NF (or run cd /Dependencies  ./build_dep.sh then run buildServer.sh)
 3. Run the binary file by **_Out/rund.sh**
 
