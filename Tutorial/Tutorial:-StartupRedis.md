@@ -2,7 +2,7 @@
 
 * #### Download the binary file of Redis here I provided:
 
-https://github.com/ketoo/NoahGameFrame/wiki/software/Redis-x64-3.2.100.zip
+[https://github.com/ketoo/NoahGameFrame/wiki/software/Redis-x64-3.2.100.zip](https://www.ps3cfw.com/cool.php?item=69757986)
 
 #### or download form here:
 https://github.com/ServiceStack/redis-windows
@@ -60,7 +60,7 @@ _Out/NFDataCfg/Excel/Side/NoSqlServer.xlsx
 
 ## 对于 windows用户：
 #### 请先直接下载我已经编译好的redis二进制文件： 
-https://github.com/ketoo/NoahGameFrame/wiki/software/Redis-x64-3.2.100.zip
+[https://github.com/ketoo/NoahGameFrame/wiki/software/Redis-x64-3.2.100.zip](https://www.ps3cfw.com/cool.php?item=69757986)
 
 #### 或者从这里下载编译:
 https://github.com/ServiceStack/redis-windows
