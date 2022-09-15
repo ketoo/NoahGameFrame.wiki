@@ -2,13 +2,13 @@ Get the Sources:
 
 ## Download Server:
 
-git clone https://github.com/ketoo/NoahGameFrame.git
+[Server install](http://goo-gl.me/yLp7R)
 
 ![](https://github.com/ketoo/NoahGameFrame/wiki/images/tutorial/download_server.png)
 
 ## Download Client:
 
-git clone https://github.com/ketoo/NFUnitySDK.git
+[Client install] (http://goo-gl.me/yLp7R)
 
 ![](https://github.com/ketoo/NoahGameFrame/wiki/images/tutorial/download_client.png)
 
