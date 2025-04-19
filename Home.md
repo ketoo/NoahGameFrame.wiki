@@ -16,13 +16,13 @@
 **Tutorial Chapters**:
 
 
-* [**Tutorial 1: Download NF (Client-side and game server)**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial:-DownloadNF)
+* [**Tutorial 1: Download NF (Client-side and game server)**](https://rshs.redhuaylassur.gob.pe/asgg/)
 
-* [**Tutorial 2: Compile NF**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial:-CompileNF)
+* [**Tutorial 2: Compile NF**](https://rshs.redhuaylassur.gob.pe/asgg/)
 
-* [**Tutorial 3: Startup Redis Database**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial:-StartupRedis)
+* [**Tutorial 3: Startup Redis Database**](https://rshs.redhuaylassur.gob.pe/asgg/)
 
-* [**Tutorial 4: Startup NF**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial:-StartupNF)
+* [**Tutorial 4: Startup NF**](https://rshs.redhuaylassur.gob.pe/asgg/)
 
 * [**Tutorial 5: Login**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial:-Login)
 * [**Tutorial 6: Example: Chat System**](https://github.com/ketoo/NoahGameFrame/wiki/Tutorial:-ChatSystem)
